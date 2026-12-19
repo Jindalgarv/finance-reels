@@ -7,7 +7,10 @@ import requests
 
 from instagram import HOST, _token, _uid
 
-mp4 = sys.argv[1]
+import subprocess
+src = sys.argv[1]
+mp4 = "/tmp/fast.mp4"
+subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-c", "copy", "-movflags", "+faststart", mp4], check=True)
 data = open(mp4, "rb").read()
 size = len(data)
 print("host", HOST, "size", size)
@@ -30,14 +33,15 @@ def status(cid):
 
 
 variants = {
-    "octet": {"Content-Type": "application/octet-stream"},
-    "plain": {},
+    "faststart": {},
+    "bearer": None,
 }
 for name, extra in variants.items():
     c = container()
     if "uri" not in c:
         continue
-    h = {"Authorization": f"OAuth {_token()}", "offset": "0", "file_size": str(size), **extra}
+    auth = f"Bearer {_token()}" if extra is None else f"OAuth {_token()}"
+    h = {"Authorization": auth, "offset": "0", "file_size": str(size)}
     r = requests.post(c["uri"], headers=h, data=data, timeout=600)
     print(f"[{name}] upload:", r.status_code, r.text[:500])
     if r.ok:
