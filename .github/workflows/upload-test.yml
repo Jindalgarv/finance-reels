@@ -1,0 +1,38 @@
+name: Upload test (no publishing)
+
+on:
+  push:
+    branches: [main]
+    paths: ["triggers/upload-test"]
+
+permissions:
+  contents: write
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      - name: Try uploads
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: |
+          git show origin/preview:2026-12-20-a.mp4 > /tmp/reel.mp4
+          mkdir -p analytics
+          cd pipeline && python upload_test.py /tmp/reel.mp4 2>&1 | tee ../analytics/upload-test.log || true
+      - name: Save log
+        if: always()
+        run: |
+          git config user.name "reels-bot"
+          git config user.email "reels-bot@users.noreply.github.com"
+          git add analytics/upload-test.log
+          git commit -qm "Upload test log" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
