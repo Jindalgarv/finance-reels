@@ -1,0 +1,19 @@
+== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-20-a.json
+images enabled: True
+image report:
+  scene 1: ok (320213 bytes)
+  scene 3: ok (417232 bytes)
+  scene 4: ok (334249 bytes)
+  scene 5: ok (242817 bytes)
+Traceback (most recent call last):
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 124, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 110, in main
+    result = publish_reel(mp4, make_caption(data, cfg))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 66, in publish_reel
+    _check(r)
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
+    raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
+RuntimeError: Instagram API error 400: {'debug_info': {'retriable': False, 'type': 'ProcessingFailedError', 'message': 'Request processing failed'}}
