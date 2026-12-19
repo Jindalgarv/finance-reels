@@ -1,0 +1,51 @@
+name: Dry run (render preview, no posting)
+
+on:
+  push:
+    branches: [main]
+    paths: ["triggers/dry-run"]
+  workflow_dispatch:
+
+concurrency:
+  group: repo-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - run: |
+          npm ci
+          npx remotion browser ensure
+          pip install -r pipeline/requirements.txt
+      - name: Render without posting
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          set -o pipefail
+          SCRIPT=$(cat triggers/dry-run | head -1)
+          cd pipeline && python run_slot.py --dry-run ${SCRIPT:+--script ../$SCRIPT} 2>&1 | tail -c 20000 | tee /tmp/dry-run.log
+      - name: Publish preview to the preview branch
+        if: always()
+        run: |
+          mkdir -p /tmp/preview && cp out/*.mp4 /tmp/preview/ 2>/dev/null || true
+          cp /tmp/dry-run.log /tmp/preview/ 2>/dev/null || true
+          cd /tmp/preview && git init -q -b preview && git add -A
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Preview ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" preview
