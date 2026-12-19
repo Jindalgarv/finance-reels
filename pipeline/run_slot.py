@@ -9,9 +9,15 @@ Usage: python pipeline/run_slot.py [--dry-run] [--mock] [--script path]
 """
 import argparse
 import datetime as dt
+import os
+import shutil
+import subprocess
+import time
 import sys
 import traceback
 from pathlib import Path
+
+import requests
 
 from common import ANALYTICS, BACKUP, HELD, OUT, POSTED, QUEUE, load_config, media_duration, read_json, write_json
 from produce import build
@@ -35,6 +41,32 @@ def make_caption(data: dict, cfg: dict) -> str:
         f"{cfg['disclaimer']}\n{cfg['ai_disclosure']}\n"
         f"Sources:\n{sources}\n\n{tags}"
     )[:2150]
+
+
+def host_publicly(mp4: Path) -> str | None:
+    """If MEDIA_MODE=github (public repo), push the MP4 to the 'media' branch and return its raw URL."""
+    if (os.environ.get("MEDIA_MODE") or load_config().get("media_mode")) != "github":
+        return None
+    repo, token = os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_TOKEN"]
+    work = Path("/tmp/media-branch")
+    shutil.rmtree(work, ignore_errors=True)
+    work.mkdir()
+    shutil.copy(mp4, work / mp4.name)
+    run = lambda *a: subprocess.run(a, cwd=work, check=True)
+    run("git", "init", "-q", "-b", "media")
+    run("git", "add", "-A")
+    run("git", "-c", "user.name=reels-bot", "-c", "user.email=reels-bot@users.noreply.github.com", "commit", "-qm", "media")
+    run("git", "push", "-qf", f"https://x-access-token:{token}@github.com/{repo}", "media")
+    url = f"https://raw.githubusercontent.com/{repo}/media/{mp4.name}"
+    for _ in range(12):  # wait until the raw URL serves the file
+        try:
+            if requests.head(url, timeout=20, allow_redirects=True).ok:
+                break
+        except requests.RequestException:
+            pass
+        time.sleep(5)
+    print(f"public video url: {url}")
+    return url
 
 
 def gate(data: dict, mp4: Path, cfg: dict) -> list[str]:
@@ -107,7 +139,7 @@ def main() -> int:
 
         from instagram import publish_reel  # imported late so dry runs need no token
 
-        result = publish_reel(mp4, make_caption(data, cfg))
+        result = publish_reel(mp4, make_caption(data, cfg), video_url=host_publicly(mp4))
         print(f"posted {result}")
         log_post(data, result, src)
         POSTED.mkdir(parents=True, exist_ok=True)

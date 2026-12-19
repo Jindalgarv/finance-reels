@@ -37,33 +37,31 @@ def _check(r: requests.Response) -> dict:
     return data
 
 
-def publish_reel(mp4: Path, caption: str, share_to_feed: bool = True) -> dict:
-    """Resumable upload of a local MP4, then publish. Returns {'media_id', 'permalink'}."""
-    # 1. create a resumable REELS container
-    r = requests.post(
-        f"{HOST}/{_uid()}/media",
-        data={
-            "media_type": "REELS",
-            "upload_type": "resumable",
-            "caption": caption,
-            "share_to_feed": "true" if share_to_feed else "false",
-            "access_token": _token(),
-        },
-        timeout=60,
-    )
-    c = _check(r)
-    container_id, upload_uri = c["id"], c["uri"]
-
-    # 2. upload the bytes
-    size = mp4.stat().st_size
-    with open(mp4, "rb") as f:
-        r = requests.post(
-            upload_uri,
-            headers={"Authorization": f"OAuth {_token()}", "offset": "0", "file_size": str(size)},
-            data=f,
-            timeout=600,
-        )
-    _check(r)
+def publish_reel(mp4: Path, caption: str, share_to_feed: bool = True, video_url: str | None = None) -> dict:
+    """Publish a Reel. With video_url, Meta fetches the file from that public link (reliable for
+    1-minute videos); otherwise the bytes are sent with a resumable upload (fails for long videos
+    on the Facebook-login path). Returns {'media_id', 'permalink', 'timestamp'}."""
+    base = {
+        "media_type": "REELS",
+        "caption": caption,
+        "share_to_feed": "true" if share_to_feed else "false",
+        "access_token": _token(),
+    }
+    if video_url:
+        c = _check(requests.post(f"{HOST}/{_uid()}/media", data={**base, "video_url": video_url}, timeout=60))
+        container_id = c["id"]
+    else:
+        c = _check(requests.post(f"{HOST}/{_uid()}/media", data={**base, "upload_type": "resumable"}, timeout=60))
+        container_id, upload_uri = c["id"], c["uri"]
+        size = mp4.stat().st_size
+        with open(mp4, "rb") as f:
+            r = requests.post(
+                upload_uri,
+                headers={"Authorization": f"OAuth {_token()}", "offset": "0", "file_size": str(size)},
+                data=f,
+                timeout=600,
+            )
+        _check(r)
 
     # 3. wait for processing (docs: poll about once a minute, at most 5 minutes)
     status = None

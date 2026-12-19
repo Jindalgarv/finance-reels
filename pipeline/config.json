@@ -13,5 +13,6 @@
   "posting_slots_ist": [
     "12:30",
     "19:30"
-  ]
+  ],
+  "media_mode": "resumable"
 }
