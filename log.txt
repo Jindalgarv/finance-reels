@@ -1,0 +1,11 @@
+edge-madhur-male: ok
+edge-swara-female: ok
+edge voices: en-AU-WilliamMultilingualNeural, en-IN-NeerjaExpressiveNeural, en-IN-NeerjaNeural, en-IN-PrabhatNeural, en-US-AndrewMultilingualNeural, en-US-AvaMultilingualNeural, en-US-BrianMultilingualNeural, en-US-EmmaMultilingualNeural, hi-IN-MadhurNeural, hi-IN-SwaraNeural, ko-KR-HyunsuMultilingualNeural
+gemini gemini-3.1-flash-tts-preview Puck: ok
+gemini gemini-3.1-flash-tts-preview Kore: ok
+gemini gemini-2.5-flash-preview-tts Puck: ok
+gemini gemini-2.5-flash-preview-tts Kore: ok
+sarvam bulbul:v3 shubh: ok
+sarvam bulbul:v3 ritu: ok
+sarvam bulbul:v2 abhilash: FAILED 400 Client Error: Bad Request for url: https://api.sarvam.ai/text-to-speech {"error":{"message":"Model 'bulbul:v2' has been deprecated. Please use 'bulbul:v3' instead.","code":"invalid_request_error","request_id":"20261219_6df6c6dc-2862-44c8-b36a-2ca9b0429e22"}}
+sarvam bulbul:v2 anushka: FAILED 400 Client Error: Bad Request for url: https://api.sarvam.ai/text-to-speech {"error":{"message":"Model 'bulbul:v2' has been deprecated. Please use 'bulbul:v3' instead.","code":"invalid_request_error","request_id":"20261219_162d2986-3332-4b16-9a1b-6296a6374e78"}}
