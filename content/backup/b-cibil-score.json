@@ -6,53 +6,59 @@
   "title": "The number banks check",
   "scenes": [
     {
-      "voiceover": "Before a bank gives you a loan or a credit card, it checks one 3-digit number about you.",
+      "voiceover": "Bank aapko loan ya credit card dene se pehle, aapka ek teen digit ka number zaroor check karta hai.",
       "visual": {
         "type": "title",
-        "text": "The 3-digit number banks check"
-      }
+        "text": "Bank ye 3-digit number dekhta hai"
+      },
+      "voiceover_deva": "बैंक आपको लोन या क्रेडिट कार्ड देने से पहले, आपका एक तीन डिजिट का नंबर ज़रूर चेक करता है."
     },
     {
-      "voiceover": "Your CIBIL score. It ranges from 300 to 900. The higher it is, the more lenders trust you to repay.",
-      "onscreen": "300 to 900",
+      "voiceover": "Woh hai aapka CIBIL score. Yeh teen sau se nau sau ke beech hota hai. Score jitna zyada, lenders ko utna bharosa ki aap paisa time pe lautaoge.",
+      "onscreen": "300 se 900",
       "visual": {
         "type": "image",
         "prompt": "friendly Indian bank officer reviewing a loan file at a desk"
-      }
+      },
+      "voiceover_deva": "वो है आपका सिबिल स्कोर. यह तीन सौ से नौ सौ के बीच होता है. स्कोर जितना ज़्यादा, लेंडर्स को उतना भरोसा कि आप पैसा टाइम पे लौटाओगे."
     },
     {
-      "voiceover": "Many lenders see 650 to 749 as good, and 750 and above as excellent.",
+      "voiceover": "Kaafi lenders chhe sau pachaas se saat sau unchaas ko good maante hain, aur saat sau pachaas ya usse upar ko excellent.",
       "onscreen": "750+ = excellent",
       "visual": {
         "type": "image",
         "prompt": "a large speedometer style gauge pointing to green high zone"
-      }
+      },
+      "voiceover_deva": "काफ़ी लेंडर्स छह सौ पचास से सात सौ उनचास को गुड मानते हैं, और सात सौ पचास या उससे ऊपर को एक्सीलेंट."
     },
     {
-      "voiceover": "The biggest factor is payment history. Paying every EMI and card bill on time matters the most.",
-      "onscreen": "Pay on time, every time",
+      "voiceover": "Sabse bada factor hai payment history. Har EMI aur card ka bill time pe bharna, yahi sabse zyada matter karta hai.",
+      "onscreen": "Har baar, time pe pay karo",
       "visual": {
         "type": "image",
         "prompt": "phone showing a payment success tick with a calendar in background"
-      }
+      },
+      "voiceover_deva": "सबसे बड़ा फैक्टर है पेमेंट हिस्ट्री. हर ई एम आई और कार्ड का बिल टाइम पे भरना, यही सबसे ज़्यादा मैटर करता है."
     },
     {
-      "voiceover": "Next is credit utilisation, meaning how much of your card limit you use each month. Using less of it usually looks better to lenders.",
-      "onscreen": "Don't max out your card",
+      "voiceover": "Doosra hai credit utilisation, matlab har mahine aap apni card limit ka kitna hissa use karte ho. Kam use karna, lenders ko usually better lagta hai.",
+      "onscreen": "Card limit full mat karo",
       "visual": {
         "type": "image",
         "prompt": "credit card with a half filled progress bar beside it"
-      }
+      },
+      "voiceover_deva": "दूसरा है क्रेडिट यूटिलाइज़ेशन, मतलब हर महीने आप अपनी कार्ड लिमिट का कितना हिस्सा यूज़ करते हो. कम यूज़ करना, लेंडर्स को यूज़ुअली बेटर लगता है."
     },
     {
-      "voiceover": "Also, avoid applying for many loans or cards at once, because new enquiries count too. Follow for one simple money idea every day.",
+      "voiceover": "Aur ek saath bahut saare loans ya cards ke liye apply mat karo, kyunki nayi enquiries bhi count hoti hain. Aise hi ek simple money idea roz ke liye, follow karo!",
       "visual": {
         "type": "image",
         "prompt": "stack of loan application forms with a stop hand sign"
-      }
+      },
+      "voiceover_deva": "और एक साथ बहुत सारे लोन्स या कार्ड्स के लिए अप्लाई मत करो, क्योंकि नई इन्क्वायरीज़ भी काउंट होती हैं. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फॉलो करो!"
     }
   ],
-  "caption": "Your CIBIL score (300 to 900) decides how easily you get loans and cards. Pay on time, use less of your limit, and don't apply for too many at once.",
+  "caption": "Aapka CIBIL score (300 se 900) decide karta hai ki loan aur card kitni aasaani se milega. Time pe pay karo, limit kam use karo, aur ek saath zyada apply mat karo. Save karo!",
   "hashtags": [
     "#personalfinance",
     "#moneytips",
@@ -75,5 +81,6 @@
     }
   ],
   "created_by": "claude",
-  "created_on": "2026-12-19"
+  "created_on": "2026-12-19",
+  "language": "hinglish"
 }

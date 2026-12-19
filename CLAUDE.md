@@ -1,6 +1,6 @@
 # Money Made Simple — daily reel writer
 
-Instagram account "Money Made Simple" (the handle is read from the Instagram API at render time). Audience: India, beginners, simple English.
+Instagram account "Money Made Simple" (the handle is read from the Instagram API at render time). Audience: India, beginners. Language: **Hinglish** (everyday Hindi-English mix, like talking to a friend).
 Goal: 2 reels a day, 45–60 seconds, one money idea each, explained so a 15-year-old gets it.
 Posting is fully automatic. There is no human review, so accuracy rules below are strict.
 
@@ -25,15 +25,21 @@ Posting is fully automatic. There is no human review, so accuracy rules below ar
 ## Script format
 
 See `content/queue/*.json` or `content/backup/*.json` for complete examples. Fields:
-`id, topic, category, hook_style, title, scenes[], caption, hashtags[], facts[], created_by, created_on`.
+`id, topic, category, hook_style, language ("hinglish"), title, scenes[], caption, hashtags[], facts[], created_by, created_on`.
+Each scene has `voiceover` (Roman Hinglish, used for the Gemini voice and the on-screen captions) and
+`voiceover_deva` (the same words in Devanagari, used if the backup Sarvam voice is needed).
 
 - `scenes`: 5–7 scenes; scene 0 is `{"type":"title","text":<hook, max 6 words>}`.
   Other visuals: `{"type":"image","prompt":<scene description; no text in image>}` or
   `{"type":"chart","chart":{kind:"bar"|"line", title, labels[], values[], unit, unitPosition, highlightIndex}}`.
   Use at least one chart when the idea has numbers. `onscreen` (optional, max 40 chars) is the key line shown big.
-- Voiceover total 110–135 words (about 55–60 seconds). Write for the ear: "12 percent", "one lakh rupees", short sentences.
+- Voiceover in Roman Hinglish, total 140–165 words (about 50–58 seconds with the Gemini voice).
+  Natural spoken Hinglish: Hindi sentence structure with common English words (salary, loan, EMI, savings,
+  return, percent). Avoid heavy/formal Hindi words. Write numbers as words for the ear: "chhe percent",
+  "tees hazaar rupaye", "ek lakh". Short sentences, conversational ("Socho...", "Matlab...", "Tension mat lo").
   Hook in the first sentence. One idea. One Indian everyday example with simple numbers. End with
-  "Follow for one simple money idea every day."
+  "Aise hi ek simple money idea roz ke liye, follow karo!"
+- `title` scene text, `onscreen`, chart titles/labels and `caption`: short Roman Hinglish, digits allowed (₹30,000, 6%).
 - `caption`: 1–3 short sentences that add value, plus a question or "save this". The pipeline appends
   the disclaimer, AI disclosure, sources and hashtags. 5–8 hashtags.
 - `category`: one of money-basics, saving, budgeting, investing-basics, credit, tax, insurance,

@@ -6,33 +6,35 @@
   "title": "Your ₹100 is shrinking",
   "scenes": [
     {
-      "voiceover": "Your 100 rupee note is losing value every year, even sitting safely in your wallet.",
+      "voiceover": "Aapka sau rupaye ka note har saal value kho raha hai, chahe wallet mein bilkul safe pada ho.",
       "visual": {
         "type": "title",
-        "text": "Your ₹100 is shrinking"
-      }
+        "text": "Aapka ₹100 chhota ho raha hai"
+      },
+      "voiceover_deva": "आपका सौ रुपये का नोट हर साल वैल्यू खो रहा है, चाहे वॉलेट में बिल्कुल सेफ पड़ा हो."
     },
     {
-      "voiceover": "That's inflation. Prices rise, so the same money buys less. SEBI's own example: at 6 percent inflation, something that costs 100 rupees today costs 106 next year.",
-      "onscreen": "₹100 today = ₹106 next year",
+      "voiceover": "Ise kehte hain inflation. Cheezon ke daam badhte hain, toh utne hi paise mein kam aata hai. SEBI ka hi example hai: chhe percent inflation pe, jo cheez aaj sau rupaye ki hai, woh agle saal ek sau chhe rupaye ki hogi.",
+      "onscreen": "₹100 aaj = ₹106 agle saal",
       "visual": {
         "type": "image",
         "prompt": "colourful Indian vegetable market stall with a shopkeeper"
-      }
+      },
+      "voiceover_deva": "इसे कहते हैं इन्फ्लेशन. चीज़ों के दाम बढ़ते हैं, तो उतने ही पैसे में कम आता है. सेबी का ही एग्ज़ाम्पल है: छह परसेंट इन्फ्लेशन पे, जो चीज़ आज सौ रुपये की है, वो अगले साल एक सौ छह रुपये की होगी."
     },
     {
-      "voiceover": "Now flip it. At 6 percent a year, 100 rupees buys only about 75 rupees' worth in 5 years, about 56 in 10, and just 31 in 20 years.",
+      "voiceover": "Ab ulta socho. Chhe percent saalana inflation pe, sau rupaye mein paanch saal baad sirf pachhattar rupaye jitna saamaan aayega, das saal baad chhappan, aur bees saal baad sirf iktees.",
       "visual": {
         "type": "chart",
         "chart": {
           "kind": "line",
-          "title": "What ₹100 buys at 6% inflation",
+          "title": "6% inflation pe ₹100 ki value",
           "labels": [
-            "Today",
-            "5y",
-            "10y",
-            "15y",
-            "20y"
+            "Aaj",
+            "5 saal",
+            "10 saal",
+            "15 saal",
+            "20 saal"
           ],
           "values": [
             100,
@@ -44,32 +46,37 @@
           "unit": "₹",
           "unitPosition": "prefix"
         }
-      }
+      },
+      "voiceover_deva": "अब उल्टा सोचो. छह परसेंट सालाना इन्फ्लेशन पे, सौ रुपये में पाँच साल बाद सिर्फ पचहत्तर रुपये जितना सामान आएगा, दस साल बाद छप्पन, और बीस साल बाद सिर्फ इकतीस."
     },
     {
-      "voiceover": "So cash that earns nothing isn't really safe. It's slowly shrinking.",
-      "onscreen": "0% growth = slow loss",
+      "voiceover": "Matlab jo cash kuch nahi kamaata, woh actually safe nahi hai. Woh dheere dheere chhota ho raha hai.",
+      "onscreen": "0% growth = dheere dheere loss",
       "visual": {
         "type": "image",
         "prompt": "stack of rupee notes inside a dusty locked safe"
-      }
+      },
+      "voiceover_deva": "मतलब जो कैश कुछ नहीं कमाता, वो एक्चुअली सेफ नहीं है. वो धीरे धीरे छोटा हो रहा है."
     },
     {
-      "voiceover": "The rule is simple: your savings need to grow faster than inflation. Compare what your savings earn with the inflation rate at least once a year.",
+      "voiceover": "Rule simple hai: aapki savings inflation se tez badhni chahiye. Saal mein kam se kam ek baar check karo ki aapki savings kitna kama rahi hai, aur inflation kitna hai.",
       "visual": {
         "type": "image",
         "prompt": "young Indian woman planning her budget on a laptop at home"
-      }
+      },
+      "voiceover_deva": "रूल सिंपल है: आपकी सेविंग्स इन्फ्लेशन से तेज़ बढ़नी चाहिए. साल में कम से कम एक बार चेक करो कि आपकी सेविंग्स कितना कमा रही है, और इन्फ्लेशन कितना है.",
+      "onscreen": "Savings > inflation"
     },
     {
-      "voiceover": "Check yours today. Follow for one simple money idea every day.",
+      "voiceover": "Aaj hi apna check karo. Aise hi ek simple money idea roz ke liye, follow karo!",
       "visual": {
         "type": "image",
         "prompt": "a calendar page with a small rupee coin and a checklist"
-      }
+      },
+      "voiceover_deva": "आज ही अपना चेक करो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फॉलो करो!"
     }
   ],
-  "caption": "Inflation quietly shrinks your money. At 6% a year, ₹100 buys only about ₹56 worth after 10 years. Is your money growing faster than prices?",
+  "caption": "Inflation chupchaap aapka paisa chhota karta hai. 6% saalana pe, ₹100 mein 10 saal baad sirf lagbhag ₹56 jitna aata hai. Kya aapka paisa daamon se tez badh raha hai?",
   "hashtags": [
     "#personalfinance",
     "#moneytips",
@@ -91,5 +98,6 @@
     }
   ],
   "created_by": "claude",
-  "created_on": "2026-12-19"
+  "created_on": "2026-12-19",
+  "language": "hinglish"
 }

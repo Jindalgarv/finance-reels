@@ -33,6 +33,8 @@ def validate(data: dict) -> list[str]:
     words = 0
     for i, s in enumerate(scenes):
         vo = (s.get("voiceover") or "").strip()
+        if data.get("language") == "hinglish" and not (s.get("voiceover_deva") or "").strip():
+            errs.append(f"scene {i}: hinglish script needs voiceover_deva")
         if not vo:
             errs.append(f"scene {i}: empty voiceover")
         words += len(vo.split())

@@ -14,5 +14,19 @@
     "12:30",
     "19:30"
   ],
-  "media_mode": "github"
+  "media_mode": "github",
+  "tts_engine": "gemini",
+  "gemini_voice": "Puck",
+  "gemini_models": [
+    "gemini-3.1-flash-tts-preview",
+    "gemini-2.5-flash-preview-tts"
+  ],
+  "tts_fallbacks": [
+    "sarvam",
+    "edge"
+  ],
+  "sarvam_speaker": "shubh",
+  "sarvam_model": "bulbul:v3",
+  "sarvam_pace": 1.1,
+  "language": "hinglish"
 }
