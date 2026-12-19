@@ -98,7 +98,7 @@ def image_cloudflare(prompt: str, dest: Path, cfg: dict) -> None:
         r = requests.post(
             url,
             headers={"Authorization": f"Bearer {token}"},
-            json={"prompt": full[:2000], "steps": 6, "seed": random.randint(1, 10**9)},
+            json={"prompt": full[:2000], "steps": 6},
             timeout=120,
         )
         if r.ok:

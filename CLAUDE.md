@@ -31,7 +31,7 @@ See `content/queue/*.json` or `content/backup/*.json` for complete examples. Fie
   Other visuals: `{"type":"image","prompt":<scene description; no text in image>}` or
   `{"type":"chart","chart":{kind:"bar"|"line", title, labels[], values[], unit, unitPosition, highlightIndex}}`.
   Use at least one chart when the idea has numbers. `onscreen` (optional, max 40 chars) is the key line shown big.
-- Voiceover total 110–150 words. Write for the ear: "12 percent", "one lakh rupees", short sentences.
+- Voiceover total 110–135 words (about 55–60 seconds). Write for the ear: "12 percent", "one lakh rupees", short sentences.
   Hook in the first sentence. One idea. One Indian everyday example with simple numbers. End with
   "Follow for one simple money idea every day."
 - `caption`: 1–3 short sentences that add value, plus a question or "save this". The pipeline appends
