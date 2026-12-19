@@ -1,8 +1,8 @@
 name: Refresh Instagram token
 
+# Only needed for 60-day Instagram-login tokens. The system-user token used now never
+# expires, so this runs only when started by hand.
 on:
-  schedule:
-    - cron: "0 3 * * 1" # every Monday; the token lasts 60 days
   workflow_dispatch:
 
 jobs:

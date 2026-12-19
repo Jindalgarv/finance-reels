@@ -24,7 +24,7 @@ def load_config() -> dict:
         try:
             import requests
             r = requests.get(
-                f"{cfg['graph_host']}/{os.environ['IG_USER_ID']}",
+                f"{os.environ.get('IG_GRAPH_HOST') or cfg['graph_host']}/{os.environ['IG_USER_ID']}",
                 params={"fields": "username", "access_token": os.environ["IG_ACCESS_TOKEN"]},
                 timeout=20,
             )

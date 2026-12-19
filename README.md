@@ -9,9 +9,9 @@ Instagram with the official API, then pulls insights nightly so the next day's s
 | ~6:00 AM | Write 2 scripts for tomorrow, update strategy | Claude scheduled task |
 | 12:30 PM, 7:30 PM | Render, quality gate, post | `.github/workflows/post-reel.yml` |
 | 5:00 AM | Pull insights | `.github/workflows/pull-insights.yml` |
-| Monday | Renew Instagram token | `.github/workflows/refresh-token.yml` |
 
-Secrets: `IG_ACCESS_TOKEN`, `IG_USER_ID`, `CF_ACCOUNT_ID`, `CF_API_TOKEN`, `GH_PAT`.
+
+Secrets: `IG_ACCESS_TOKEN` (never-expiring system-user token), `IG_USER_ID` (Instagram business account ID), `CF_ACCOUNT_ID`, `CF_API_TOKEN`.
 
 Local test without network: `REMOTION_BROWSER=/usr/bin/google-chrome python3 pipeline/run_slot.py --dry-run --mock --script content/queue/<file>.json`
 

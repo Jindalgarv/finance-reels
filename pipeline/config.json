@@ -8,7 +8,10 @@
   "image_style": "flat modern vector illustration, bold clean shapes, rich deep blue and purple palette with warm yellow accents, Indian everyday setting, soft lighting, vertical composition, no text, no letters, no numbers, no logos, no watermark",
   "min_seconds": 20,
   "max_seconds": 90,
-  "graph_host": "https://graph.instagram.com",
+  "graph_host": "https://graph.facebook.com",
   "ai_disclosure": "Made with AI voice and AI visuals. Facts checked against the sources listed by our team.",
-  "posting_slots_ist": ["12:30", "19:30"]
+  "posting_slots_ist": [
+    "12:30",
+    "19:30"
+  ]
 }

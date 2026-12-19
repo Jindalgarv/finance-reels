@@ -1,6 +1,9 @@
-"""Instagram API (Instagram Login) helpers: publish a Reel, read insights, refresh the token.
+"""Instagram API helpers: publish a Reel, read insights.
 
-Env: IG_ACCESS_TOKEN, IG_USER_ID
+Uses graph.facebook.com with a never-expiring system-user token (Meta's "Unified login"
+setup for new apps). Set IG_GRAPH_HOST=https://graph.instagram.com for an Instagram-login token.
+
+Env: IG_ACCESS_TOKEN (system-user token), IG_USER_ID (Instagram business account ID, 1784...)
 Docs: https://developers.facebook.com/docs/instagram-platform/content-publishing/
 """
 import os
@@ -12,7 +15,7 @@ import requests
 from common import load_config
 
 CFG = load_config()
-HOST = CFG["graph_host"]
+HOST = os.environ.get("IG_GRAPH_HOST") or CFG["graph_host"]
 
 
 def _token() -> str:
