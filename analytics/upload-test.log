@@ -1,0 +1,5 @@
+host https://graph.facebook.com size 10212430
+create: 200 {'id': '17875937007677902'} uri= https://rupload.facebook.com/ig-api-upload/v27.0/17875937007677902
+[faststart] upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+create: 200 {'id': '17875937220677902'} uri= https://rupload.facebook.com/ig-api-upload/v27.0/17875937220677902
+[bearer] upload: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
