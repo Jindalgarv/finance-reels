@@ -1,0 +1,19 @@
+== trying ../content/backup/b-cibil-score.json
+images enabled: True
+voice engine: gemini
+image report:
+  scene 1: ok (327837 bytes)
+  scene 2: ok (314277 bytes)
+  scene 3: ok (321780 bytes)
+  scene 4: ok (330460 bytes)
+  scene 5: ok (403163 bytes)
+dry run OK: /home/runner/work/finance-reels/finance-reels/out/b-cibil-score.mp4 (43.7s)
+caption preview:
+Aapka CIBIL score (300 se 900) decide karta hai ki loan aur card kitni aasaani se milega. Time pe pay karo, limit kam use karo, aur ek saath zyada apply mat karo. Save karo!
+
+For education only. Not financial advice.
+Made with AI voice and AI visuals. Facts checked against the sources listed by our team.
+Sources:
+- https://www.idfcfirst.bank.in/cibil-score/cibil-score-range
+
+#personalfinance #moneytips #financeindia #financialliteracy #savings #cibilscore #creditscore

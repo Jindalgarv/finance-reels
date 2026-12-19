@@ -1,0 +1,5 @@
+scene 1: ok (327837 bytes)
+scene 2: ok (314277 bytes)
+scene 3: ok (321780 bytes)
+scene 4: ok (330460 bytes)
+scene 5: ok (403163 bytes)
