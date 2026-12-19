@@ -45,7 +45,7 @@ jobs:
         if: always()
         run: |
           mkdir -p /tmp/preview && cp out/*.mp4 /tmp/preview/ 2>/dev/null || true
-          cp /tmp/dry-run.log /tmp/preview/ 2>/dev/null || true
+          cp /tmp/dry-run.log out/image-report.txt /tmp/preview/ 2>/dev/null || true
           cd /tmp/preview && git init -q -b preview && git add -A
           git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Preview ${{ github.run_id }}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" preview

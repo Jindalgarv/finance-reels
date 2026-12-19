@@ -123,7 +123,9 @@ def build(script_path: Path, mock: bool, out_mp4: Path | None) -> Path:
         shutil.rmtree(work)
     work.mkdir(parents=True)
 
-    use_images = not mock and os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN")
+    use_images = bool(not mock and os.environ.get("CF_ACCOUNT_ID") and os.environ.get("CF_API_TOKEN"))
+    print(f"images enabled: {use_images}", flush=True)
+    img_report = []
     scenes = []
     for i, s in enumerate(data["scenes"]):
         vo = s["voiceover"].strip()
@@ -138,8 +140,9 @@ def build(script_path: Path, mock: bool, out_mp4: Path | None) -> Path:
                 try:
                     image_cloudflare(v["prompt"], jpg, cfg)
                     visual = {"type": "image", "src": str(rel / jpg.name)}
+                    img_report.append(f"scene {i}: ok ({jpg.stat().st_size} bytes)")
                 except Exception as e:  # fall back to gradient rather than failing the reel
-                    print(f"warn: scene {i} image failed, using gradient: {e}", file=sys.stderr)
+                    img_report.append(f"scene {i}: FAILED {e}")
         else:
             visual = v
         scenes.append({
@@ -158,13 +161,16 @@ def build(script_path: Path, mock: bool, out_mp4: Path | None) -> Path:
         "music": "music/bg.mp3" if (PUBLIC / "music" / "bg.mp3").exists() else None,
         "scenes": scenes,
     }
+    print("image report:\n  " + "\n  ".join(img_report or ["no image scenes"]), flush=True)
+    (OUT).mkdir(parents=True, exist_ok=True)
+    (OUT / "image-report.txt").write_text("\n".join(img_report))
     props_path = work / "props.json"
     write_json(props_path, props)
 
     out_mp4 = out_mp4 or (OUT / f"{rid}.mp4")
     out_mp4.parent.mkdir(parents=True, exist_ok=True)
     cmd = ["npx", "remotion", "render", "remotion/index.ts", "Reel", str(out_mp4),
-           f"--props={props_path}", "--codec=h264", "--crf=20", "--audio-bitrate=192k"]
+           f"--props={props_path}", "--log=error", "--codec=h264", "--crf=20", "--audio-bitrate=192k"]
     if os.environ.get("REMOTION_BROWSER"):
         cmd.append(f"--browser-executable={os.environ['REMOTION_BROWSER']}")
     subprocess.run(cmd, cwd=ROOT, check=True)
