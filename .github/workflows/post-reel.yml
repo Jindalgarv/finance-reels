@@ -5,6 +5,9 @@ on:
     # 12:30 PM and 7:30 PM IST (cron is UTC; GitHub may start a few minutes late)
     - cron: "0 7 * * *"
     - cron: "0 14 * * *"
+  push:
+    branches: [main]
+    paths: ["triggers/post-now"]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -61,7 +64,9 @@ jobs:
           ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
-          cd pipeline && python run_slot.py $ARGS
+          set -o pipefail
+          mkdir -p analytics
+          cd pipeline && python run_slot.py $ARGS 2>&1 | tail -c 20000 | tee ../analytics/last-run.log
 
       - name: Upload video
         if: always()
@@ -77,7 +82,7 @@ jobs:
         run: |
           git config user.name "reels-bot"
           git config user.email "reels-bot@users.noreply.github.com"
-          git add content analytics
+          git add content analytics/posts.json analytics/last-run.log
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Post slot ${{ github.run_id }}"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
