@@ -1,0 +1,95 @@
+{
+  "id": "b-emergency-fund",
+  "topic": "Emergency fund",
+  "category": "saving",
+  "hook_style": "question",
+  "title": "Your money safety net",
+  "scenes": [
+    {
+      "voiceover": "If your income stopped tomorrow, how many months could you pay your bills?",
+      "visual": {
+        "type": "title",
+        "text": "If your income stopped tomorrow..."
+      }
+    },
+    {
+      "voiceover": "That's what an emergency fund is for. It's money kept aside only for surprises, like a job loss, a medical bill, or a sudden repair.",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian family at home calmly looking at a bill on the table"
+      }
+    },
+    {
+      "voiceover": "A common guideline is to save 3 to 6 months of your essential expenses. That means rent, food, bills and loan EMIs. Not shopping or holidays.",
+      "onscreen": "3 to 6 months of essentials",
+      "visual": {
+        "type": "image",
+        "prompt": "a house, a bowl of food, an electricity bulb and a loan document arranged neatly"
+      }
+    },
+    {
+      "voiceover": "So if your essentials cost 30,000 rupees a month, aim for 90,000 to 1.8 lakh rupees.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Essentials ₹30,000 a month",
+          "labels": [
+            "3 months",
+            "6 months"
+          ],
+          "values": [
+            90000,
+            180000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Don't panic if that feels big. Start small, add a fixed amount every month, and keep it somewhere safe and easy to reach, like a separate savings account.",
+      "onscreen": "Start small. Add monthly.",
+      "visual": {
+        "type": "image",
+        "prompt": "hand dropping coins into a glass jar labelled with a shield symbol"
+      }
+    },
+    {
+      "voiceover": "Keep it separate so you don't spend it by mistake. Follow for one simple money idea every day.",
+      "visual": {
+        "type": "image",
+        "prompt": "two separate piggy banks, one with a red cross shield symbol"
+      }
+    }
+  ],
+  "caption": "An emergency fund is your money safety net. A common rule: 3 to 6 months of essential expenses, kept separate and easy to reach. How many months do you have?",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#savings",
+    "#emergencyfund"
+  ],
+  "facts": [
+    {
+      "claim": "Experts often recommend saving 3 to 6 months of essential expenses",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "Keep it in a savings account: accessible but not too easy to spend",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "₹30,000 x 3 = ₹90,000; x 6 = ₹1,80,000 (computed)",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-19"
+}

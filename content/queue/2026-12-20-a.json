@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-20-a",
+  "topic": "Rule of 72",
+  "category": "investing-basics",
+  "hook_style": "question",
+  "title": "The Rule of 72",
+  "scenes": [
+    {
+      "voiceover": "Want to know how fast your money can double? You only need one number: 72.",
+      "visual": {
+        "type": "title",
+        "text": "How fast does your money double?"
+      }
+    },
+    {
+      "voiceover": "It's called the Rule of 72. Take 72 and divide it by the yearly return you earn. The answer is roughly how many years your money takes to double.",
+      "onscreen": "72 ÷ yearly return = years",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian man at a wooden desk looking at a calculator with a curious smile"
+      }
+    },
+    {
+      "voiceover": "Say your money grows at 12 percent a year. 72 divided by 12 is 6. So one lakh rupees becomes about two lakh in 6 years, about four lakh in 12, and nearly eight lakh in 18.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹1 lakh growing at 12% a year",
+          "labels": [
+            "Today",
+            "6 yrs",
+            "12 yrs",
+            "18 yrs"
+          ],
+          "values": [
+            1,
+            1.97,
+            3.9,
+            7.69
+          ],
+          "unit": " lakh",
+          "unitPosition": "suffix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "At 8 percent, it doubles in about 9 years. At 6 percent, about 12 years.",
+      "onscreen": "8%: 9 yrs. 6%: 12 yrs.",
+      "visual": {
+        "type": "image",
+        "prompt": "a cute piggy bank racing a slow snail on a road, playful"
+      }
+    },
+    {
+      "voiceover": "It works for prices too. If prices rise 6 percent a year, they double in about 12 years. So your money needs to grow faster than that.",
+      "onscreen": "Prices double too",
+      "visual": {
+        "type": "image",
+        "prompt": "shopping cart with groceries and an upward arrow, Indian supermarket"
+      }
+    },
+    {
+      "voiceover": "One catch: it's an estimate. It works best between about 4 and 15 percent, and returns are never guaranteed. Follow for one simple money idea every day.",
+      "visual": {
+        "type": "image",
+        "prompt": "a yellow sticky note on a fridge with a small piggy bank beside it"
+      }
+    }
+  ],
+  "caption": "How long until your money doubles? Divide 72 by the yearly return. At 12%, about 6 years. At 8%, about 9. Save this for later.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#savings",
+    "#compounding",
+    "#ruleof72"
+  ],
+  "facts": [
+    {
+      "claim": "Years to double ≈ 72 ÷ annual rate; works best between about 4% and 15%; an estimate, not guaranteed",
+      "source": "https://mf.nipponindiaim.com/investoreducation/what-is-rule-of-72",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "At 8% doubling takes about 9 years (72/8)",
+      "source": "https://mf.nipponindiaim.com/investoreducation/what-is-rule-of-72",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "₹1 lakh at 12% a year: 1.97 lakh after 6 years, 3.90 after 12, 7.69 after 18 (computed 1.12^n)",
+      "source": "https://mf.nipponindiaim.com/investoreducation/what-is-rule-of-72",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "6% inflation example: ₹100 item costs ₹106 next year",
+      "source": "https://investor.sebi.gov.in/moneymatters-inflation.html",
+      "checked_on": "2026-12-19"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-19"
+}

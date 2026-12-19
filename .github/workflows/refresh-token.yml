@@ -1,0 +1,27 @@
+name: Refresh Instagram token
+
+on:
+  schedule:
+    - cron: "0 3 * * 1" # every Monday; the token lasts 60 days
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r pipeline/requirements.txt
+      - name: Refresh and store
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          TOKEN_OUT: ${{ runner.temp }}/tok
+        run: |
+          cd pipeline && python refresh_token.py
+          gh secret set IG_ACCESS_TOKEN --repo "${{ github.repository }}" < "$TOKEN_OUT"
+          rm -f "$TOKEN_OUT"

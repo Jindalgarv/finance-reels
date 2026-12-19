@@ -1,0 +1,6 @@
+node_modules/
+out/
+public/build/
+__pycache__/
+*.pyc
+new_token.txt

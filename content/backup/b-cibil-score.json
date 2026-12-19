@@ -1,0 +1,79 @@
+{
+  "id": "b-cibil-score",
+  "topic": "CIBIL score basics",
+  "category": "credit",
+  "hook_style": "curiosity",
+  "title": "The number banks check",
+  "scenes": [
+    {
+      "voiceover": "Before a bank gives you a loan or a credit card, it checks one 3-digit number about you.",
+      "visual": {
+        "type": "title",
+        "text": "The 3-digit number banks check"
+      }
+    },
+    {
+      "voiceover": "Your CIBIL score. It ranges from 300 to 900. The higher it is, the more lenders trust you to repay.",
+      "onscreen": "300 to 900",
+      "visual": {
+        "type": "image",
+        "prompt": "friendly Indian bank officer reviewing a loan file at a desk"
+      }
+    },
+    {
+      "voiceover": "Many lenders see 650 to 749 as good, and 750 and above as excellent.",
+      "onscreen": "750+ = excellent",
+      "visual": {
+        "type": "image",
+        "prompt": "a large speedometer style gauge pointing to green high zone"
+      }
+    },
+    {
+      "voiceover": "The biggest factor is payment history. Paying every EMI and card bill on time matters the most.",
+      "onscreen": "Pay on time, every time",
+      "visual": {
+        "type": "image",
+        "prompt": "phone showing a payment success tick with a calendar in background"
+      }
+    },
+    {
+      "voiceover": "Next is credit utilisation, meaning how much of your card limit you use each month. Using less of it usually looks better to lenders.",
+      "onscreen": "Don't max out your card",
+      "visual": {
+        "type": "image",
+        "prompt": "credit card with a half filled progress bar beside it"
+      }
+    },
+    {
+      "voiceover": "Also, avoid applying for many loans or cards at once, because new enquiries count too. Follow for one simple money idea every day.",
+      "visual": {
+        "type": "image",
+        "prompt": "stack of loan application forms with a stop hand sign"
+      }
+    }
+  ],
+  "caption": "Your CIBIL score (300 to 900) decides how easily you get loans and cards. Pay on time, use less of your limit, and don't apply for too many at once.",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#savings",
+    "#cibilscore",
+    "#creditscore"
+  ],
+  "facts": [
+    {
+      "claim": "CIBIL score range is 300 to 900; 650-749 good, 750-900 excellent",
+      "source": "https://www.idfcfirst.bank.in/cibil-score/cibil-score-range",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "Factors: payment history (most weight), credit utilisation, length of history, credit mix, new enquiries",
+      "source": "https://www.idfcfirst.bank.in/cibil-score/cibil-score-range",
+      "checked_on": "2026-12-19"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-19"
+}

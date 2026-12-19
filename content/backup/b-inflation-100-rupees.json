@@ -1,0 +1,95 @@
+{
+  "id": "b-inflation-100-rupees",
+  "topic": "Inflation and purchasing power",
+  "category": "money-basics",
+  "hook_style": "shock",
+  "title": "Your ₹100 is shrinking",
+  "scenes": [
+    {
+      "voiceover": "Your 100 rupee note is losing value every year, even sitting safely in your wallet.",
+      "visual": {
+        "type": "title",
+        "text": "Your ₹100 is shrinking"
+      }
+    },
+    {
+      "voiceover": "That's inflation. Prices rise, so the same money buys less. SEBI's own example: at 6 percent inflation, something that costs 100 rupees today costs 106 next year.",
+      "onscreen": "₹100 today = ₹106 next year",
+      "visual": {
+        "type": "image",
+        "prompt": "colourful Indian vegetable market stall with a shopkeeper"
+      }
+    },
+    {
+      "voiceover": "Now flip it. At 6 percent a year, 100 rupees buys only about 75 rupees' worth in 5 years, about 56 in 10, and just 31 in 20 years.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "line",
+          "title": "What ₹100 buys at 6% inflation",
+          "labels": [
+            "Today",
+            "5y",
+            "10y",
+            "15y",
+            "20y"
+          ],
+          "values": [
+            100,
+            74.7,
+            55.8,
+            41.7,
+            31.2
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix"
+        }
+      }
+    },
+    {
+      "voiceover": "So cash that earns nothing isn't really safe. It's slowly shrinking.",
+      "onscreen": "0% growth = slow loss",
+      "visual": {
+        "type": "image",
+        "prompt": "stack of rupee notes inside a dusty locked safe"
+      }
+    },
+    {
+      "voiceover": "The rule is simple: your savings need to grow faster than inflation. Compare what your savings earn with the inflation rate at least once a year.",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman planning her budget on a laptop at home"
+      }
+    },
+    {
+      "voiceover": "Check yours today. Follow for one simple money idea every day.",
+      "visual": {
+        "type": "image",
+        "prompt": "a calendar page with a small rupee coin and a checklist"
+      }
+    }
+  ],
+  "caption": "Inflation quietly shrinks your money. At 6% a year, ₹100 buys only about ₹56 worth after 10 years. Is your money growing faster than prices?",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#savings",
+    "#inflation"
+  ],
+  "facts": [
+    {
+      "claim": "Inflation reduces what the same money can buy; at 6% an item costing ₹100 costs ₹106 next year",
+      "source": "https://investor.sebi.gov.in/moneymatters-inflation.html",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "At 6% inflation, ₹100 buys ₹74.7 worth after 5 yrs, ₹55.8 after 10, ₹41.7 after 15, ₹31.2 after 20 (computed 100/1.06^n)",
+      "source": "https://investor.sebi.gov.in/moneymatters-inflation.html",
+      "checked_on": "2026-12-19"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-19"
+}
