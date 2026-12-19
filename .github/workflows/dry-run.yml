@@ -37,9 +37,13 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
         run: |
           set -o pipefail
-          SCRIPT=$(cat triggers/dry-run | head -1)
+          SCRIPT=$(sed -n 1p triggers/dry-run)
+          export TTS_ENGINE=$(sed -n 2p triggers/dry-run)
+          V=$(sed -n 3p triggers/dry-run); [ -n "$V" ] && export TTS_VOICE="$V"
           cd pipeline && python run_slot.py --dry-run ${SCRIPT:+--script ../$SCRIPT} 2>&1 | tail -c 20000 | tee /tmp/dry-run.log
       - name: Publish preview to the preview branch
         if: always()

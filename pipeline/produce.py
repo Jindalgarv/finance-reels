@@ -22,6 +22,7 @@ from pathlib import Path
 import requests
 
 from common import OUT, PUBLIC, ROOT, load_config, media_duration, read_json, write_json
+from tts_engines import estimate_words, gemini_tts, sarvam_tts, split_scenes
 
 
 # ---------------- Voice ----------------
@@ -87,6 +88,32 @@ def clean_words(words: list[dict], text: str) -> list[dict]:
     return out
 
 
+def whole_script_voice(data: dict, texts: list[str], work: Path, cfg: dict, mock: bool):
+    """Gemini or Sarvam voice for the whole script in one request, split per scene.
+    Returns [(mp3, duration)] or None to fall back to per-scene edge-tts."""
+    if mock:
+        return None
+    engine0 = os.environ.get("TTS_ENGINE") or cfg.get("tts_engine", "edge")
+    order = [engine0] + [e for e in cfg.get("tts_fallbacks", []) if e != engine0]
+    full = work / "voice_full.wav"
+    for engine in order:
+        try:
+            if engine == "gemini" and os.environ.get("GEMINI_API_KEY"):
+                gemini_tts("\n".join(texts), full, cfg)
+            elif engine == "sarvam" and os.environ.get("SARVAM_API_KEY"):
+                deva = [s.get("voiceover_deva") or s["voiceover"] for s in data["scenes"]]
+                sarvam_tts("\n".join(deva), full, cfg)
+            elif engine == "edge":
+                return None
+            else:
+                continue
+            print(f"voice engine: {engine}", flush=True)
+            return split_scenes(full, texts, work)
+        except Exception as e:
+            print(f"voice engine {engine} failed: {e}", flush=True)
+    return None
+
+
 # ---------------- Images ----------------
 
 def image_cloudflare(prompt: str, dest: Path, cfg: dict) -> None:
@@ -127,11 +154,17 @@ def build(script_path: Path, mock: bool, out_mp4: Path | None) -> Path:
     print(f"images enabled: {use_images}", flush=True)
     img_report = []
     scenes = []
+    texts = [s["voiceover"].strip() for s in data["scenes"]]
+    voiced = whole_script_voice(data, texts, work, cfg, mock)
     for i, s in enumerate(data["scenes"]):
-        vo = s["voiceover"].strip()
-        mp3 = work / f"s{i}.mp3"
-        words = clean_words(tts(vo, mp3, cfg, mock), vo)
-        dur = media_duration(mp3)
+        vo = texts[i]
+        if voiced:
+            mp3, dur = voiced[i]
+            words = estimate_words(mp3, vo)
+        else:
+            mp3 = work / f"s{i}.mp3"
+            words = clean_words(tts(vo, mp3, cfg, mock), vo)
+            dur = media_duration(mp3)
         v = s["visual"]
         if v["type"] == "image":
             visual = {"type": "gradient"}

@@ -1,0 +1,103 @@
+{
+  "id": "hinglish-emergency-fund",
+  "topic": "Emergency fund",
+  "category": "saving",
+  "hook_style": "question",
+  "title": "Your money safety net",
+  "scenes": [
+    {
+      "voiceover": "Socho, agar kal se aapki salary band ho jaaye, toh kitne mahine tak aap apne bills bhar paoge?",
+      "visual": {
+        "type": "title",
+        "text": "Salary band ho jaaye toh?"
+      },
+      "voiceover_deva": "सोचो, अगर कल से आपकी सैलरी बंद हो जाए, तो कितने महीने तक आप अपने बिल्स भर पाओगे?",
+      "onscreen": "Salary band ho jaaye toh?"
+    },
+    {
+      "voiceover": "Isi ke liye hota hai emergency fund. Yeh paisa sirf surprises ke liye rakha jaata hai, jaise job loss, hospital ka bill, ya achanak koi repair.",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian family at home calmly looking at a bill on the table"
+      },
+      "voiceover_deva": "इसी के लिए होता है इमरजेंसी फंड. यह पैसा सिर्फ सरप्राइज़ेज़ के लिए रखा जाता है, जैसे जॉब लॉस, हॉस्पिटल का बिल, या अचानक कोई रिपेयर."
+    },
+    {
+      "voiceover": "Ek common rule hai, apne zaroori kharchon ke teen se chhe mahine jitna paisa bachao. Matlab rent, khaana, bills aur loan ki EMI. Shopping ya trips nahi.",
+      "onscreen": "3 se 6 mahine ke zaroori kharche",
+      "visual": {
+        "type": "image",
+        "prompt": "a house, a bowl of food, an electricity bulb and a loan document arranged neatly"
+      },
+      "voiceover_deva": "एक कॉमन रूल है, अपने ज़रूरी खर्चों के तीन से छह महीने जितना पैसा बचाओ. मतलब रेंट, खाना, बिल्स और लोन की ई एम आई. शॉपिंग या ट्रिप्स नहीं."
+    },
+    {
+      "voiceover": "Toh agar aapke zaroori kharche tees hazaar rupaye mahina hain, toh target rakho nabbe hazaar se ek lakh assi hazaar rupaye.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Kharche ₹30,000 mahina",
+          "labels": [
+            "3 mahine",
+            "6 mahine"
+          ],
+          "values": [
+            90000,
+            180000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      },
+      "voiceover_deva": "तो अगर आपके ज़रूरी खर्चे तीस हज़ार रुपये महीना हैं, तो टारगेट रखो नब्बे हज़ार से एक लाख अस्सी हज़ार रुपये."
+    },
+    {
+      "voiceover": "Amount bada lag raha hai? Tension mat lo. Chhota start karo, har mahine ek fixed amount daalo, aur ise ek alag savings account mein rakho, jahan se zaroorat pe turant nikaal sako.",
+      "onscreen": "Chhota start karo. Har mahine daalo.",
+      "visual": {
+        "type": "image",
+        "prompt": "hand dropping coins into a glass jar labelled with a shield symbol"
+      },
+      "voiceover_deva": "अमाउंट बड़ा लग रहा है? टेंशन मत लो. छोटा स्टार्ट करो, हर महीने एक फिक्स्ड अमाउंट डालो, और इसे एक अलग सेविंग्स अकाउंट में रखो, जहाँ से ज़रूरत पे तुरंत निकाल सको."
+    },
+    {
+      "voiceover": "Alag rakhoge toh galti se kharch nahi hoga. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "visual": {
+        "type": "image",
+        "prompt": "two separate piggy banks, one with a red cross shield symbol"
+      },
+      "voiceover_deva": "अलग रखोगे तो गलती से खर्च नहीं होगा. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फॉलो करो!"
+    }
+  ],
+  "caption": "Emergency fund aapka money safety net hai. Common rule: 3 se 6 mahine ke zaroori kharche, alag aur easy-to-reach account mein. Aapke paas kitne mahine ka fund hai?",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#savings",
+    "#emergencyfund"
+  ],
+  "facts": [
+    {
+      "claim": "Experts often recommend saving 3 to 6 months of essential expenses",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "Keep it in a savings account: accessible but not too easy to spend",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    },
+    {
+      "claim": "₹30,000 x 3 = ₹90,000; x 6 = ₹1,80,000 (computed)",
+      "source": "https://www.stlouisfed.org/publications/page-one-economics/2025/sep/when-unexpected-happens-be-ready-with-emergency-fund",
+      "checked_on": "2026-12-19"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-19",
+  "language": "hinglish"
+}
