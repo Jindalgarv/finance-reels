@@ -19,6 +19,19 @@ def load_config() -> dict:
     cfg = json.loads((ROOT / "pipeline" / "config.json").read_text())
     if os.environ.get("IG_HANDLE"):
         cfg["handle"] = os.environ["IG_HANDLE"]
+    elif os.environ.get("IG_ACCESS_TOKEN") and os.environ.get("IG_USER_ID"):
+        # use the account's real username so a handle change needs no code edit
+        try:
+            import requests
+            r = requests.get(
+                f"{cfg['graph_host']}/{os.environ['IG_USER_ID']}",
+                params={"fields": "username", "access_token": os.environ["IG_ACCESS_TOKEN"]},
+                timeout=20,
+            )
+            if r.ok and r.json().get("username"):
+                cfg["handle"] = "@" + r.json()["username"]
+        except Exception:
+            pass
     return cfg
 
 

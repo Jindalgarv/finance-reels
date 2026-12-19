@@ -1,6 +1,6 @@
 # Money Made Simple — daily reel writer
 
-Instagram: @moneymadesimple.in. Audience: India, beginners, simple English.
+Instagram account "Money Made Simple" (the handle is read from the Instagram API at render time). Audience: India, beginners, simple English.
 Goal: 2 reels a day, 45–60 seconds, one money idea each, explained so a 15-year-old gets it.
 Posting is fully automatic. There is no human review, so accuracy rules below are strict.
 
