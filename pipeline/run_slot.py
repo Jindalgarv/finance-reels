@@ -53,11 +53,12 @@ def host_publicly(mp4: Path) -> str | None:
     work.mkdir()
     shutil.copy(mp4, work / mp4.name)
     run = lambda *a: subprocess.run(a, cwd=work, check=True)
-    run("git", "init", "-q", "-b", "media")
+    branch = os.environ.get("MEDIA_BRANCH", "media")
+    run("git", "init", "-q", "-b", branch)
     run("git", "add", "-A")
     run("git", "-c", "user.name=reels-bot", "-c", "user.email=reels-bot@users.noreply.github.com", "commit", "-qm", "media")
-    run("git", "push", "-qf", f"https://x-access-token:{token}@github.com/{repo}", "media")
-    url = f"https://raw.githubusercontent.com/{repo}/media/{mp4.name}"
+    run("git", "push", "-qf", f"https://x-access-token:{token}@github.com/{repo}", branch)
+    url = f"https://raw.githubusercontent.com/{repo}/{branch}/{mp4.name}"
     for _ in range(12):  # wait until the raw URL serves the file
         try:
             if requests.head(url, timeout=20, allow_redirects=True).ok:

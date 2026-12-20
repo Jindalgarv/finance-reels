@@ -1,0 +1,78 @@
+name: Story post
+
+on:
+  schedule:
+    # 9:00 AM, 3:00 PM and 9:30 PM IST, each with two later backup tries (GitHub runs schedules late)
+    - cron: "33 3 * * *"
+    - cron: "3 4 * * *"
+    - cron: "33 4 * * *"
+    - cron: "33 9 * * *"
+    - cron: "3 10 * * *"
+    - cron: "33 10 * * *"
+    - cron: "3 16 * * *"
+    - cron: "33 16 * * *"
+    - cron: "3 17 * * *"
+  push:
+    branches: [main]
+    paths: ["triggers/story-dry-run", "triggers/story-post-now"]
+
+concurrency:
+  group: repo-writer
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-noto-color-emoji
+      - run: |
+          npm ci
+          npx remotion browser ensure
+          pip install -r pipeline/requirements.txt
+      - name: Render and post the next episode
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+          MEDIA_MODE: github
+          MEDIA_BRANCH: media-story
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          export IG_USER_ID=$(python -c "import json;print(json.load(open('pipeline/config.json'))['story_ig_user_id'])")
+          ARGS=""
+          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--min-gap-hours 3"; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q "triggers/story-dry-run"; then
+            ARGS="--dry-run"; EP=$(sed -n 1p triggers/story-dry-run); [ -n "$EP" ] && ARGS="$ARGS --episode $EP"
+            E=$(sed -n 2p triggers/story-dry-run); [ -n "$E" ] && export STORY_TTS="$E"
+          fi
+          set -o pipefail
+          mkdir -p analytics
+          cd pipeline && python story_slot.py $ARGS 2>&1 | tail -c 20000 | tee ../analytics/story-last-run.log
+      - name: Save preview and log
+        if: always()
+        run: |
+          mkdir -p /tmp/preview && cp out/*.mp4 analytics/story-last-run.log /tmp/preview/ 2>/dev/null || true
+          (cd /tmp/preview && git init -q -b story-preview && git add -A && git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Story preview ${{ github.run_id }}" && git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" story-preview) || true
+          git config user.name "reels-bot"; git config user.email "reels-bot@users.noreply.github.com"
+          git add analytics/story-posts.json analytics/story-last-run.log 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "Story post log"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

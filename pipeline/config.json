@@ -28,5 +28,7 @@
   "sarvam_model": "bulbul:v3",
   "sarvam_pace": 1.1,
   "language": "hinglish",
-  "story_ig_user_id": "17841454530245029"
+  "story_ig_user_id": "17841454530245029",
+  "story_image_style": "cinematic digital painting, Indian TV drama mood, dramatic lighting, rich warm colors, vertical composition, highly detailed faces, no text, no letters, no watermark",
+  "story_live": false
 }

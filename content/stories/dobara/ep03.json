@@ -1,0 +1,85 @@
+{
+  "story": "dobara",
+  "episode": 3,
+  "title": "Engagement dinner",
+  "caption": "Sabke saamne muskurana tha... tabhi aaya woh aadmi jo uske funeral pe aaya tha. Kaun hai Kabir?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko yakeen ho gaya ki sab kuch dobara ho raha hai. Aaj raat engagement dinner tha. Aur use sabke saamne muskurana tha.",
+      "deva": "पिछले एपिसोड में, अनन्या को यक़ीन हो गया कि सब कुछ दोबारा हो रहा है। आज रात एंगेजमेंट डिनर था। और उसे सबके सामने मुस्कुराना था।",
+      "image": "a rooftop restaurant in Jaipur at night with a long candle-lit table, guests in festive Indian clothes, palace lights in the background"
+    },
+    {
+      "who": "vikram",
+      "text": "Ek toast! Us ladki ke naam, jiske bina meri zindagi adhoori hai. Ananya!",
+      "deva": "एक टोस्ट! उस लड़की के नाम, जिसके बिना मेरी ज़िंदगी अधूरी है। अनन्या!",
+      "image": "{vikram} standing and raising a glass in a toast at a candle-lit dinner table, charming smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Taaliyan bajin. Riya ne sabse zor se taali bajai. Ananya ne glass uthaya.",
+      "deva": "तालियाँ बजीं। रिया ने सबसे ज़ोर से ताली बजाई। अनन्या ने ग्लास उठाया।"
+    },
+    {
+      "who": "ananya",
+      "text": "Aur us aadmi ke naam... jo mujhe mujhse behtar jaanta hai. Hai na, Vikram?",
+      "deva": "और उस आदमी के नाम... जो मुझे मुझसे बेहतर जानता है। है ना, विक्रम?",
+      "image": "{ananya} in an elegant saree raising a glass with a cold, knowing smile at a dinner table"
+    },
+    {
+      "who": "vikram",
+      "text": "Bilkul. Tumhari har baat jaanta hoon.",
+      "deva": "बिल्कुल। तुम्हारी हर बात जानता हूँ।"
+    },
+    {
+      "who": "narrator",
+      "text": "Nahi Vikram. Ab tum kuch nahi jaante. Tabhi poore hall mein achanak khamoshi chha gayi.",
+      "deva": "नहीं विक्रम। अब तुम कुछ नहीं जानते। तभी पूरे हॉल में अचानक ख़ामोशी छा गई।"
+    },
+    {
+      "who": "mahendra",
+      "text": "Kabir Shekhawat? Isse kisne bulaya?",
+      "deva": "कबीर शेखावत? इसे किसने बुलाया?",
+      "image": "{kabir} standing at the entrance of a rooftop restaurant at night, guests turning to stare, dramatic backlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir Shekhawat. Shehar ka sabse khatarnak businessman. Rathore family ka sabse bada rival. Woh seedha Ananya ki taraf aaya.",
+      "deva": "कबीर शेखावत। शहर का सबसे ख़तरनाक बिज़नेसमैन। राठौर फ़ैमिली का सबसे बड़ा राइवल। वो सीधा अनन्या की तरफ़ आया।"
+    },
+    {
+      "who": "kabir",
+      "text": "Congratulations, Miss Rathore.",
+      "deva": "कांग्रैचुलेशंस, मिस राठौर।",
+      "image": "{kabir} and {ananya} face to face at a candle-lit party, intense eye contact, tension"
+    },
+    {
+      "who": "ananya",
+      "text": "Aapko invite kiya tha kisi ne?",
+      "deva": "आपको इनवाइट किया था किसी ने?"
+    },
+    {
+      "who": "kabir",
+      "text": "Nahi. Par kuch cheezein bina invite ke dekhni padti hain.",
+      "deva": "नहीं। पर कुछ चीज़ें बिना इनवाइट के देखनी पड़ती हैं।"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ko yaad aaya... pichhli zindagi mein, uske funeral par sirf ek baahar ka aadmi aaya tha. Yahi aadmi.",
+      "deva": "अनन्या को याद आया... पिछली ज़िंदगी में, उसके फ़्यूनरल पर सिर्फ़ एक बाहर का आदमी आया था। यही आदमी।",
+      "image": "{kabir} standing alone in the rain near a funeral pyre site at dusk, grey sky, sad, seen from far away"
+    },
+    {
+      "who": "kabir",
+      "text": "Ek baat bataun? Tum kal tak aisi nahi thi. Tum... badli hui lag rahi ho.",
+      "deva": "एक बात बताऊँ? तुम कल तक ऐसी नहीं थी। तुम... बदली हुई लग रही हो।",
+      "image": "close-up of {kabir} leaning in and whispering, mysterious half smile, candle light"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ko kaise pata chala? Agle episode mein. Follow karo.",
+      "deva": "कबीर को कैसे पता चला? अगले एपिसोड में। फ़ॉलो करो।"
+    }
+  ]
+}

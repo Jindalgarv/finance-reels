@@ -2,41 +2,49 @@
   "narrator": {
     "gemini": "Charon",
     "sarvam": "varun",
-    "direction": "a deep, slow, suspenseful Hindi audio-drama narrator, dramatic pauses, low intensity that builds"
+    "direction": "a deep, slow, suspenseful Hindi audio-drama narrator, dramatic pauses, low intensity that builds",
+    "look": ""
   },
   "ananya": {
     "gemini": "Kore",
     "sarvam": "ritu",
-    "direction": "a 24-year-old Indian woman, emotional and scared in the past, quietly fierce and cold when angry"
+    "direction": "a 24-year-old Indian woman, emotional and scared in the past, quietly fierce and cold when angry",
+    "look": "Ananya, a 24-year-old Indian woman with long black hair, wheatish skin, big expressive eyes and a small nose stud"
   },
   "vikram": {
     "gemini": "Algieba",
     "sarvam": "rohan",
-    "direction": "a charming 28-year-old Indian man, smooth and sweet on the surface, a hidden menace"
+    "direction": "a charming 28-year-old Indian man, smooth and sweet on the surface, a hidden menace",
+    "look": "Vikram, a handsome 28-year-old Indian man with short styled hair, light stubble and a charming smile"
   },
   "riya": {
     "gemini": "Autonoe",
     "sarvam": "priya",
-    "direction": "a 24-year-old middle-class girl from Jaipur, casual desi Hindi accent, not posh, not anglicised, talks like a normal college friend from a small city, sweet on top with a cruel edge when revealing secrets"
+    "direction": "a 24-year-old middle-class girl from Jaipur, casual desi Hindi accent, not posh, not anglicised, talks like a normal college friend from a small city, sweet on top with a cruel edge when revealing secrets",
+    "look": "Riya, a 24-year-old Indian woman with shoulder-length wavy brown hair, bangs and kohl-lined eyes"
   },
   "kabir": {
     "gemini": "Algenib",
     "sarvam": "kabir",
-    "direction": "a 30-year-old brooding Indian businessman, low, slow, gravelly, few words"
+    "direction": "a 30-year-old brooding Indian businessman, low, slow, gravelly, few words",
+    "look": "Kabir, a tall 30-year-old Indian man with a sharp jaw, short trimmed beard, intense dark eyes, wearing a black bandhgala"
   },
   "papa": {
     "gemini": "Orus",
     "sarvam": "ratan",
-    "direction": "a warm, affectionate 55-year-old Indian father calling his daughter from downstairs"
+    "direction": "a warm, affectionate 55-year-old Indian father calling his daughter from downstairs",
+    "look": "Papa, a 55-year-old Indian man with a grey moustache, spectacles and a kind face, wearing a white kurta"
   },
   "mahendra": {
     "gemini": "Gacrux",
     "sarvam": "vijay",
-    "direction": "a 50-year-old Indian uncle, kind and mature on the surface, controlled"
+    "direction": "a 50-year-old Indian uncle, kind and mature on the surface, controlled",
+    "look": "Mahendra, a 50-year-old Indian man with salt-and-pepper hair and a thick moustache, wearing a beige kurta with a shawl"
   },
   "dadi": {
     "gemini": "Sulafat",
     "sarvam": "roopa",
-    "direction": "an old, warm, sharp Indian grandmother"
+    "direction": "an old, warm, sharp Indian grandmother",
+    "look": "Dadi, a 78-year-old Indian grandmother with white hair in a bun, round glasses and a cotton saree"
   }
 }

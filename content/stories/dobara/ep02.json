@@ -1,0 +1,79 @@
+{
+  "story": "dobara",
+  "episode": 2,
+  "title": "Sab kuch wohi hai",
+  "caption": "Ek ek shabd wahi. Ab Ananya jaanti hai yeh sapna nahi hai. Kya woh is baar bach payegi?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ki shaadi ki raat hatya hui... aur woh tees din pehle jaag gayi. Ab seedhiyon ke neeche khada tha uska qaatil.",
+      "deva": "पिछले एपिसोड में, अनन्या की शादी की रात हत्या हुई... और वो तीस दिन पहले जाग गई। अब सीढ़ियों के नीचे खड़ा था उसका क़ातिल।",
+      "image": "{vikram} standing at the bottom of a grand haveli staircase holding red roses, {ananya} walking down the stairs, morning light"
+    },
+    {
+      "who": "vikram",
+      "text": "Good morning, meri dulhan. Tumhare favourite laal gulab.",
+      "deva": "गुड मॉर्निंग, मेरी दुल्हन। तुम्हारे फ़ेवरेट लाल गुलाब।"
+    },
+    {
+      "who": "narrator",
+      "text": "Wahi gulab. Wahi muskaan. Pichhli zindagi mein bhi isi din, isi waqt, Vikram yahi gulab laaya tha.",
+      "deva": "वही गुलाब। वही मुस्कान। पिछली ज़िंदगी में भी इसी दिन, इसी वक़्त, विक्रम यही गुलाब लाया था।"
+    },
+    {
+      "who": "ananya",
+      "text": "Thank you, Vikram.",
+      "deva": "थैंक यू, विक्रम।",
+      "image": "close-up of {ananya} forcing a calm smile, eyes full of hidden anger, holding red roses"
+    },
+    {
+      "who": "narrator",
+      "text": "Uski awaaz nahi kaanpi. Par andar, uska dil cheekh raha tha.",
+      "deva": "उसकी आवाज़ नहीं काँपी। पर अंदर, उसका दिल चीख़ रहा था।"
+    },
+    {
+      "who": "riya",
+      "text": "Ananyaaa! Dekho main kya laayi! Sangeet ke liye peela lehenga!",
+      "deva": "अनन्याआ! देखो मैं क्या लाई! संगीत के लिए पीला लहंगा!",
+      "image": "{riya} cheerfully holding up a bright yellow lehenga in a haveli living room"
+    },
+    {
+      "who": "narrator",
+      "text": "Peela lehenga. Ananya ko yaad tha, Riya ne pichhli baar bhi bilkul yahi kaha tha.",
+      "deva": "पीला लहंगा। अनन्या को याद था, रिया ने पिछली बार भी बिल्कुल यही कहा था।"
+    },
+    {
+      "who": "riya",
+      "text": "Yeh rang tum par mujhse zyada achha lagega.",
+      "deva": "ये रंग तुम पर मुझसे ज़्यादा अच्छा लगेगा।"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek ek shabd. Bilkul wahi. Ab koi shak nahi bacha. Yeh sapna nahi tha. Woh sach mein wapas aayi thi.",
+      "deva": "एक एक शब्द। बिल्कुल वही। अब कोई शक नहीं बचा। ये सपना नहीं था। वो सच में वापस आई थी।"
+    },
+    {
+      "who": "papa",
+      "text": "Dekho, kitne pyaare lag rahe ho dono. Bas ab tees din aur.",
+      "deva": "देखो, कितने प्यारे लग रहे हो दोनों। बस अब तीस दिन और।",
+      "image": "{papa} beaming proudly at {vikram} and {ananya} standing together in a haveli hall"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ne Ananya ko gale lagaya. Uska haath Ananya ki peeth par tha. Wahi haath... jisne use terrace se dhakka diya tha.",
+      "deva": "विक्रम ने अनन्या को गले लगाया। उसका हाथ अनन्या की पीठ पर था। वही हाथ... जिसने उसे टैरेस से धक्का दिया था।",
+      "image": "close-up of a man's hand on a woman's back during a hug, warm light turning cold blue, dramatic"
+    },
+    {
+      "who": "ananya",
+      "text": "Is baar nahi, Vikram. Is baar girne ki baari tumhari hai.",
+      "deva": "इस बार नहीं, विक्रम। इस बार गिरने की बारी तुम्हारी है।",
+      "image": "{ananya} looking over {vikram}'s shoulder during a hug, cold determined eyes, dark dramatic lighting"
+    },
+    {
+      "who": "narrator",
+      "text": "Par Ananya nahi jaanti thi... ki is ghar mein Vikram akela dushman nahi tha. Follow karo, agle episode mein ek naya chehra aa raha hai.",
+      "deva": "पर अनन्या नहीं जानती थी... कि इस घर में विक्रम अकेला दुश्मन नहीं था। फ़ॉलो करो, अगले एपिसोड में एक नया चेहरा आ रहा है।"
+    }
+  ]
+}
