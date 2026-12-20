@@ -1,0 +1,92 @@
+{
+  "id": "2026-12-21-a",
+  "topic": "UPI PIN is only for sending money",
+  "category": "scams-safety",
+  "hook_style": "myth",
+  "language": "hinglish",
+  "title": "PIN sirf bhejne ke liye",
+  "scenes": [
+    {
+      "voiceover": "Agar koi bole ki paise receive karne ke liye UPI PIN daalo, toh samajh jao, yeh scam hai.",
+      "voiceover_deva": "अगर कोई बोले कि पैसे रिसीव करने के लिए यू पी आई पिन डालो, तो समझ जाओ, यह स्कैम है.",
+      "visual": {
+        "type": "title",
+        "text": "Paise lene ke liye PIN? Nahi!"
+      }
+    },
+    {
+      "voiceover": "Simple rule yaad rakho. UPI PIN sirf tab lagta hai jab paise aapke account se jaate hain. Paise aane ke liye PIN ki zaroorat hi nahi hoti.",
+      "voiceover_deva": "सिंपल रूल याद रखो. यू पी आई पिन सिर्फ़ तब लगता है जब पैसे आपके अकाउंट से जाते हैं. पैसे आने के लिए पिन की ज़रूरत ही नहीं होती.",
+      "onscreen": "PIN = paise jaate hain",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian young woman holding a smartphone with a lock symbol glowing above it, warm light"
+      }
+    },
+    {
+      "voiceover": "Socho, aapne online apna purana phone bechne ke liye daala. Ek buyer bolta hai, main paanch hazaar rupaye bhej raha hoon, bas yeh QR scan karo aur PIN daalo.",
+      "voiceover_deva": "सोचो, आपने ऑनलाइन अपना पुराना फ़ोन बेचने के लिए डाला. एक बायर बोलता है, मैं पाँच हज़ार रुपये भेज रहा हूँ, बस यह क्यू आर स्कैन करो और पिन डालो.",
+      "onscreen": "\"QR scan karo, ₹5,000 milenge\"",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man looking at a phone chat with a suspicious stranger, an old phone on the table, dim room"
+      }
+    },
+    {
+      "voiceover": "Aapne scan kiya, PIN daala, aur paanch hazaar aaye nahi, chale gaye! Kyunki QR scan karna bhi sirf payment karne ke liye hota hai, paise lene ke liye nahi.",
+      "voiceover_deva": "आपने स्कैन किया, पिन डाला, और पाँच हज़ार आए नहीं, चले गए! क्योंकि क्यू आर स्कैन करना भी सिर्फ़ पेमेंट करने के लिए होता है, पैसे लेने के लिए नहीं.",
+      "onscreen": "QR scan = aap pay kar rahe ho",
+      "visual": {
+        "type": "image",
+        "prompt": "a shocked Indian man staring at his phone, rupee coins flying away from the screen, cartoon style"
+      }
+    },
+    {
+      "voiceover": "Do aur baatein. Apna PIN kabhi kisi ke saath share mat karo, aur PIN sirf app ke UPI PIN page pe hi daalo. Paise bhejne se pehle receiver ka naam zaroor check karo.",
+      "voiceover_deva": "दो और बातें. अपना पिन कभी किसी के साथ शेयर मत करो, और पिन सिर्फ़ ऐप के यू पी आई पिन पेज पे ही डालो. पैसे भेजने से पहले रिसीवर का नाम ज़रूर चेक करो.",
+      "onscreen": "PIN kabhi share mat karo",
+      "visual": {
+        "type": "image",
+        "prompt": "a finger covering a phone keypad privately, shield icon floating nearby"
+      }
+    },
+    {
+      "voiceover": "Aur agar koi anjaan insaan screen sharing app download karne bole, toh bilkul mat karo. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "और अगर कोई अनजान इंसान स्क्रीन शेयरिंग ऐप डाउनलोड करने बोले, तो बिल्कुल मत करो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "visual": {
+        "type": "image",
+        "prompt": "phone screen with a big red stop hand over a download button, simple flat illustration"
+      }
+    }
+  ],
+  "caption": "Yaad rakho: UPI PIN sirf paise bhejne ke liye lagta hai, receive karne ke liye kabhi nahi. QR scan bhi sirf payment ke liye hota hai. Family ke saath share karo!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#upi",
+    "#upifraud",
+    "#scamalert",
+    "#cybersafety"
+  ],
+  "facts": [
+    {
+      "claim": "UPI PIN is entered only to deduct (send) money; it is not required to receive money",
+      "source": "https://npci.org.in/what-we-do/upi/upi-safety-shield",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "claim": "Scan a QR code only to make a payment, not to receive money",
+      "source": "https://npci.org.in/what-we-do/upi/upi-safety-shield",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "claim": "Enter UPI PIN only on the app's UPI PIN page, never share it; verify receiver name before paying; don't download screen-sharing apps at a stranger's request",
+      "source": "https://npci.org.in/what-we-do/upi/upi-safety-shield",
+      "checked_on": "2026-12-20"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-20"
+}

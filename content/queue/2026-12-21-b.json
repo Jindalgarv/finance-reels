@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-21-b",
+  "topic": "50/30/20 budget rule",
+  "category": "budgeting",
+  "hook_style": "number",
+  "language": "hinglish",
+  "title": "50/30/20 rule",
+  "scenes": [
+    {
+      "voiceover": "Salary aate hi khatam ho jaati hai? Ek simple rule try karo: pachaas, tees, bees.",
+      "voiceover_deva": "सैलरी आते ही ख़त्म हो जाती है? एक सिंपल रूल ट्राई करो: पचास, तीस, बीस.",
+      "visual": {
+        "type": "title",
+        "text": "Salary ko 3 hisson mein baanto"
+      }
+    },
+    {
+      "voiceover": "Apni monthly income ko teen hisson mein baanto. Pachaas percent needs ke liye, tees percent wants ke liye, aur bees percent savings ke liye.",
+      "voiceover_deva": "अपनी मंथली इनकम को तीन हिस्सों में बाँटो. पचास परसेंट नीड्स के लिए, तीस परसेंट वॉन्ट्स के लिए, और बीस परसेंट सेविंग्स के लिए.",
+      "onscreen": "50% needs, 30% wants, 20% savings",
+      "visual": {
+        "type": "image",
+        "prompt": "three glass jars on a kitchen shelf filled with different amounts of rupee coins, Indian home"
+      }
+    },
+    {
+      "voiceover": "Socho aapki salary tees hazaar rupaye hai. Toh pandrah hazaar needs ke liye, nau hazaar wants ke liye, aur chhe hazaar savings ke liye.",
+      "voiceover_deva": "सोचो आपकी सैलरी तीस हज़ार रुपये है. तो पंद्रह हज़ार नीड्स के लिए, नौ हज़ार वॉन्ट्स के लिए, और छह हज़ार सेविंग्स के लिए.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹30,000 salary ka 50/30/20",
+          "labels": [
+            "Needs",
+            "Wants",
+            "Savings"
+          ],
+          "values": [
+            15000,
+            9000,
+            6000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "Needs matlab jo zaroori hai. Ghar ka rent, ration, bijli ka bill, aana jaana, aur health insurance.",
+      "voiceover_deva": "नीड्स मतलब जो ज़रूरी है. घर का रेंट, राशन, बिजली का बिल, आना जाना, और हेल्थ इंश्योरेंस.",
+      "onscreen": "Needs: rent, ration, bills",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian grocery bags, electricity bill and house keys on a table"
+      }
+    },
+    {
+      "voiceover": "Wants matlab jo achha lagta hai, par zaroori nahi. Bahar khana, movies, shopping aur ghoomna phirna.",
+      "voiceover_deva": "वॉन्ट्स मतलब जो अच्छा लगता है, पर ज़रूरी नहीं. बाहर खाना, मूवीज़, शॉपिंग और घूमना फिरना.",
+      "onscreen": "Wants: movies, shopping, trips",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian friends laughing at a street food stall in the evening"
+      }
+    },
+    {
+      "voiceover": "Aur savings mein aata hai emergency fund, loan ya card ka bill chukana, aur investing. Tip: salary aate hi pehle savings alag karo, baaki kharche baad mein. Yeh rule ek starting point hai, apne hisaab se adjust kar sakte ho. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "और सेविंग्स में आता है इमरजेंसी फ़ंड, लोन या कार्ड का बिल चुकाना, और इन्वेस्टिंग. टिप: सैलरी आते ही पहले सेविंग्स अलग करो, बाक़ी ख़र्चे बाद में. यह रूल एक स्टार्टिंग पॉइंट है, अपने हिसाब से एडजस्ट कर सकते हो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Savings: emergency fund, loan, invest",
+      "visual": {
+        "type": "image",
+        "prompt": "a piggy bank next to a small growing plant in a pot, soft morning light"
+      }
+    }
+  ],
+  "caption": "50/30/20 rule: 50% needs, 30% wants, 20% savings. ₹30,000 salary par ₹15,000 / ₹9,000 / ₹6,000. Aapka split kya hai? Save karo!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#financialliteracy",
+    "#budgeting",
+    "#savings",
+    "#salary",
+    "#503020rule"
+  ],
+  "facts": [
+    {
+      "claim": "50/30/20 rule: 50% of income to needs, 30% to wants, 20% to savings and debt repayment",
+      "source": "https://mutualfund.adityabirlacapital.com/blog/what-is-the-50-30-20-rule",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "claim": "Needs include housing, groceries, transport, utilities, healthcare/insurance; wants include eating out, entertainment, non-essential shopping, travel; savings include emergency fund, debt repayment, investments",
+      "source": "https://mutualfund.adityabirlacapital.com/blog/what-is-the-50-30-20-rule",
+      "checked_on": "2026-12-20"
+    },
+    {
+      "claim": "₹30,000 salary split: ₹15,000 needs, ₹9,000 wants, ₹6,000 savings (computed 0.5/0.3/0.2 × 30,000)",
+      "source": "https://mutualfund.adityabirlacapital.com/blog/what-is-the-50-30-20-rule",
+      "checked_on": "2026-12-20"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-20"
+}
