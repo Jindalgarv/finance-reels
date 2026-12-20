@@ -36,12 +36,75 @@ def assemble(parts: list[Path], name: str):
     lst.write_text("".join(f"file '{p.resolve()}'\n" for p in seq))
     mp3 = OUT / f"{name}.mp3"
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
-                    "-af", "aresample=48000,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-b:a", "160k", str(mp3)], check=True)
+                    "-af", "aresample=48000,silenceremove=stop_periods=-1:stop_duration=0.4:stop_threshold=-38dB:stop_silence=0.3," + os.environ.get("TEMPO", "atempo=1.0,") + "loudnorm=I=-16:TP=-1.5", "-ac", "1", "-b:a", "160k", str(mp3)], check=True)
     log.append(f"{name}: {_duration(mp3):.1f}s")
 
 
 def norm(src: Path, dst: Path):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "48000", "-ac", "1", str(dst)], check=True)
+
+
+def gemini_call(key, prompt, speech_config):
+    last = None
+    for attempt in range(3):
+        for model in ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]:
+            r = requests.post(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                headers={"x-goog-api-key": key},
+                json={"contents": [{"parts": [{"text": prompt}]}],
+                      "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": speech_config}},
+                timeout=180)
+            if r.ok:
+                j = r.json()
+                try:
+                    pcm = base64.b64decode(j["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+                    return pcm, j.get("usageMetadata", {}).get("totalTokenCount", 0), model
+                except (KeyError, IndexError):
+                    last = f"{model}: no audio {json.dumps(j)[:300]}"
+            else:
+                last = f"{model}: {r.status_code} {r.text[:200]}"
+                if r.status_code == 429 and "quota" in r.text.lower() and "day" in r.text.lower():
+                    raise RuntimeError(last)
+        log.append(f"gemini attempt {attempt}: {last}")
+        time.sleep(25)
+    raise RuntimeError(last)
+
+
+def gemini_pairs(key):
+    """Two characters per request (Gemini multi-speaker). Requests = ceil(speakers / 2)."""
+    counts = {}
+    for l in lines:
+        counts[l["who"]] = counts.get(l["who"], 0) + 1
+    order = sorted(counts, key=lambda w: -counts[w])
+    groups = [order[i:i + 2] for i in range(0, len(order), 2)]
+    seg, tokens = {}, 0
+    for g in groups:
+        idx = [i for i, l in enumerate(lines) if l["who"] in g]
+        texts = [lines[i]["text"] for i in idx]
+        name = {w: w.capitalize() for w in g}
+        if len(g) == 2:
+            prompt = ("Hinglish audio drama, natural Hindi-English, full emotion, a short pause between lines. "
+                      + " ".join(f"{name[w]} is {cast[w]['direction']}." for w in g)
+                      + " Perform exactly this script and nothing else:\n\n"
+                      + "\n".join(f"{name[lines[i]['who']]}: {lines[i]['text']}" for i in idx))
+            sc = {"multiSpeakerVoiceConfig": {"speakerVoiceConfigs": [
+                {"speaker": name[w], "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cast[w]["gemini"]}}} for w in g]}}
+        else:
+            w = g[0]
+            prompt = (f"You are voicing {cast[w]['direction']} in a Hinglish audio drama. Read the lines below with full emotion, "
+                      "with a one-second pause between lines. Read exactly these lines and nothing else:\n\n" + "\n\n".join(texts))
+            sc = {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cast[w]["gemini"]}}}
+        pcm, t, model = gemini_call(key, prompt, sc)
+        tokens += t
+        tag = "+".join(g)
+        wav = OUT / f"g_{tag}.wav"; _pcm_to_wav(pcm, wav)
+        d = OUT / f"g_{tag}"; d.mkdir(exist_ok=True)
+        pieces = split_scenes(wav, texts, d) if len(texts) > 1 else [(wav, _duration(wav))]
+        for i, (p, _) in zip(idx, pieces):
+            seg[i] = OUT / f"g_line{i:02d}.wav"; norm(p, seg[i])
+        log.append(f"gemini pair {tag}: ok, {len(texts)} lines, {t} tokens, {model}")
+        time.sleep(21)
+    return seg, tokens, len(groups)
 
 
 if ONLY and ALT and os.environ.get("GEMINI_API_KEY"):
@@ -61,7 +124,15 @@ if ONLY and ALT and os.environ.get("GEMINI_API_KEY"):
         except Exception as e:
             log.append(f"{ONLY} {v}: FAILED {r.status_code} {r.text[:300]}")
         time.sleep(21)
-    engines = []
+
+if "pairs" in engines and os.environ.get("GEMINI_API_KEY"):
+    try:
+        seg, tokens, n = gemini_pairs(os.environ["GEMINI_API_KEY"])
+        os.environ["TEMPO"] = "atempo=1.08,"
+        assemble([seg[i] for i in range(len(lines))], f"{ep['story']}-ep{ep['episode']:02d}-gemini-pairs")
+        log.append(f"gemini pairs: {n} requests, {tokens} tokens")
+    except Exception as e:
+        log.append(f"gemini pairs FAILED: {str(e)[:300]}")
 
 if "gemini" in engines and os.environ.get("GEMINI_API_KEY"):
     key = os.environ["GEMINI_API_KEY"]
