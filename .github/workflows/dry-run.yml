@@ -31,6 +31,10 @@ jobs:
           npm ci
           npx remotion browser ensure
           pip install -r pipeline/requirements.txt
+      - name: Get pre-made images
+        run: |
+          git fetch -q --depth 1 origin imgcache && git worktree add -q /tmp/imgcache origin/imgcache || mkdir -p /tmp/imgcache
+          echo "IMAGE_CACHE=/tmp/imgcache" >> $GITHUB_ENV
       - name: Render without posting
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}

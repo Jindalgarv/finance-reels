@@ -116,7 +116,25 @@ def whole_script_voice(data: dict, texts: list[str], work: Path, cfg: dict, mock
 
 # ---------------- Images ----------------
 
+def image_key(prompt: str, cfg: dict) -> str:
+    import hashlib
+    return hashlib.sha1(f"{cfg['image_model']}|{prompt}|{cfg['image_style']}".encode()).hexdigest()[:20] + ".jpg"
+
+
 def image_cloudflare(prompt: str, dest: Path, cfg: dict) -> None:
+    """Uses IMAGE_CACHE (filled early each UTC day by prepare_images.py, right after the
+    Cloudflare free quota resets) before calling the API, and stores new images there."""
+    cache = Path(os.environ["IMAGE_CACHE"]) if os.environ.get("IMAGE_CACHE") else None
+    if cache and (cache / image_key(prompt, cfg)).exists():
+        shutil.copy(cache / image_key(prompt, cfg), dest)
+        return
+    _image_cloudflare_api(prompt, dest, cfg)
+    if cache:
+        cache.mkdir(parents=True, exist_ok=True)
+        shutil.copy(dest, cache / image_key(prompt, cfg))
+
+
+def _image_cloudflare_api(prompt: str, dest: Path, cfg: dict) -> None:
     acct, token = os.environ["CF_ACCOUNT_ID"], os.environ["CF_API_TOKEN"]
     url = f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{cfg['image_model']}"
     full = f"{prompt}. Style: {cfg['image_style']}"
