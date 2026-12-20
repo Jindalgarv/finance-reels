@@ -1,0 +1,56 @@
+{
+  "story": "dobara",
+  "episode": 56,
+  "title": "Shaadi ka din",
+  "caption": "Mandap saja. Police mehmaanon mein. Aur chacha aaye, lawyers aur 51% shares ke saath.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ne maa ki diary ke panne de diye. Aur aaj, shaadi ka din tha.",
+      "image": "a grand haveli lit up for a wedding at dusk, marigold decorations, crowds arriving"
+    },
+    {
+      "who": "narrator",
+      "text": "Paanch sau mehmaan. Shehnaai. Genda phool. Aur mehmaanon mein bees chehre jo mehmaan nahi the. Do sadi wardi mein police wale. Ek ACP."
+    },
+    {
+      "who": "kabir",
+      "text": "Sab apni jagah pe hain. Vikram guest room mein hai, mere do aadmiyon ke saath. Tum taiyaar ho?",
+      "image": "{kabir} in a cream sherwani adjusting his safa, speaking into a hidden earpiece"
+    },
+    {
+      "who": "ananya",
+      "text": "Pichhli baar is din main maari gayi thi. Is baar, main taiyaar hoon.",
+      "image": "{ananya} in a red bridal lehenga looking at herself in a mirror, fierce eyes"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi ne aakar uske maathe pe kaala teeka lagaya. Papa ne wheelchair se uska haath pakda. Dono ki aankhen geeli thi.",
+      "image": "{dadi} and {papa} with {ananya} in a bridal room, emotional"
+    },
+    {
+      "who": "papa",
+      "text": "Tujhe dekh ke teri maa yaad aa rahi hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi bahar shor hua. Shehnaai ruk gayi. Gate pe teen kaali gaadiyan. Chacha utre. Unke saath chaar vakil. Haath mein files.",
+      "image": "three black cars arriving at a decorated haveli gate, a man in a white kurta stepping out with lawyers",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "mahendra",
+      "text": "Shaadi mubarak, beta. Ek tohfa laaya hoon. M R Holdings ke bees percent. Vikram ke tees percent jo usne mujhe girvi rakhe the. Aur mere apne. Ikyavan percent. Aaj se Rathore Textiles meri.",
+      "image": "{mahendra} holding up a file, smiling at the crowd, lawyers behind him",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Sab hairaan. Papa ka chehra safed. Mehmaanon mein khusar phusar. Ananya ne Kabir ki taraf dekha. Aur dheere se sir hilaya. Ab waqt aa gaya tha. Follow karo."
+    }
+  ]
+}

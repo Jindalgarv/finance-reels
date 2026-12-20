@@ -1,0 +1,62 @@
+{
+  "story": "dobara",
+  "episode": 59,
+  "title": "Haath",
+  "caption": "Kabir ne Ananya ko gira nahi diya. Chacha giraftaar. Papa ka sawaal: tumhe kaise pata tha?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya terrace se giri. Aur ek haath ne use pakad liya.",
+      "image": "a man leaning over a terrace ledge holding a bride by the wrist, wedding lights far below"
+    },
+    {
+      "who": "kabir",
+      "text": "Maine pakda hai. Main nahi chhodunga. Kabhi nahi.",
+      "image": "{kabir} straining, gripping {ananya}'s wrist over a ledge, determined"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ne poori taakat lagai. Ek jhatka. Aur Ananya terrace pe. Uski baahon mein. Dono haanf rahe the. Dono kaanp rahe the.",
+      "image": "{kabir} pulling {ananya} back onto a terrace, both collapsing, holding each other",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Peeche se torch ki roshni. ACP aur do police wale. Chacha terrace ke kone mein. Bhaagne ka koi raasta nahi."
+    },
+    {
+      "who": "mahendra",
+      "text": "Bhaiya ko bolo... main..."
+    },
+    {
+      "who": "narrator",
+      "text": "Kisi ne nahi suna. Hathkadi lagi. Pachaas saal ki muskaan aakhir utar gayi.",
+      "image": "{mahendra} handcuffed by police on a terrace, head bowed, torchlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Neeche angan mein, Dadi ne police ke saamne woh purani tasveer rakhi. Pandrah saal ka chhupa sach.",
+      "image": "{dadi} handing an old photograph to a police officer in a courtyard, emotional"
+    },
+    {
+      "who": "dadi",
+      "text": "Yeh mera beta hai. Par insaaf mera beta nahi dekhta."
+    },
+    {
+      "who": "narrator",
+      "text": "Ghante baad. Sab shaant. Papa ne Ananya ko paas bulaya. Unki aankhon mein ek sawaal tha.",
+      "image": "{papa} in a wheelchair holding {ananya}'s hands in a quiet room, late night"
+    },
+    {
+      "who": "papa",
+      "text": "Beta, ek baat batao. Tumhe yeh sab... pehle se kaise pata tha? Vikram. Riya. Brake. Sab kuch?",
+      "image": "close-up of {papa}'s puzzled, loving face"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya muskurayi. Par jawab nahi diya. Kyunki jawab koi nahi samajhta. Shayad ek insaan ke siwa. Follow karo, kal aakhri episode."
+    }
+  ]
+}

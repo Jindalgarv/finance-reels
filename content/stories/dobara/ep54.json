@@ -1,0 +1,73 @@
+{
+  "story": "dobara",
+  "episode": 54,
+  "title": "Bahar ka raasta",
+  "caption": "Kabir ki ek chaal ne sabko bachaya. Aur Riya ka phone aaya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha ne godown mein taala laga diya. Bahar se petrol ki gandh aa rahi thi.",
+      "image": "a dark warehouse interior, thin smoke under the door, three people coughing",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Hum mar jayenge! Koi raasta nahi hai!",
+      "image": "{vikram} panicking, banging on a metal door"
+    },
+    {
+      "who": "kabir",
+      "text": "Shaant raho. Ananya, tumhare phone ka location on hai na? Jab hum factory pahunche, maine apne aadmiyon ko message kiya tha. Agar bees minute mein na lauton, toh yahan aa jaana.",
+      "image": "{kabir} calm, checking his watch in torchlight"
+    },
+    {
+      "who": "ananya",
+      "text": "Kitne minute hue?"
+    },
+    {
+      "who": "kabir",
+      "text": "Unnees.",
+      "image": "close-up of a wristwatch showing time in torchlight",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Dhuaan badh raha tha. Ek minute. Saath second. Tees. Phir bahar se gaadiyon ki awaaz. Chillane ki awaaz. Bhaagte kadam."
+    },
+    {
+      "who": "narrator",
+      "text": "Taala toota. Darwaza khula. Kabir ke aadmi. Aag bujhane wale cylinder. Taaza hawa.",
+      "image": "a warehouse door bursting open, men with fire extinguishers, smoke pouring out, night",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Kaha tha na. Main hoon.",
+      "image": "{kabir} helping {ananya} out of the smoke, holding her close"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha bhaag chuke the. Par Ananya ke paas ab Vikram tha. Aur Vikram ki gawaahi."
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi Ananya ka phone baja. Ek naam jo woh kabhi screen pe dekhna nahi chahti thi. Riya.",
+      "image": "a phone screen glowing with a contact name, smoky night"
+    },
+    {
+      "who": "riya",
+      "text": "Anu... mujhe pata hai unhone Vikram ke saath kya kiya. Agla number mera hai. Main sab bataungi. Par ek shart pe.",
+      "image": "{riya} on the phone in a dark room, scared, tear streaked"
+    },
+    {
+      "who": "narrator",
+      "text": "Kya shart? Follow karo."
+    }
+  ]
+}

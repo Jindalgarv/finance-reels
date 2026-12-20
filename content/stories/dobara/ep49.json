@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 49,
+  "title": "Khaali gaadi",
+  "caption": "Vikram ki gaadi mili. Darwaza khula, engine chalu, Vikram gaayab.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ne Bade Sahab ko Vikram ki deal ke baare mein bata diya. Agli subah, Ananya ka phone baja. Kabir.",
+      "image": "{ananya} answering her phone in bed at dawn, alarmed"
+    },
+    {
+      "who": "kabir",
+      "text": "Vikram ki gaadi Agra road pe mili hai. Darwaza khula. Engine chalu. Vikram nahi hai.",
+      "image": "{kabir} standing on a highway shoulder beside an abandoned black car, morning mist"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya pahunchi. Gaadi khaali. Seat pe uska phone. Toota hua. Aur pichhli seat pe, shaadi ki sherwani. Wahi coat. Button ke saath.",
+      "image": "an abandoned car on a highway at dawn, door open, a sherwani on the back seat, mist",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Recorder abhi bhi isi mein hai. Iski aakhri recording sunte hain.",
+      "image": "{ananya} pulling a tiny button from a sherwani, urgent"
+    },
+    {
+      "who": "narrator",
+      "text": "Recording. Raat do baje. Vikram gaadi chala raha tha. Phir ek doosri gaadi ka horn. Brake ki awaaz. Kadmon ki awaaz. Aur ek bhaari awaaz. Is baar bina voice changer ke."
+    },
+    {
+      "who": "mahendra",
+      "text": "Utro, Vikram. Bade Sahab tumse milna chahte hain.",
+      "image": "a dark highway at night, headlights of two cars facing each other, a silhouette approaching",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ka khoon jam gaya. Woh awaaz. Woh chacha ki awaaz thi. Saaf. Ekdum saaf.",
+      "image": "close-up of {ananya} listening on headphones, horrified"
+    },
+    {
+      "who": "kabir",
+      "text": "Ab yeh saboot hai, Ananya. Seedha police ke paas chalo.",
+      "image": "{kabir} placing a hand on her shoulder"
+    },
+    {
+      "who": "ananya",
+      "text": "Nahi. Agar abhi gaye, toh chacha Vikram ko maar denge. Aur Vikram hi hamara gawaah hai. Pehle Vikram."
+    },
+    {
+      "who": "narrator",
+      "text": "Par Vikram kahan tha? Aur shaadi mein sirf do din bache the. Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "story": "dobara",
+  "episode": 60,
+  "title": "Dobara",
+  "caption": "Finale. Ananya ne sach bataya. Aur Kabir ka jawab... season 2 ka darwaza khol gaya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha giraftaar hue. Aur papa ne poocha, tumhe sab kaise pata tha. Usi raat, terrace pe, Ananya akeli baithi thi.",
+      "image": "{ananya} sitting alone on a haveli terrace at night in her bridal outfit, city lights, peaceful"
+    },
+    {
+      "who": "narrator",
+      "text": "Wahi terrace. Par aaj hawa alag thi. Halki. Shaant. Jaise kahani poori ho gayi ho."
+    },
+    {
+      "who": "kabir",
+      "text": "Neend nahi aayi?",
+      "image": "{kabir} walking onto the terrace with two cups of chai, gentle smile"
+    },
+    {
+      "who": "ananya",
+      "text": "Is jagah se ek purana hisaab tha. Aaj chukta hua.",
+      "image": "{ananya} taking a cup of chai, looking at the sky"
+    },
+    {
+      "who": "narrator",
+      "text": "Dono chup baithe rahe. Neeche shehar ki roshni. Upar chaand."
+    },
+    {
+      "who": "kabir",
+      "text": "Papa ka sawaal. Tumne jawab nahi diya. Mujhe bataogi? Tumhe sab pehle se kaise pata tha?",
+      "image": "{kabir} sitting beside {ananya} on the ledge, looking at her"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne Kabir ki aankhon mein dekha. Aur pehli baar, kisi ko sach bataya."
+    },
+    {
+      "who": "ananya",
+      "text": "Kyunki main ek baar mar chuki hoon, Kabir. Isi terrace se. Isi raat. Aur phir main tees din pehle jaag gayi.",
+      "image": "close-up of {ananya} speaking softly, tears in her eyes, moonlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ko laga, Kabir hasega. Ya darr jayega. Par Kabir ne kuch aur kiya. Woh muskuraya. Ek udaas, purani muskaan.",
+      "image": "close-up of {kabir} smiling sadly, moonlight on his face"
+    },
+    {
+      "who": "kabir",
+      "text": "Pata hai. Maine bhi tumhe ek baar khoya tha. Isi raat. Aur mujhe bhi... dobara mauka mila hai.",
+      "image": "{kabir} and {ananya} on a moonlit terrace, her face frozen in shock",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir bhi? Woh bhi wapas aaya tha? Toh pichhli zindagi mein uske funeral ke baad kya hua tha? Dobara, Season Do. Jald aa raha hai. Follow karo, aur bataao, aapko kahani kaisi lagi?"
+    }
+  ]
+}

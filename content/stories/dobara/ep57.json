@@ -1,0 +1,65 @@
+{
+  "story": "dobara",
+  "episode": 57,
+  "title": "Mandap",
+  "caption": "Ananya ne mandap mein sabke saamne video chalaya. Aur phir, andhera.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha shaadi mein ikyavan percent shares lekar aaye. Ananya mandap ki taraf chali. Akele.",
+      "image": "a bride walking alone toward a wedding mandap under marigold arches, crowd watching"
+    },
+    {
+      "who": "ananya",
+      "text": "Chacha ne tohfa diya. Ab meri baari. Main bhi aap sab ke liye ek tohfa laayi hoon.",
+      "image": "{ananya} standing in the mandap holding a microphone, composed"
+    },
+    {
+      "who": "narrator",
+      "text": "Mandap ke peeche bade screen pe, jahan shaadi ki photos chalni thi, ek video chala. Vikram. Godown mein. Bandha hua. Phir uski awaaz. Mahendra Rathore. Tumhare chacha.",
+      "image": "a large outdoor screen at a wedding showing a man confessing, guests watching in shock",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Phir audio. Highway. Chacha ki awaaz. Utro, Vikram. Phir maa ki diary ke panne. Ek ek karke screen pe."
+    },
+    {
+      "who": "mahendra",
+      "text": "Yeh sab jhooth hai! Nakli hai! Isne AI se banaya hai!",
+      "image": "{mahendra} shouting at the crowd, face red, pointing at the screen",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Nakli nahi hai, Mahendra ji. Main yahan hoon. Zinda. Aapki wajah se nahi, iski wajah se.",
+      "image": "{vikram} stepping onto the stage with a bandaged face, guests gasping"
+    },
+    {
+      "who": "narrator",
+      "text": "Bheed mein se ACP aage aaye. Do police wale chacha ki taraf badhe. Chacha peeche hate. Unki aankhen Ananya pe tiki thi. Nafrat se bhari."
+    },
+    {
+      "who": "mahendra",
+      "text": "Tune sab khatam kar diya. Sab.",
+      "image": "close-up of {mahendra}'s face full of hatred, wedding lights behind"
+    },
+    {
+      "who": "narrator",
+      "text": "Aur tabhi... ek dhamaka. Haveli ki saari batti chali gayi. Ghup andhera. Cheekhen. Bhagdad.",
+      "image": "a wedding venue plunged into total darkness, only faint silhouettes, chaos",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Andhere mein Ananya ne apni kalaai pe ek haath mehsoos kiya. Sakht. Thanda. Woh kisi ki taraf kheechi ja rahi thi. Follow karo."
+    }
+  ]
+}

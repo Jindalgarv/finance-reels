@@ -1,0 +1,59 @@
+{
+  "story": "dobara",
+  "episode": 47,
+  "title": "Jaal",
+  "caption": "Ananya ne shaadi ko apna jaal bana diya. Aur Vikram darr ke maare bhaagna chahta tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha ne kanyadaan ki zimmedari le li. Us raat, Kabir ke office mein, ek nakshe pe plan bana.",
+      "image": "{kabir}'s office at night, a large haveli floor plan spread on a desk, {ananya} and {kabir} leaning over it"
+    },
+    {
+      "who": "kabir",
+      "text": "Shaadi mein paanch sau mehmaan. Usme bees mere log honge. Do plainclothes police wale. ACP sahab mere purane dost hain.",
+      "image": "{kabir} pointing at a floor plan with a pen"
+    },
+    {
+      "who": "ananya",
+      "text": "Aur sabse zaroori, Vikram. Wahi chacha tak pahunchne ka raasta hai. Agar woh gawaahi de de...",
+      "image": "{ananya} looking at the map, thinking"
+    },
+    {
+      "who": "narrator",
+      "text": "Shehar ke doosre kone mein, Vikram apna bag pack kar raha tha. Passport. Cash. Darr.",
+      "image": "{vikram} frantically packing a suitcase at night, cash and passport on the bed",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "riya",
+      "text": "Kahan ja raha hai? Shaadi teen din mein hai!",
+      "image": "{riya} standing in the doorway, furious"
+    },
+    {
+      "who": "vikram",
+      "text": "Tu samajh nahi rahi. Bade Sahab kisi ko nahi chhodte. Kaam khatam hone ke baad, main bhi ek accident ban jaunga. Jaise sab bane.",
+      "image": "{vikram} turning to {riya}, pale and scared"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya chup ho gayi. Pehli baar uske chehre pe bhi darr tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Par Vikram ko pata nahi tha. Uske coat ka ek button ab bhi sun raha tha. Aur Ananya ne sab suna.",
+      "image": "close-up of a tiny recording button on a coat hanging on a chair"
+    },
+    {
+      "who": "ananya",
+      "text": "Vikram bhaagna chahta hai. Matlab woh toot raha hai. Yahi mauka hai.",
+      "image": "{ananya} removing headphones, eyes lighting up"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya kya karne wali thi? Apne qaatil se deal? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "story": "dobara",
+  "episode": 55,
+  "title": "Riya ki shart",
+  "caption": "Riya ke paas tha maa ki diary ka gaayab panna. Shart thi: suraksha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ne Ananya ko phone kiya. Shart ke saath. Woh mili ek bheedbhaad wale mall ki food court mein.",
+      "image": "a busy mall food court at night, crowds, two women at a corner table"
+    },
+    {
+      "who": "riya",
+      "text": "Meri shart simple hai. Mujhe police se bachao. Mujhe pata hai main kya hoon. Par main chacha ke haathon marna nahi chahti.",
+      "image": "{riya} with sunglasses and a scarf, nervous, at a food court table"
+    },
+    {
+      "who": "ananya",
+      "text": "Pehle dikhao kya hai tumhare paas.",
+      "image": "{ananya} sitting across, arms crossed"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya ne ek lifaafa nikaala. Andar purane panne. Haath ki likhaai. Dadi ki diary ke gaayab das panne."
+    },
+    {
+      "who": "riya",
+      "text": "Chacha ne mujhse jalaane ko kaha tha. Maine nahi jalaye. Kyunki mujhe pata tha, ek din mujhe apni jaan bachani padegi.",
+      "image": "close-up of old diary pages in an envelope, handwriting visible, food court lights",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Panno mein Dadi ne likha tha. Maa ka aakhri din. Factory ke hisaab mein gadbad. Maa ka shak. Aur maa ki kahi aakhri baat. Mahendra se baat karni padegi."
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh... yeh maa ki aakhri baat hai.",
+      "image": "{ananya} holding the pages with trembling hands, tears"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne sar uthaaya. Riya ki aankhon mein aansu the. Bachpan ki dost. Dushman. Aur shayad aaj, ek pal ke liye, phir dost."
+    },
+    {
+      "who": "riya",
+      "text": "Sorry, Anu. Sach mein.",
+      "image": "close-up of {riya} crying, genuine for once"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi food court mein do police wale aaye. Seedha Riya ki taraf. Uske haathon mein hathkadi. Poisoning case. Ananya ki purani complaint.",
+      "image": "two police officers approaching a table in a mall food court, people staring",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Riya chali gayi. Par saboot reh gaya. Kal shaadi thi. Follow karo."
+    }
+  ]
+}

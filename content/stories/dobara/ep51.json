@@ -1,0 +1,63 @@
+{
+  "story": "dobara",
+  "episode": 51,
+  "title": "Godown",
+  "caption": "Chacha ka gussa bahar aaya. Aur Ananya ko Vikram mila, factory ke godown mein.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Kabir dulha banke aaya. Aur chacha ka gussa pehli baar phoota. Papa ne chacha ko shaant kiya. Par Ananya ne kuch aur dekha.",
+      "image": "{mahendra} storming out of a haveli courtyard, phone in hand"
+    },
+    {
+      "who": "narrator",
+      "text": "Gusse mein chacha seedha apni gaadi ki taraf gaye. Jaldi mein. Phone kaan pe. Ananya ne Kabir ko ishaara kiya."
+    },
+    {
+      "who": "kabir",
+      "text": "Peecha karte hain. Par doori se.",
+      "image": "{kabir} starting his SUV at night, {ananya} in the passenger seat"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha ki gaadi shehar se bahar. Rathore Textiles ki purani factory. Gate number do. Wahi gate.",
+      "image": "an old textile factory at night, rusty gate with number 2, one dim bulb"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha andar gaye. Paanch minute. Phir bahar. Gaadi chali gayi. Ananya aur Kabir deewar phaand ke andar ghuse.",
+      "image": "{ananya} and {kabir} climbing over a factory wall at night, torchlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Godown. Kapde ke thaan. Dhool. Aur kone mein ek kursi. Kursi se bandha hua ek aadmi. Muh pe patti.",
+      "image": "a dark warehouse with fabric rolls, a man tied to a chair in the corner, torch beam",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Vikram!",
+      "image": "{ananya} running toward a man tied to a chair in a dark warehouse"
+    },
+    {
+      "who": "vikram",
+      "text": "Ananya... tum aayi? Mujhe laga koi nahi aayega.",
+      "image": "{vikram} with a bruised face, untied gag, tears of relief"
+    },
+    {
+      "who": "narrator",
+      "text": "Woh aadmi jisne use maara tha. Ab uske saamne bandha tha. Rota hua. Ananya ne ek pal ruk ke dekha. Phir uski rassi khol di."
+    },
+    {
+      "who": "ananya",
+      "text": "Main tumhe maaf nahi kar rahi, Vikram. Bas tumhe sach bolne ke liye zinda chahiye."
+    },
+    {
+      "who": "narrator",
+      "text": "Ab sirf ek sawaal. Bade Sahab ka naam Vikram ke muh se. Follow karo."
+    }
+  ]
+}

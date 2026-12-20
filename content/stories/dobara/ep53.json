@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 53,
+  "title": "Chacha ka sach",
+  "caption": "Chacha ne bataya kyun. Phir godown mein taala laga diya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha ne godown mein Ananya, Kabir aur Vikram ko pakad liya. Ab woh mask utaar chuke the.",
+      "image": "{mahendra} walking slowly through a dim warehouse, men behind him"
+    },
+    {
+      "who": "ananya",
+      "text": "Kyun, chacha? Humne aapko sab kuch diya. Ghar. Izzat. Pyaar.",
+      "image": "{ananya} standing in front of {kabir} and {vikram}, defiant"
+    },
+    {
+      "who": "mahendra",
+      "text": "Diya? Factory ka floor diya. Naukar ki tarah. Company tere papa ko di. Mere baap ne. Kyunki woh bada tha. Bas isliye.",
+      "image": "{mahendra} speaking with bitter anger, face half in shadow"
+    },
+    {
+      "who": "narrator",
+      "text": "Pachaas saal ka zeher. Ek muskaan ke peeche chhupa hua."
+    },
+    {
+      "who": "mahendra",
+      "text": "Teri maa ko hisaab mein gadbad dikh gayi thi. Mera hisaab. Isliye woh gayi. Tera baap ab bhi zinda hai kyunki ek Shekhawat beech mein aa gaya. Aur tu... tujhe toh shaadi ki raat hi jaana tha.",
+      "image": "close-up of {mahendra}'s face, eyes cold, lit by a single bulb",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Shaadi ki raat? Aapko kaise pata ki main..."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ruk gayi. Chacha ko pichhli zindagi ka kuch nahi pata tha. Par plan wahi tha. Is baar bhi."
+    },
+    {
+      "who": "mahendra",
+      "text": "Kal shaadi hogi. Tum mandap mein baithogi. Aur tumhara dulha hoga ek naya accident. Is Shekhawat ka.",
+      "image": "{mahendra} pointing at {kabir}, smirking"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha mude. Aadmi bahar gaye. Bhaari lohe ka darwaza band hua. Bahar se taala. Aur phir, ek naya awaaz. Petrol ki gandh.",
+      "image": "a heavy warehouse door slamming shut, a padlock clicking, darkness",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kya chacha godown ko aag laga denge? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "story": "dobara",
+  "episode": 50,
+  "title": "Dulha badlega",
+  "caption": "Vikram gaayab. Shaadi cancel? Ananya ne kaha: shaadi hogi, par dulha badlega.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ko chacha uthaa le gaye. Haveli mein afra tafri thi. Dulha gaayab.",
+      "image": "a decorated haveli in chaos, wedding decorations half up, family arguing in the courtyard"
+    },
+    {
+      "who": "papa",
+      "text": "Shaadi do din mein hai aur dulha ka phone band? Mehmaanon ko kya kahenge?",
+      "image": "{papa} in a shawl, distressed, among wedding decorations"
+    },
+    {
+      "who": "mahendra",
+      "text": "Bhaiya, main kehta hoon shaadi cancel kar dete hain. Izzat ka sawaal hai. Pehle hi video wala scandal...",
+      "image": "{mahendra} speaking smoothly, hand on {papa}'s shoulder"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha shaadi cancel karwana chahte the. Kyunki shaadi nahi, toh mandap nahi. Mandap nahi, toh sabke saamne koi sach nahi."
+    },
+    {
+      "who": "ananya",
+      "text": "Shaadi cancel nahi hogi.",
+      "image": "{ananya} standing on the courtyard stairs, commanding, everyone turning",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Sab chup. Sabki nazar Ananya pe."
+    },
+    {
+      "who": "ananya",
+      "text": "Shaadi hogi. Usi din. Usi waqt. Usi mandap mein. Bas dulha badlega.",
+      "image": "close-up of {ananya} with a fierce determined face, wedding lights behind"
+    },
+    {
+      "who": "papa",
+      "text": "Kya? Kaun?"
+    },
+    {
+      "who": "narrator",
+      "text": "Darwaze pe ek gaadi ruki. Kaali SUV. Kabir Shekhawat utra. Haath mein laal chunri ka dabba. Poore ghar ki saans atak gayi.",
+      "image": "{kabir} stepping out of a black SUV at a decorated haveli gate holding a red box, everyone staring",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "mahendra",
+      "text": "Shekhawat? Rathore ke ghar mein? Kabhi nahi!",
+      "image": "{mahendra} losing his calm, face red, shouting"
+    },
+    {
+      "who": "narrator",
+      "text": "Pehli baar. Pachaas saal mein pehli baar. Chacha ka gussa bahar aaya. Aur Ananya ne dekha. Follow karo."
+    }
+  ]
+}

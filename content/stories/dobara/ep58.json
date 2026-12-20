@@ -1,0 +1,65 @@
+{
+  "story": "dobara",
+  "episode": 58,
+  "title": "Phir se terrace",
+  "caption": "Andhere mein koi Ananya ko terrace ke kinaare tak le gaya. Wahi jagah. Wahi raat.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, mandap mein andhera ho gaya. Kisi ne Ananya ki kalaai pakdi. Aur kheenchne laga.",
+      "image": "a dark haveli staircase, a bride being dragged upward by a shadowy figure",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Chhodo mujhe! Kabir! Kabir!",
+      "image": "{ananya} struggling on dark stairs, lehenga caught, terrified"
+    },
+    {
+      "who": "narrator",
+      "text": "Seedhiyan. Upar. Aur upar. Thandi hawa. Ananya ne pehchaan liya. Terrace. Wahi terrace. Wahi jagah jahan usne pehli baar apni jaan khoyi thi.",
+      "image": "a haveli rooftop terrace at night with wedding lights below, wind blowing"
+    },
+    {
+      "who": "mahendra",
+      "text": "Jo cheez shaadi ki raat honi thi, woh shaadi ki raat hi hogi.",
+      "image": "{mahendra} dragging {ananya} to the edge of a terrace, wind, moonlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Neeche angan. Patthar. Wahi. Ananya ka ek pair kinaare se phisla. Itihaas khud ko dohra raha tha.",
+      "image": "close-up of a bride's foot slipping on the edge of a stone terrace ledge, dizzying height",
+      "fx": [
+        "shake",
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Is baar nahi, chacha. Is baar nahi!",
+      "image": "{ananya} gripping the ledge, fighting back, hair flying"
+    },
+    {
+      "who": "narrator",
+      "text": "Usne poori taakat se chacha ka haath jhatka. Chacha ladkhadaaye. Par Ananya ka santulan bigad gaya. Woh peeche ki taraf giri. Kinaare ke bahar."
+    },
+    {
+      "who": "narrator",
+      "text": "Hawa. Wahi hawa. Wahi neeche ka angan. Wahi aakhri pal. Aankhen band.",
+      "image": "a red bridal dupatta flying in the night wind above a courtyard",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Aur phir... ek haath. Mazboot. Garam. Uski kalaai pakad li. Kisi ne use giraane nahi diya. Kaun? Follow karo.",
+      "image": "close-up of a man's hand gripping a woman's wrist over a ledge, dramatic moonlight",
+      "fx": [
+        "shake"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "story": "dobara",
+  "episode": 52,
+  "title": "Bade Sahab ka naam",
+  "caption": "Vikram ne naam liya. Mahendra Rathore. Aur darwaze pe chacha khade the.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne factory godown mein Vikram ko chhudaaya. Ab uske paas ek sawaal tha.",
+      "image": "a dark warehouse, torchlight on three faces, dust in the air"
+    },
+    {
+      "who": "ananya",
+      "text": "Naam lo, Vikram. Bade Sahab kaun hai?",
+      "image": "{ananya} holding a phone up to record, firm"
+    },
+    {
+      "who": "vikram",
+      "text": "Mahendra Rathore. Tumhare chacha. M R Holdings unki hai. Mera karz unhone diya. Riya ko unhone mere paas bheja. Tumhari shaadi, tumhari maut, tumhare papa ka accident, sab unka plan tha.",
+      "image": "{vikram} confessing, face bruised, desperate"
+    },
+    {
+      "who": "kabir",
+      "text": "Recording mein sab aa gaya. Ab chalo yahan se.",
+      "image": "{kabir} glancing toward the warehouse door, alert"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ki aankhon se aansu beh nikle. Usne jo pehle se jaanti thi, aaj sun liya. Apne hi khoon ne. Apne hi ghar mein."
+    },
+    {
+      "who": "ananya",
+      "text": "Pandrah saal. Maa. Phir papa. Phir main. Aur sab ke saamne hamesha woh muskaan.",
+      "image": "close-up of {ananya} crying silently, torchlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi godown ka bada darwaza khula. Lohe ki cheekh. Bahar se gaadiyon ki headlights. Aur roshni mein ek lambi parchai.",
+      "image": "a warehouse door sliding open, blinding headlights, a tall silhouette in the light",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "mahendra",
+      "text": "Bahut der kar di, beta. Main tumhe apni maa se zyada samajhdaar samajhta tha.",
+      "image": "{mahendra} standing in the warehouse doorway, backlit, cold smile, men behind him"
+    },
+    {
+      "who": "narrator",
+      "text": "Chacha. Aur unke peeche chaar aadmi. Darwaza band. Raasta band. Follow karo."
+    }
+  ]
+}

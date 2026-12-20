@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 48,
+  "title": "Qaatil se deal",
+  "caption": "Ananya ne Vikram ke saamne ek deal rakhi. Vikram maan gaya. Par Riya sun rahi thi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram bhaagne ki taiyaari mein tha. Raat ko ek purane dhaabe pe, Ananya uske saamne baithi thi.",
+      "image": "a roadside dhaba at night on a highway, string lights, empty plastic chairs"
+    },
+    {
+      "who": "vikram",
+      "text": "Tum? Yahan? Kya chahti ho?",
+      "image": "{vikram} nervously sitting at a dhaba table, looking over his shoulder"
+    },
+    {
+      "who": "ananya",
+      "text": "Tumhari jaan bachana chahti hoon, Vikram. Hairaani ki baat hai na?",
+      "image": "{ananya} calm, stirring a glass of chai"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne phone table pe rakha. Recording chalaayi. Vikram ki apni awaaz. Kaam khatam hone ke baad, main bhi ek accident ban jaunga."
+    },
+    {
+      "who": "ananya",
+      "text": "Tum sahi ho. Woh tumhe bhi maar dega. Mujhe Bade Sahab chahiye, tum nahi. Police ke saamne sach bolo. Badle mein, tumhe sarkaari gawaah banwa dungi. Kam saza. Zinda rahoge.",
+      "image": "close-up of {ananya} sliding a phone across a table"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ne der tak phone ko dekha. Phir Ananya ko. Uski aankhon mein pehli baar koi chaalaaki nahi thi. Sirf thakaan."
+    },
+    {
+      "who": "vikram",
+      "text": "Theek hai. Shaadi ke din. Mandap mein. Sabke saamne. Main sab bataunga.",
+      "image": "{vikram} nodding, defeated, head down"
+    },
+    {
+      "who": "narrator",
+      "text": "Dono uthe. Alag alag disha mein chale. Par dhaabe ke peeche, ek truck ki aad mein, ek parchai khadi thi. Haath mein phone.",
+      "image": "a woman hiding behind a parked truck at night, holding a phone, dim light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "riya",
+      "text": "Bade Sahab. Vikram toot gaya. Woh shaadi mein sab bata dega.",
+      "image": "{riya} whispering into a phone behind a truck, betrayed face",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Riya ne apne hi saathi ko bech diya. Ab Vikram ka kya hoga? Follow karo."
+    }
+  ]
+}

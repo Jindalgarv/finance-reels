@@ -1,0 +1,62 @@
+{
+  "story": "dobara",
+  "episode": 46,
+  "title": "Kanyadaan",
+  "caption": "Ananya sab jaanti thi... par chacha ke saamne muskurana tha. Aur chacha ne ek maang rakhi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, ek purani tasveer ne sach khol diya. Mahendra chacha. Ananya ki maa ki maut ke peeche. Agli subah, nashte ki table.",
+      "image": "a haveli breakfast table in the morning, family seated, tense silence"
+    },
+    {
+      "who": "narrator",
+      "text": "Wahi chacha. Wahi muskaan. Ananya ke plate mein paratha rakhte hue. Ananya ke haath kaanp rahe the. Par chehra shaant tha."
+    },
+    {
+      "who": "mahendra",
+      "text": "Kya baat hai, beta? Raat bhar soyi nahi? Aankhen laal hain.",
+      "image": "{mahendra} placing food on {ananya}'s plate, warm smile"
+    },
+    {
+      "who": "ananya",
+      "text": "Shaadi ka tension hai, chacha. Aur kya.",
+      "image": "{ananya} smiling back, eyes hiding pain"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi ne Ananya ka haath table ke neeche dabaaya. Ek ishaara. Sabr."
+    },
+    {
+      "who": "mahendra",
+      "text": "Bhaiya, ek baat kehni thi. Aapki tabiyat theek nahi. Mandap mein itni der baithna mushkil hoga. Agar aap ijaazat dein, toh kanyadaan main kar doon?",
+      "image": "{mahendra} speaking respectfully to {papa}, hand on heart"
+    },
+    {
+      "who": "papa",
+      "text": "Mahendra, tumse achha kaun karega? Haan, bilkul.",
+      "image": "{papa} in a shawl, smiling gratefully"
+    },
+    {
+      "who": "narrator",
+      "text": "Kanyadaan. Matlab mandap mein, Ananya ka haath chacha ke haath mein. Unke paas. Sabse kareeb. Shaadi ki raat.",
+      "image": "close-up of {ananya}'s hand gripping a teacup tightly, knuckles white",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya samajh gayi. Chacha shaadi ke din use apni nazar se ek pal bhi door nahi rakhna chahte the. Kyunki shaadi ka din hi khel ka aakhri din tha."
+    },
+    {
+      "who": "ananya",
+      "text": "Zaroor, chacha. Aapse achha kaun karega.",
+      "image": "close-up of {ananya} looking straight at {mahendra}, cold smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Ab shaadi sirf shaadi nahi thi. Ab woh ek jaal tha. Par jaal kiska, kiske liye? Follow karo."
+    }
+  ]
+}
