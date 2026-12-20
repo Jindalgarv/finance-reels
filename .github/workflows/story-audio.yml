@@ -24,7 +24,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
         run: |
-          read -r EP ENGINES < triggers/story-audio
+          read -r EP ENGINES ONLY_WHO ALT_VOICES < triggers/story-audio
+          export ONLY_WHO ALT_VOICES
           python tools/story_audio.py "$EP" "$(dirname "$EP")/cast.json" /tmp/story "${ENGINES:-gemini,sarvam}"
       - if: always()
         run: |

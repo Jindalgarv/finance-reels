@@ -18,6 +18,8 @@ cast = json.loads(Path(sys.argv[2]).read_text())
 OUT = Path(sys.argv[3]); OUT.mkdir(parents=True, exist_ok=True)
 engines = (sys.argv[4] if len(sys.argv) > 4 else "gemini,sarvam").split(",")
 lines = ep["lines"]
+ONLY = os.environ.get("ONLY_WHO")  # e.g. riya
+ALT = [v for v in os.environ.get("ALT_VOICES", "").split(",") if v]
 log = [f"episode {ep['episode']}: {len(lines)} lines, {sum(len(l['text'].split()) for l in lines)} words, "
        f"{sum(len(l['deva']) for l in lines)} Devanagari chars"]
 GAP = 0.35
@@ -41,6 +43,25 @@ def assemble(parts: list[Path], name: str):
 def norm(src: Path, dst: Path):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "48000", "-ac", "1", str(dst)], check=True)
 
+
+if ONLY and ALT and os.environ.get("GEMINI_API_KEY"):
+    texts = [l["text"] for l in lines if l["who"] == ONLY]
+    for v in ALT:
+        prompt = (f"You are voicing {cast[ONLY]['direction']} in a Hinglish audio drama. Read these lines with full emotion, "
+                  "with a one-second pause between them. Read exactly these lines and nothing else:\n\n" + "\n\n".join(texts))
+        r = requests.post("https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-tts-preview:generateContent",
+                          headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]},
+                          json={"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"responseModalities": ["AUDIO"],
+                                "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}}}, timeout=180)
+        try:
+            wav = OUT / f"{ONLY}-{v}.wav"
+            _pcm_to_wav(base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), wav)
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), str(wav.with_suffix(".mp3"))], check=True)
+            log.append(f"{ONLY} {v}: ok")
+        except Exception as e:
+            log.append(f"{ONLY} {v}: FAILED {r.status_code} {r.text[:300]}")
+        time.sleep(21)
+    engines = []
 
 if "gemini" in engines and os.environ.get("GEMINI_API_KEY"):
     key = os.environ["GEMINI_API_KEY"]
