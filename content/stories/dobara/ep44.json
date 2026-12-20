@@ -1,0 +1,62 @@
+{
+  "story": "dobara",
+  "episode": 44,
+  "title": "Wahi terrace",
+  "caption": "Dadi mili purani haveli ki terrace pe. Aur unhone ek purana sach bataya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Dadi ka chhoda hua note mila. Purani haveli. Terrace. Ananya akeli wahan pahunchi.",
+      "image": "an abandoned old haveli at night, crumbling walls, moonlight, eerie"
+    },
+    {
+      "who": "narrator",
+      "text": "Wahi seedhiyan. Wahi deewaren. Wahi terrace. Jahan Vikram ne use dhakka diya tha. Ananya ke pair kaanpe. Par woh chadhti rahi.",
+      "image": "{ananya} climbing dark stone stairs in an abandoned haveli, holding a phone torch",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Dadi? Dadi, aap yahan ho?",
+      "image": "{ananya} on a moonlit haveli terrace, looking around"
+    },
+    {
+      "who": "dadi",
+      "text": "Laado... aa gayi tu. Mujhe pata tha tu note dhoondh legi.",
+      "image": "{dadi} sitting on a terrace ledge wrapped in a shawl, moonlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi terrace ke kone mein baithi thi. Thandi. Thaki hui. Par zinda."
+    },
+    {
+      "who": "ananya",
+      "text": "Aap yahan kya kar rahi ho? Sab aapko dhoondh rahe hain.",
+      "image": "{ananya} kneeling to wrap her dupatta around {dadi}"
+    },
+    {
+      "who": "dadi",
+      "text": "Kal raat maine kisi ko apne kamre mein dekha. Mera tablet chalaate hue. Andhera tha, chehra nahi dikha. Par woh mujhe dekh chuka tha. Mujhe laga, ghar mein rahi toh main nahi bachungi.",
+      "image": "close-up of {dadi}'s frightened face in moonlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi ne Ananya ka haath pakda. Unki aankhon mein pandrah saal ka chhupa dard tha."
+    },
+    {
+      "who": "dadi",
+      "text": "Ab sun, laado. Jo main pandrah saal se nahi keh paayi. Tumhari maa ki maut bhi accident nahi thi.",
+      "image": "{dadi} gripping {ananya}'s hand, tears in her eyes",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Maa. Pandrah saal pehle. Ek car accident. Ab sab jud raha tha. Follow karo."
+    }
+  ]
+}

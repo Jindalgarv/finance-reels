@@ -1,0 +1,77 @@
+{
+  "story": "dobara",
+  "episode": 38,
+  "title": "Baarish ki raat",
+  "caption": "Ananya aur Kabir ka jhagda... aur aadha sa ikraar. Par koi record kar raha tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Kabir naraaz hokar chala gaya. Us raat baarish ho rahi thi. Ananya uske ghar ke bahar khadi thi.",
+      "image": "{ananya} standing in heavy rain outside a dark mansion gate at night, drenched",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Tum yahan? Is baarish mein? Andar aao.",
+      "image": "{kabir} opening a gate with an umbrella, surprised, rain falling",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Nahi. Pehle sun lo. Woh haan jhooth tha. Agar main na kehti, Vikram samajh jaata. Aur phir woh papa ko..."
+    },
+    {
+      "who": "kabir",
+      "text": "Mujhe farak nahi padta tum kise haan kehti ho."
+    },
+    {
+      "who": "ananya",
+      "text": "Jhooth. Tumhe farak padta hai. Warna tum chale kyun gaye?",
+      "image": "close-up of {ananya} in the rain, wet hair, intense eyes",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir chup. Baarish ki awaaz. Phir usne chhatri neeche gira di. Dono bheeg rahe the."
+    },
+    {
+      "who": "kabir",
+      "text": "Haan. Padta hai. Pehli baar jab tumhe dekha tha, teen saal pehle, ek charity event mein, tab se padta hai. Aur tum Vikram ki thi. Main kuch nahi bola.",
+      "image": "{kabir} without an umbrella in the rain, honest, vulnerable face",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ke andar kuch toota. Pichhli zindagi mein yeh aadmi chupchaap uske funeral pe khada tha. Aur usne kabhi kuch nahi kaha tha."
+    },
+    {
+      "who": "ananya",
+      "text": "Ek baar aur intezaar kar sakte ho? Bas jab tak yeh sab khatam na ho.",
+      "image": "{ananya} and {kabir} standing close in the rain, almost touching foreheads",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ne sir hilaya. Par sadak ke us paar, ek band gaadi mein, ek phone ka camera chalu tha. Laal batti jal rahi thi. Recording.",
+      "image": "a parked car across a rainy street at night, a phone camera with a red recording dot visible through the window",
+      "fx": [
+        "rain",
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kisne record kiya? Aur ab woh kya karega? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "story": "dobara",
+  "episode": 33,
+  "title": "Bees percent",
+  "caption": "Kabir shares khareedne nikla. Par MR Holdings pehle hi 20% le chuki thi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, chacha ne Ananya ko board se bachaya. Par shares ab bhi gir rahe the. Ananya Kabir ke paas gayi.",
+      "image": "{kabir}'s glass office at night, stock charts glowing red on screens"
+    },
+    {
+      "who": "kabir",
+      "text": "Agar shares aise hi girte rahe, toh koi bhi company ko sasta khareed lega. Main kuch shares khareed leta hoon. Taaki koi bahar wala na ghuse.",
+      "image": "{kabir} studying stock charts on multiple screens"
+    },
+    {
+      "who": "ananya",
+      "text": "Tum yeh mere liye karoge?"
+    },
+    {
+      "who": "kabir",
+      "text": "Deal ka hissa hai. Bhool gayi?",
+      "image": "{kabir} with a slight smile, not looking at her"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ne apne broker ko phone kiya. Do minute. Phir uska chehra badal gaya.",
+      "image": "{kabir} on a phone call, face turning serious"
+    },
+    {
+      "who": "kabir",
+      "text": "Kya? Kab? Kisne liye?"
+    },
+    {
+      "who": "ananya",
+      "text": "Kya hua?"
+    },
+    {
+      "who": "kabir",
+      "text": "Pichhle teen din mein kisi ne chupchaap Rathore Textiles ke bees percent shares khareed liye hain. Ek hi company ne. MR Holdings.",
+      "image": "close-up of a screen showing a shareholder list with one name highlighted, dark office",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "MR Holdings. Wahi nakli company. Jisne Vikram ko karz diya. Ab woh company ke andar bhi ghus gayi thi. Bees percent ke saath."
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh koi Vikram ka kaam nahi hai. Uske paas toh karz chukane ke paise nahi. Yeh koi bahut bada khiladi hai.",
+      "image": "{ananya} pacing in the office, thinking hard"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek khiladi jo saalon se intezaar kar raha tha. Kaun? Follow karo."
+    }
+  ]
+}

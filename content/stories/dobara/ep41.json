@@ -1,0 +1,66 @@
+{
+  "story": "dobara",
+  "episode": 41,
+  "title": "Mashine ki awaaz",
+  "caption": "Ananya ne Vikram pe recorder lagaya. Bade Sahab ki awaaz record hui. Par badli hui.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram Bade Sahab se darr gaya. Ab Ananya ko us awaaz tak pahunchna tha.",
+      "image": "close-up of a tiny recording device the size of a button in a woman's palm"
+    },
+    {
+      "who": "kabir",
+      "text": "Yeh button jitna recorder hai. Kisi ke coat mein laga do, chaubees ghante sab record karega.",
+      "image": "{kabir} handing a tiny device to {ananya} in a car"
+    },
+    {
+      "who": "narrator",
+      "text": "Agle din. Shaadi ki shopping. Vikram ka naya sherwani coat. Trial room ke bahar latka hua.",
+      "image": "a luxury wedding boutique with sherwanis on display, warm lighting"
+    },
+    {
+      "who": "ananya",
+      "text": "Vikram, yeh button dheela hai. Main theek kar deti hoon.",
+      "image": "{ananya} adjusting a button on a sherwani coat, smiling innocently"
+    },
+    {
+      "who": "vikram",
+      "text": "Tum kitna khayal rakhti ho mera.",
+      "image": "{vikram} smiling in a mirror, unaware"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek button nikla. Doosra button laga. Bilkul waisa hi dikhta hua. Ab Vikram jahan jaata, Ananya ke kaan wahan jaate."
+    },
+    {
+      "who": "narrator",
+      "text": "Raat gyaarah baje. Recording ke saath phone pe notification aaya. Vikram ki ek call. Ananya aur Kabir ne headphones lagaye.",
+      "image": "{ananya} and {kabir} sitting together with headphones on, listening intently, dark room, laptop glow"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ki awaaz saaf thi. Par doosri awaaz... robot jaisi. Bhaari. Lehraati hui. Voice changer."
+    },
+    {
+      "who": "ananya",
+      "text": "Usne awaaz badli hai. Woh jaanta hai ki koi sun sakta hai.",
+      "image": "close-up of a laptop screen showing an audio waveform, dark room",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Par awaaz badalne se, peeche ka shor nahi badalta. Suno."
+    },
+    {
+      "who": "narrator",
+      "text": "Peeche ek awaaz thi. Halki. Bahut halki. Ek purani ghadi ki. Dong. Dong. Aur Ananya ne woh ghadi pehchaan li. Follow karo.",
+      "image": "close-up of {ananya} removing headphones, stunned",
+      "fx": [
+        "shake"
+      ]
+    }
+  ]
+}

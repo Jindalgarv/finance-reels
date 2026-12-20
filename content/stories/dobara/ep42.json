@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 42,
+  "title": "Ghar ki ghadi",
+  "caption": "Woh call Rathore haveli ke andar se aayi thi. Wifi log: raat 2 baje, Dadi ka kamra.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Bade Sahab ki call ke peeche ek ghadi baji. Ananya ko yaad tha. Yeh awaaz sirf ek ghadi ki hoti hai.",
+      "image": "an antique pendulum clock in a haveli hallway, brass and wood, dim light"
+    },
+    {
+      "who": "ananya",
+      "text": "Dada ji ki ghadi. Haveli ke beech wale hall mein. Har ghante, do baar dong. Poore Jaipur mein aisi ek hi ghadi hai.",
+      "image": "{ananya} looking up at an antique clock, realisation"
+    },
+    {
+      "who": "kabir",
+      "text": "Matlab call tumhare ghar ke andar se thi.",
+      "image": "{kabir} on a phone call at night, serious"
+    },
+    {
+      "who": "narrator",
+      "text": "Ghar ke andar. Ananya ki saans ruk gayi. Usne haveli ka wifi router khola. Kabir ke tech dost ne sikhaya tha. Device logs. Kaun sa phone kab juda."
+    },
+    {
+      "who": "narrator",
+      "text": "Raat do baj ke dus minute. Ek phone wifi se juda. Sirf das minute ke liye. Device ka naam tha, D Room.",
+      "image": "close-up of a laptop showing a network log with a highlighted entry at 2 AM",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "D Room? Yeh toh... Dadi ke kamre ka tablet hai.",
+      "image": "{ananya} staring at a laptop in a dark room, shocked",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi. Jo use laado bulaati thi. Jo usko kahaniyan sunaati thi. Jinhone chetavni di thi. Kya woh chetavni bhi ek khel thi?"
+    },
+    {
+      "who": "ananya",
+      "text": "Nahi. Dadi nahi. Ho hi nahi sakta.",
+      "image": "{ananya} sitting on the floor, hands in her hair, tears"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya Dadi ke kamre ki taraf bhaagi. Darwaza khula tha. Kamra khaali. Bistar bina silvat ka. Jaise koi raat ko soya hi na ho. Dadi kahan thi? Follow karo.",
+      "image": "an empty old woman's bedroom at night, door open, untouched bed, moonlight",
+      "fx": [
+        "flash"
+      ]
+    }
+  ]
+}

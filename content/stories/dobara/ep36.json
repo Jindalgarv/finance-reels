@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 36,
+  "title": "Phati hui guarantee",
+  "caption": "Vikram ke loan ka guarantor kaun tha? Uska sign hi phaad diya gaya tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Mumbai mein MR Holdings ke peeche ek M ka naam mila. Agle din, Kabir ke lawyer ne court se loan ke kaagaz nikalwaye.",
+      "image": "a lawyer's office in Mumbai with stacks of files, afternoon light"
+    },
+    {
+      "who": "kabir",
+      "text": "Vikram ka loan. Aath crore. Har loan ka ek guarantor hota hai. Jo bolta hai, yeh na chukaye toh main chukaunga.",
+      "image": "{kabir} flipping through a thick legal file at a desk"
+    },
+    {
+      "who": "ananya",
+      "text": "Toh guarantor ka naam dekho. Wahi asli maalik hai.",
+      "image": "{ananya} leaning over the file, eager"
+    },
+    {
+      "who": "narrator",
+      "text": "Aakhri page. Guarantor. Naam ki jagah, aadha kaagaz gaayab. Kisi ne page ka kona phaad diya tha. Court ki file se."
+    },
+    {
+      "who": "ananya",
+      "text": "Court ki file se bhi? Itni pahunch kiski hai?",
+      "image": "close-up of a legal page with its corner torn off, dramatic light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Par phate hue kone ke paas, sign ki ek lakeer bachi thi. Ek lambi, tedhi lakeer. Jaise koi apna naam ek jhatke mein likhta ho."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne woh lakeer dekhi. Aur uska dil ruk gaya. Yeh lakeer usne hazaar baar dekhi thi. Har shaadi ke card pe. Har Diwali ke lifaafe pe.",
+      "image": "close-up of a fragment of a signature with a long sweeping stroke"
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh sign... main pehchanti hoon.",
+      "image": "{ananya} staring at the signature, horrified, hand over mouth",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Kiska hai?"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne jawab nahi diya. Kyunki jawab dene ka matlab tha, apne hi ghar ko aag lagana. Aur saboot abhi bhi aadha tha. Follow karo."
+    }
+  ]
+}

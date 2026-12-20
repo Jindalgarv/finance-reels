@@ -1,0 +1,57 @@
+{
+  "story": "dobara",
+  "episode": 34,
+  "title": "Dadi ki chetavni",
+  "caption": "Dadi ne kaha: Mahendra muft mein kuch nahi deta.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, pata chala MR Holdings ke paas company ke bees percent shares hain. Ananya ghar laut ke Dadi ke paas baithi.",
+      "image": "{ananya} sitting at {dadi}'s feet on a terrace at night, lantern light, stars"
+    },
+    {
+      "who": "ananya",
+      "text": "Dadi, aaj chacha ne mujhe bachaya. Board meeting mein. Unka vote na hota toh main bahar hoti.",
+      "image": "{ananya} resting her head on {dadi}'s lap"
+    },
+    {
+      "who": "dadi",
+      "text": "Mahendra ne? Bina maange?",
+      "image": "{dadi} stroking {ananya}'s hair, frowning"
+    },
+    {
+      "who": "ananya",
+      "text": "Haan. Kyun?"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi der tak chup rahi. Phir unhone ek purani baat sunaai."
+    },
+    {
+      "who": "dadi",
+      "text": "Jab tere dada ne company tere papa ke naam ki, Mahendra ek mahine tak mujhse nahi bola. Phir ek din mithai lekar aaya. Bola, bhaiya ko mubarak. Us din ke baad, woh kabhi gussa nahi hua. Kabhi nahi.",
+      "image": "close-up of {dadi}'s wrinkled face in lantern light, telling a story"
+    },
+    {
+      "who": "ananya",
+      "text": "Toh?"
+    },
+    {
+      "who": "dadi",
+      "text": "Toh laado, jo aadmi kabhi gussa nahi hota, uska gussa kahin aur jaata hai. Mahendra muft mein kuch nahi deta. Kabhi nahi diya.",
+      "image": "{dadi} looking into the distance, worried eyes",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ke andar kuch thanda sa utar gaya. Woh chaabi. Factory gate do. Woh diary. Woh vote. Sab ek taraf ishaara kar rahe the. Par saboot nahi tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Aur bina saboot ke, ek chacha pe ilzaam lagana, matlab poore parivaar ko tod dena. Ananya ko Mumbai jaana tha. MR Holdings ke office. Follow karo.",
+      "image": "{ananya} packing a small bag at night, determined"
+    }
+  ]
+}

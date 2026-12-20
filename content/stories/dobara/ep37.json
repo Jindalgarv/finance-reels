@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 37,
+  "title": "Doosra proposal",
+  "caption": "Vikram ne sabke saamne dobara propose kiya. Ananya ne haan kaha. Kabir chala gaya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne guarantor ka aadha sign pehchaana. Par woh chup rahi. Jaipur lautte hi, ek aur drama uska intezaar kar raha tha.",
+      "image": "a grand party lawn at night with fairy lights, guests, a stage, Jaipur palace backdrop"
+    },
+    {
+      "who": "narrator",
+      "text": "Rathore Textiles ki annual party. Media. Shehar ke bade log. Aur achanak, stage pe Vikram. Ghutno pe. Haath mein anguthi.",
+      "image": "{vikram} kneeling on a stage holding a ring box, spotlight, crowd watching"
+    },
+    {
+      "who": "vikram",
+      "text": "Ananya, duniya ne tumhare baare mein bahut jhooth bola. Par main tumhare saath hoon. Kya tum mujhse dobara haan kahogi? Sabke saamne?",
+      "image": "{vikram} on one knee, fake emotional face, microphone"
+    },
+    {
+      "who": "narrator",
+      "text": "Taaliyan. Cameras. Sab Ananya ko dekh rahe the. Agar woh na kehti, toh scandal sach lagta. Aur Vikram jaan jaata ki woh sab jaanti hai."
+    },
+    {
+      "who": "ananya",
+      "text": "Haan, Vikram. Haan.",
+      "image": "{ananya} on stage forcing a smile, accepting a ring, camera flashes",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Bheed ke peeche, ek aadmi ne apna glass rakha. Aur bina kuch kahe, mud ke chala gaya. Kabir.",
+      "image": "{kabir} walking away from a party through the crowd, back to the camera, hurt"
+    },
+    {
+      "who": "ananya",
+      "text": "Kabir, ruko!",
+      "image": "{ananya} running through a party lawn in a saree, searching"
+    },
+    {
+      "who": "narrator",
+      "text": "Woh parking tak bhaagi. Kabir ki gaadi ka darwaza band ho chuka tha. Shisha neeche hua. Uski aankhon mein kuch tha jo Ananya ne pehle kabhi nahi dekha. Dard.",
+      "image": "{kabir} in a car at night, window half down, pained expression",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Acting achhi thi, Miss Rathore. Itni achhi ki mujhe bhi yakeen ho gaya."
+    },
+    {
+      "who": "narrator",
+      "text": "Gaadi chali gayi. Kya Ananya ne apna akela saathi bhi kho diya? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 39,
+  "title": "Blackmail",
+  "caption": "Riya ne recording se blackmail kiya. Ananya ne palat ke vaar kiya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, kisi ne baarish mein Ananya aur Kabir ko record kar liya. Agli subah, Ananya ke phone pe ek video aaya. Aur ek call.",
+      "image": "a phone screen showing an incoming call, morning light on a bedside table"
+    },
+    {
+      "who": "riya",
+      "text": "Achhi film thi, Anu. Baarish. Romance. Socho agar Vikram dekh le? Ya tere papa?",
+      "image": "{riya} on a phone call in a cafe, smug smile, sunglasses on her head"
+    },
+    {
+      "who": "ananya",
+      "text": "Kya chahiye tujhe?"
+    },
+    {
+      "who": "riya",
+      "text": "Simple. Shaadi tak chup rehna. Koi jasoosi nahi. Koi Kabir nahi. Warna yeh video har jagah hoga.",
+      "image": "{riya} stirring coffee slowly, menacing"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne ek pal socha. Phir woh hasi. Zor se."
+    },
+    {
+      "who": "ananya",
+      "text": "Riya, tujhe yaad hai tune Vikram ko kitne message bheje the? Uske phone se maine sab screenshots le liye the. Tere aur uske. Shaadi ke baad sab hamara. Terrace. Accident. Sab.",
+      "image": "{ananya} laughing on the phone in her room, confident"
+    },
+    {
+      "who": "narrator",
+      "text": "Line pe sannata. Riya ki saans tez ho gayi."
+    },
+    {
+      "who": "ananya",
+      "text": "Tu mera video daalegi, main tera. Mera video ek ladki ka pyaar dikhata hai. Tera video ek qatl ka plan. Soch le, kiska nuksaan zyada hai.",
+      "image": "close-up of {ananya} with a cold victorious look",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Riya ne phone kaat diya. Par ek minute baad, ek message aaya. Sirf ek line."
+    },
+    {
+      "who": "riya",
+      "text": "Tu jeet nahi sakti, Anu. Bade Sahab tujhe zinda nahi chhodenge.",
+      "image": "a phone screen showing a threatening message in the dark",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Bade Sahab. Phir woh naam. Woh kaun tha jisse Riya aur Vikram dono itna darte the? Follow karo, agla episode sab badal dega."
+    }
+  ]
+}

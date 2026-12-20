@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 31,
+  "title": "Nakli video",
+  "caption": "Riya aur Vikram ka badla: Ananya aur Kabir ka ek nakli video poore shehar mein.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ko ghar se nikaal diya gaya. Us raat, woh seedha Vikram ke flat pahunchi.",
+      "image": "a modern apartment at night, city lights outside the window, a woman dragging a suitcase in"
+    },
+    {
+      "who": "riya",
+      "text": "Tu chup kyun khada raha, Vikram? Mujhe bachaya kyun nahi?",
+      "image": "{riya} shouting angrily in a living room, mascara smudged"
+    },
+    {
+      "who": "vikram",
+      "text": "Kyunki agar main bolta, toh main bhi pakda jaata. Dimaag se kaam le.",
+      "image": "{vikram} pouring a drink, cold and calm"
+    },
+    {
+      "who": "riya",
+      "text": "Toh ab? Woh Ananya sab kuch jeet jayegi?"
+    },
+    {
+      "who": "vikram",
+      "text": "Nahi. Ab hum uski izzat chheenenge. Woh Kabir ke saath milti hai na? Toh duniya ko dikhate hain. Thoda sa masala daal ke.",
+      "image": "{vikram} smirking, showing a laptop screen to {riya}"
+    },
+    {
+      "who": "narrator",
+      "text": "Agli subah. Ananya ka phone bajna band hi nahi hua. Har group mein ek video. Ek hotel ka corridor. Ek ladki aur ek aadmi. Chehre Ananya aur Kabir jaise.",
+      "image": "a phone screen flooded with notifications and a blurry video thumbnail, morning light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh main nahi hoon. Yeh video nakli hai. AI se banaya hai.",
+      "image": "{ananya} staring at her phone in horror, sitting on her bed",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Par sach kisi ko nahi chahiye tha. Sirf masala chahiye tha. News channels. Instagram pages. Shaadi se pehle Rathore ki beti ka scandal."
+    },
+    {
+      "who": "narrator",
+      "text": "Aur shaam tak, ek aur message aaya. Rathore Textiles ke board se. Kal subah emergency meeting. Ek hi agenda. Ananya Rathore ko board se hatana.",
+      "image": "an email on a laptop screen with an urgent subject line, dark office"
+    },
+    {
+      "who": "narrator",
+      "text": "Kal Ananya ka sab kuch daav pe tha. Follow karo."
+    }
+  ]
+}

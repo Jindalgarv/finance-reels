@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 40,
+  "title": "Kathputli",
+  "caption": "Vikram sirf ek kathputli tha. Aur Bade Sahab ka phone aaya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ne Bade Sahab ka naam liya. Ananya ne apni saari kadiyan ek deewar pe chipka di.",
+      "image": "{ananya} standing before a wall covered in photos, notes and red strings, night, lamp light"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ka karz. MR Holdings. Bees percent shares. Mumbai ka M. Factory gate do ki chaabi. Guarantor ka phata sign. Aur maa ki diary ke gaayab panne."
+    },
+    {
+      "who": "ananya",
+      "text": "Vikram ke paas na dimaag hai, na paisa. Woh yeh sab akele nahi kar sakta. Woh sirf ek kathputli hai.",
+      "image": "close-up of {ananya} connecting red strings on a wall, intense focus"
+    },
+    {
+      "who": "kabir",
+      "text": "Toh dhaaga kiske haath mein hai?",
+      "image": "{kabir} leaning against a doorway with arms crossed, thoughtful"
+    },
+    {
+      "who": "narrator",
+      "text": "Usi waqt, shehar ke doosre kone mein, Vikram apne flat mein tha. Phone baja. Screen pe wahi naam. B S.",
+      "image": "{vikram} alone in his apartment at night, staring at a ringing phone, sweating"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ne kaanpte haathon se phone uthaya. Doosri taraf ki awaaz bhaari thi. Badli hui. Jaise kisi machine se nikli ho."
+    },
+    {
+      "who": "vikram",
+      "text": "Ji Bade Sahab. Main koshish kar raha hoon. Ananya bahut chaalaak ho gayi hai.",
+      "image": "{vikram} on the phone, terrified, standing by a window"
+    },
+    {
+      "who": "narrator",
+      "text": "Awaaz ne kuch kaha. Vikram ka chehra safed pad gaya. Phone haath se phisalte phisalte bacha.",
+      "image": "close-up of {vikram}'s pale face, phone pressed to his ear",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Nahi, nahi Bade Sahab. Mujhe mat hataiye. Main kar dunga. Shaadi wale din, sab khatam."
+    },
+    {
+      "who": "narrator",
+      "text": "Kathputli darr gayi thi. Aur dari hui kathputli galtiyan karti hai. Ananya ko bas ek galti chahiye thi. Follow karo.",
+      "image": "{ananya} at her wall of clues, smiling slightly, night",
+      "fx": [
+        "flash"
+      ]
+    }
+  ]
+}

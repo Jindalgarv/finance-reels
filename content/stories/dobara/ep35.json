@@ -1,0 +1,59 @@
+{
+  "story": "dobara",
+  "episode": 35,
+  "title": "Mumbai",
+  "caption": "MR Holdings ka office mila. Director ka naam: sirf M.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Dadi ne Mahendra chacha ke baare mein chetavni di. Ananya chupchaap Mumbai pahunchi. Kabir ke saath.",
+      "image": "Mumbai skyline at dawn, sea link bridge, two people in a car"
+    },
+    {
+      "who": "narrator",
+      "text": "MR Holdings ka pata. Andheri ki ek purani building. Teesri manzil. Darwaza band. Bahar dhool."
+    },
+    {
+      "who": "kabir",
+      "text": "Shell companies aisi hi hoti hain. Kaagaz pe badi, asal mein khaali kamra.",
+      "image": "{kabir} standing in a dusty old building corridor, looking at a locked door"
+    },
+    {
+      "who": "narrator",
+      "text": "Building ka chowkidar. Saath saal ka. Paan chabata hua. Kabir ne paanch sau ka note uski jeb mein rakha.",
+      "image": "an old watchman chewing paan, sitting on a plastic chair in a building lobby"
+    },
+    {
+      "who": "ananya",
+      "text": "Chacha, is office mein kabhi koi aata hai?"
+    },
+    {
+      "who": "narrator",
+      "text": "Chowkidar ne bataya. Mahine mein ek baar ek CA aata hai. Daak le jaata hai. Aur saal mein ek baar ek bade sahab aate hain. Jaipur se. Gaadi mein baithe rehte hain. Kabhi upar nahi aate."
+    },
+    {
+      "who": "ananya",
+      "text": "Jaipur se? Unka naam?"
+    },
+    {
+      "who": "narrator",
+      "text": "Chowkidar ne ek purana register nikaala. Visitor entry. Ek line pe ungli rakhi. Naam ki jagah sirf ek akshar. M. Aur gaadi ka number.",
+      "image": "close-up of an old visitor register with a single letter signature and a car number, torn page edge",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Gaadi ka number dekho. R J Chaudah."
+    },
+    {
+      "who": "narrator",
+      "text": "Jaipur ki gaadi. Bas aage ke number pe syaahi phaili hui thi. Jaise kisi ne jaan boojh kar mitaya ho. Follow karo.",
+      "image": "{ananya} and {kabir} looking at each other in a dim lobby, tense",
+      "fx": [
+        "shake"
+      ]
+    }
+  ]
+}

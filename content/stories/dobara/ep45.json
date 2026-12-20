@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 45,
+  "title": "Purani tasveer",
+  "caption": "15 saal pehle, maa ki gaadi ke paas ek jawaan aadmi khada tha. Ananya ne use pehchaan liya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Dadi ne bataya, Ananya ki maa ki maut accident nahi thi. Ananya Dadi ko ghar le aayi. Aur Dadi ne ek purana album khola.",
+      "image": "an old photo album open on a bed, faded family photographs, lamp light"
+    },
+    {
+      "who": "dadi",
+      "text": "Tumhari maa us din factory gayi thi. Kuch kaagaz dekhne. Kuch hisaab mein gadbad mili thi unhe. Wapas aate waqt, brake fail.",
+      "image": "{dadi} turning album pages slowly, sad"
+    },
+    {
+      "who": "ananya",
+      "text": "Brake fail. Bilkul papa ki tarah.",
+      "image": "{ananya} sitting beside {dadi}, stunned"
+    },
+    {
+      "who": "narrator",
+      "text": "Wahi tareeqa. Pandrah saal baad. Ek hi haath."
+    },
+    {
+      "who": "dadi",
+      "text": "Yeh dekh. Accident se ek ghanta pehle ki tasveer. Factory ke bahar. Tumhari maa ki gaadi.",
+      "image": "close-up of an old faded photograph of a car outside a factory gate, 2000s era",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Tasveer purani thi. Peeli padi hui. Ek safed gaadi. Factory gate number do. Aur gaadi ke bonnet ke paas, jhuka hua ek jawaan aadmi. Haath mein tool."
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh... yeh toh...",
+      "image": "close-up of {ananya}'s eyes widening in horror, lamp light",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Moonchh ab safed ho gayi thi. Baal ab kam ho gaye the. Par chehra wahi tha. Woh chehra jo kal board meeting mein uske liye khada hua tha."
+    },
+    {
+      "who": "dadi",
+      "text": "Haan, laado. Mahendra. Maine yeh tasveer pandrah saal chhupa ke rakhi. Kyunki mere paas aur koi saboot nahi tha. Aur woh mera beta hai.",
+      "image": "{dadi} crying, holding the photo to her chest"
+    },
+    {
+      "who": "narrator",
+      "text": "Mahendra chacha. M R. Mahendra Rathore. Par kya Ananya ise saabit kar payegi? Follow karo.",
+      "image": "a dark silhouette of a man standing in a haveli corridor watching a lit room",
+      "fx": [
+        "flash"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "story": "dobara",
+  "episode": 32,
+  "title": "Board meeting",
+  "caption": "Board Ananya ko company se nikaalna chahta tha. Faisla chacha ke vote pe tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, ek nakli video viral hua. Aur Rathore Textiles ke board ne emergency meeting bulayi.",
+      "image": "a long boardroom table in a corporate office, serious executives, morning light"
+    },
+    {
+      "who": "narrator",
+      "text": "Saat board members. Teen Ananya ke khilaaf. Teen papa ke purane dost, Ananya ke saath. Aur saatvaan vote. Mahendra chacha."
+    },
+    {
+      "who": "ananya",
+      "text": "Woh video nakli hai. Main saboot de sakti hoon. Mujhe sirf do din chahiye.",
+      "image": "{ananya} standing at the end of a boardroom table, composed but tense"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek board member ne file patki. Shares gir rahe the. Do din mein company ka naam aur kharab hoga. Unhe aaj faisla chahiye tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Sabki nazar Mahendra chacha pe. Chacha ne chashma utaara. Dheere se khade hue.",
+      "image": "{mahendra} slowly standing up at a boardroom table, all eyes on him"
+    },
+    {
+      "who": "mahendra",
+      "text": "Main is bachchi ko godi mein khilaaya hai. Main jaanta hoon yeh kya hai aur kya nahi. Mera vote Ananya ke saath hai.",
+      "image": "{mahendra} speaking firmly to the board, hand on heart"
+    },
+    {
+      "who": "narrator",
+      "text": "Chaar teen. Ananya bach gayi. Uski aankhon mein aansu aa gaye. Usne chacha ko gale lagaya.",
+      "image": "{ananya} hugging {mahendra} in a boardroom, emotional"
+    },
+    {
+      "who": "ananya",
+      "text": "Thank you, chacha. Mujhe maaf kar dena. Main aap pe bhi shak kar rahi thi."
+    },
+    {
+      "who": "mahendra",
+      "text": "Shak karna achhi baat hai, beta. Bas sahi aadmi pe karna.",
+      "image": "close-up of {mahendra} smiling over {ananya}'s shoulder, unreadable eyes",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ek ajeeb si baat. Par Ananya ne dhyaan nahi diya. Kya woh galti kar rahi thi? Follow karo."
+    }
+  ]
+}

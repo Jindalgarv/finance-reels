@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 43,
+  "title": "Dadi gaayab",
+  "caption": "Dadi raat se gaayab thi. Sab ka shak Dadi pe. Sirf Ananya ko yakeen nahi tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Bade Sahab ki call Dadi ke kamre se judi mili. Aur Dadi gaayab thi.",
+      "image": "the haveli courtyard at dawn, family members gathered in panic, servants searching"
+    },
+    {
+      "who": "papa",
+      "text": "Maa kahan hai? Kisi ne dekha unhe? Woh toh bina sahare ke seedhiyan bhi nahi utarti.",
+      "image": "{papa} with a walking stick, panicked, in a courtyard at dawn"
+    },
+    {
+      "who": "mahendra",
+      "text": "Bhaiya, shaant ho jaiye. Main police ko phone karta hoon. Woh mil jayengi.",
+      "image": "{mahendra} on a phone, calm, hand raised to calm {papa}"
+    },
+    {
+      "who": "narrator",
+      "text": "Par chacha ki awaaz mein ek ajeeb si jaldi thi. Unhone Ananya ki taraf dekha. Ek second. Aur nazar hata li."
+    },
+    {
+      "who": "vikram",
+      "text": "Mujhe toh lagta hai Dadi ne hi sab kiya. Shayad pakde jaane ke darr se bhaag gayi.",
+      "image": "{vikram} arriving in the courtyard, shrugging, fake concern"
+    },
+    {
+      "who": "ananya",
+      "text": "Khabardaar, Vikram. Ek shabd aur.",
+      "image": "{ananya} turning on {vikram} with fury",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya Dadi ke kamre mein laut aayi. Tablet table pe tha. Par usme koi password nahi tha. Koi bhi use kar sakta tha. Koi bhi jo raat ko chupke se aaye."
+    },
+    {
+      "who": "ananya",
+      "text": "Kisi ne Dadi ka tablet use kiya. Taaki shak unpe jaaye. Aur ab Dadi ko hata diya.",
+      "image": "close-up of a tablet on an old woman's bedside table next to reading glasses"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi Ananya ki nazar takiye ke neeche padi. Ek mudha hua kaagaz. Dadi ki kaanpti likhaai. Sirf teen shabd. Purani haveli. Terrace.",
+      "image": "close-up of a crumpled note under a pillow with shaky handwriting",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Purani haveli. Wahi jagah jahan Ananya ki pichhli zindagi khatam hui thi. Follow karo."
+    }
+  ]
+}
