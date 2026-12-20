@@ -1,0 +1,10 @@
+{
+  "narrator": {"gemini": "Charon", "sarvam": "varun", "direction": "a deep, slow, suspenseful Hindi audio-drama narrator, dramatic pauses, low intensity that builds"},
+  "ananya":   {"gemini": "Kore", "sarvam": "ritu", "direction": "a 24-year-old Indian woman, emotional and scared in the past, quietly fierce and cold when angry"},
+  "vikram":   {"gemini": "Algieba", "sarvam": "rohan", "direction": "a charming 28-year-old Indian man, smooth and sweet on the surface, a hidden menace"},
+  "riya":     {"gemini": "Leda", "sarvam": "priya", "direction": "a 24-year-old Indian woman, sugary sweet voice with poison underneath, a cruel whisper when revealing secrets"},
+  "kabir":    {"gemini": "Algenib", "sarvam": "kabir", "direction": "a 30-year-old brooding Indian businessman, low, slow, gravelly, few words"},
+  "papa":     {"gemini": "Orus", "sarvam": "ratan", "direction": "a warm, affectionate 55-year-old Indian father calling his daughter from downstairs"},
+  "mahendra": {"gemini": "Gacrux", "sarvam": "vijay", "direction": "a 50-year-old Indian uncle, kind and mature on the surface, controlled"},
+  "dadi":     {"gemini": "Sulafat", "sarvam": "roopa", "direction": "an old, warm, sharp Indian grandmother"}
+}

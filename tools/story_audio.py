@@ -1,0 +1,112 @@
+"""Render one story episode as multi-voice audio with Gemini and/or Sarvam.
+Usage: python tools/story_audio.py <episode.json> <cast.json> <out_dir> [gemini,sarvam]
+Gemini: one call per character (all their lines, split on pauses). Sarvam: one call per line."""
+import base64
+import json
+import os
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "pipeline"))
+import requests  # noqa: E402
+from tts_engines import _pcm_to_wav, split_scenes, _duration  # noqa: E402
+
+ep = json.loads(Path(sys.argv[1]).read_text())
+cast = json.loads(Path(sys.argv[2]).read_text())
+OUT = Path(sys.argv[3]); OUT.mkdir(parents=True, exist_ok=True)
+engines = (sys.argv[4] if len(sys.argv) > 4 else "gemini,sarvam").split(",")
+lines = ep["lines"]
+log = [f"episode {ep['episode']}: {len(lines)} lines, {sum(len(l['text'].split()) for l in lines)} words, "
+       f"{sum(len(l['deva']) for l in lines)} Devanagari chars"]
+GAP = 0.35
+
+
+def assemble(parts: list[Path], name: str):
+    sil = OUT / "gap.wav"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", f"anullsrc=r=48000:cl=mono",
+                    "-t", str(GAP), str(sil)], check=True)
+    seq = []
+    for p in parts:
+        seq += [p, sil]
+    lst = OUT / f"{name}.txt"
+    lst.write_text("".join(f"file '{p.resolve()}'\n" for p in seq))
+    mp3 = OUT / f"{name}.mp3"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
+                    "-af", "aresample=48000,loudnorm=I=-16:TP=-1.5", "-ac", "1", "-b:a", "160k", str(mp3)], check=True)
+    log.append(f"{name}: {_duration(mp3):.1f}s")
+
+
+def norm(src: Path, dst: Path):
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "48000", "-ac", "1", str(dst)], check=True)
+
+
+if "gemini" in engines and os.environ.get("GEMINI_API_KEY"):
+    key = os.environ["GEMINI_API_KEY"]
+    seg = {}
+    tokens = 0
+    try:
+        for who in dict.fromkeys(l["who"] for l in lines):
+            idx = [i for i, l in enumerate(lines) if l["who"] == who]
+            texts = [lines[i]["text"] for i in idx]
+            prompt = (f"You are voicing {cast[who]['direction']} in a Hinglish audio drama. "
+                      f"Read the {len(texts)} lines below with full emotion, in natural Hindi-English, "
+                      "and leave a clear one-second pause between lines. Read exactly these lines and nothing else:\n\n"
+                      + "\n\n".join(texts))
+            for attempt in range(3):
+                r = None
+                for model in ["gemini-3.1-flash-tts-preview", "gemini-2.5-flash-preview-tts"]:
+                    r = requests.post(
+                        f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                        headers={"x-goog-api-key": key},
+                        json={"contents": [{"parts": [{"text": prompt}]}],
+                              "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {
+                                  "prebuiltVoiceConfig": {"voiceName": cast[who]["gemini"]}}}}},
+                        timeout=180)
+                    if r.ok:
+                        break
+                if r.ok:
+                    break
+                log.append(f"gemini {who} attempt {attempt}: {r.status_code} {r.text[:200]}")
+                time.sleep(25)
+            r.raise_for_status()
+            j = r.json()
+            tokens += j.get("usageMetadata", {}).get("totalTokenCount", 0)
+            wav = OUT / f"g_{who}.wav"
+            _pcm_to_wav(base64.b64decode(j["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), wav)
+            d = OUT / f"g_{who}"; d.mkdir(exist_ok=True)
+            pieces = split_scenes(wav, texts, d) if len(texts) > 1 else [(wav, _duration(wav))]
+            for i, (p, _) in zip(idx, pieces):
+                seg[i] = OUT / f"g_line{i:02d}.wav"; norm(p, seg[i])
+            log.append(f"gemini {who} ({cast[who]['gemini']}): ok, {len(texts)} lines, model {model}")
+            time.sleep(21)  # free tier is about 3 requests per minute
+        assemble([seg[i] for i in range(len(lines))], f"dobara-ep01-gemini")
+        log.append(f"gemini total tokens: {tokens}")
+    except Exception as e:
+        log.append(f"gemini FAILED: {str(e)[:300]}")
+
+if "sarvam" in engines and os.environ.get("SARVAM_API_KEY"):
+    try:
+        parts = []
+        for i, l in enumerate(lines):
+            r = requests.post("https://api.sarvam.ai/text-to-speech",
+                              headers={"api-subscription-key": os.environ["SARVAM_API_KEY"]},
+                              json={"text": l["deva"], "target_language_code": "hi-IN", "speaker": cast[l["who"]]["sarvam"],
+                                    "model": "bulbul:v3", "pace": 1.0},
+                              timeout=120)
+            if not r.ok:
+                raise RuntimeError(f"line {i} {l['who']}: {r.status_code} {r.text[:200]}")
+            raw = OUT / f"s_raw{i:02d}.wav"
+            raw.write_bytes(b"".join(base64.b64decode(a) for a in r.json()["audios"][:1]))
+            p = OUT / f"s_line{i:02d}.wav"; norm(raw, p); parts.append(p)
+        assemble(parts, "dobara-ep01-sarvam")
+        log.append("sarvam: ok, speakers " + ", ".join(f"{k}={v['sarvam']}" for k, v in cast.items()))
+    except Exception as e:
+        log.append(f"sarvam FAILED: {str(e)[:300]}")
+
+(OUT / "story-audio.log").write_text("\n".join(log) + "\n")
+print("\n".join(log))
+for f in OUT.iterdir():
+    if f.suffix in (".wav", ".txt") or f.is_dir():
+        subprocess.run(["rm", "-rf", str(f)])

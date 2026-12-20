@@ -1,0 +1,33 @@
+name: Story audio sample
+
+on:
+  push:
+    branches: [main]
+    paths: ["triggers/story-audio"]
+
+permissions:
+  contents: write
+
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -r pipeline/requirements.txt numpy
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: |
+          read -r EP ENGINES < triggers/story-audio
+          python tools/story_audio.py "$EP" "$(dirname "$EP")/cast.json" /tmp/story "${ENGINES:-gemini,sarvam}"
+      - if: always()
+        run: |
+          mkdir -p /tmp/story && cd /tmp/story && git init -q -b story-samples && git add -A
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Story audio ${{ github.run_id }}" || exit 0
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" story-samples
