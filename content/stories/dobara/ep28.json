@@ -1,0 +1,58 @@
+{
+  "story": "dobara",
+  "episode": 28,
+  "title": "Papa ki awaaz",
+  "caption": "Papa ko yaad tha kisne unhe gaadi le jaane ko kaha. Naam bolne se pehle...",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Dadi ki diary ke panne gaayab mile. Aur papa ko hosh aa gaya.",
+      "image": "a hospital room at night, an older man in bed with oxygen tube, monitors glowing"
+    },
+    {
+      "who": "ananya",
+      "text": "Papa! Aap theek ho? Kuch mat bolo, aaraam karo.",
+      "image": "{ananya} rushing to a hospital bed, holding {papa}'s hand"
+    },
+    {
+      "who": "papa",
+      "text": "Ananya... sun. Woh gaadi. Main toh driver ke saath jaane wala tha. Kisi ne kaha, khud chalao. Driver ki zaroorat nahi.",
+      "image": "{papa} weak in a hospital bed, struggling to speak"
+    },
+    {
+      "who": "ananya",
+      "text": "Kisne kaha, papa? Kisne?"
+    },
+    {
+      "who": "papa",
+      "text": "Woh... jisne... woh tha..."
+    },
+    {
+      "who": "narrator",
+      "text": "Monitor ki beep tez ho gayi. Papa ki aankhen palat gayi. Haath dheela pad gaya.",
+      "image": "close-up of a heart monitor with spiking lines, red alarm light",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Doctor! Doctor, jaldi aao!",
+      "image": "{ananya} screaming in a hospital room, nurses rushing in"
+    },
+    {
+      "who": "narrator",
+      "text": "Nurses bhaagi. Doctor aaye. Ananya ko kamre se bahar nikaal diya gaya. Darwaza band."
+    },
+    {
+      "who": "narrator",
+      "text": "Corridor mein Ananya akeli khadi thi. Aur tab usne dekha. Papa ki drip ki bottle. Uska label thoda sa ukhda hua tha. Jaise kisi ne badla ho.",
+      "image": "close-up of an IV drip bottle with a peeling label, cold hospital light"
+    },
+    {
+      "who": "narrator",
+      "text": "Kya koi hospital mein bhi papa tak pahunch gaya tha? Follow karo."
+    }
+  ]
+}

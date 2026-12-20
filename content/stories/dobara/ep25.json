@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 25,
+  "title": "Jalta hua letter",
+  "caption": "Kabir ne do hafte pehle Ananya ko warning bheji thi. Woh kabhi pahunchi kyun nahi?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, mechanic gaayab ho gaya. Aur Kabir ne ek letter ka zikr kiya. Shaam ko dono ek purani baoli ki seedhiyon pe mile.",
+      "image": "old stone steps of a quiet stepwell in Jaipur at dusk, two figures sitting apart"
+    },
+    {
+      "who": "kabir",
+      "text": "Do hafte pehle maine tumhe ek letter bheja tha. Haath se likha. Haveli ke pate pe. Usme likha tha, Vikram Sethi se shaadi mat karo.",
+      "image": "{kabir} sitting on stone steps at dusk, looking ahead, serious"
+    },
+    {
+      "who": "ananya",
+      "text": "Mujhe koi letter nahi mila."
+    },
+    {
+      "who": "kabir",
+      "text": "Mujhe pata tha. Kyunki tumne kabhi jawab nahi diya. Maine socha tumhe parwah nahi."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ki aankhon ke saamne ek purani tasveer ghoomi. Pichhli zindagi. Shaadi se pehle. Riya ke kamre ka kooda daan. Aur usme, aadha jala hua ek kaagaz.",
+      "image": "a half-burnt paper in a metal dustbin, glowing embers, dark room",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Riya. Usne jalaya tha. Pichhli baar bhi. Aur is baar bhi.",
+      "image": "close-up of {ananya} realising, eyes widening, dusk light"
+    },
+    {
+      "who": "kabir",
+      "text": "Pichhli baar? Kya matlab?"
+    },
+    {
+      "who": "ananya",
+      "text": "Kuch nahi. Bas itna samajh lo, tumne mujhe do baar bachane ki koshish ki. Aur dono baar Riya beech mein aayi.",
+      "image": "{ananya} and {kabir} looking at each other on old steps, emotional"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya bhaagti hui ghar pahunchi. Riya ke kamre ki khidki se dhuaan nikal raha tha. Patla sa. Kaagaz jalne ki gandh.",
+      "image": "a bedroom window at night with thin smoke coming out, haveli exterior"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya phir kuch jala rahi thi. Is baar kya? Follow karo.",
+      "image": "{riya} kneeling by a metal bin, burning papers, firelight on her face",
+      "fx": [
+        "flash"
+      ]
+    }
+  ]
+}

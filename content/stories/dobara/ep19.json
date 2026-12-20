@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 19,
+  "title": "Jealous Vikram",
+  "caption": "Vikram ne ek aisi chaal chali jisne Ananya ka plan hila diya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ko Ananya aur Kabir ki photo mili. Wahi raat, woh Ananya ke kamre ke darwaze pe tha.",
+      "image": "{vikram} standing in a bedroom doorway at night, holding his phone, angry"
+    },
+    {
+      "who": "vikram",
+      "text": "Yeh kya hai, Ananya? Kabir Shekhawat ke saath? Mere peeth peeche?",
+      "image": "{vikram} holding up a phone with a photo, accusing"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne photo dekhi. Ek second. Sirf ek second socha. Phir uski aankhon mein aansu aa gaye. Asli jaise."
+    },
+    {
+      "who": "ananya",
+      "text": "Tumhe mujh pe shak hai? Woh aadmi papa ka deal todna chahta hai. Main use samjhane gayi thi. Tumhare liye. Hamari company ke liye.",
+      "image": "{ananya} crying, hurt expression, holding her dupatta"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram chup ho gaya. Usne Ananya ko gale lagaya. Par is baar uski pakad mazboot thi. Bahut mazboot."
+    },
+    {
+      "who": "vikram",
+      "text": "Sorry, jaan. Main bas tumhe khona nahi chahta. Isliye maine socha hai, hum shaadi jaldi kar lete hain.",
+      "image": "{vikram} hugging {ananya} tightly, his face cold over her shoulder"
+    },
+    {
+      "who": "ananya",
+      "text": "Jaldi? Matlab?"
+    },
+    {
+      "who": "vikram",
+      "text": "Das din pehle. Nau December. Maine uncle se baat kar li hai. Woh maan gaye.",
+      "image": "close-up of {ananya}'s face over his shoulder, eyes wide in shock",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Das din pehle. Ananya ka poora hisaab bigad gaya. Uske paas ab tees din nahi the. Bees bhi nahi. Aur papa ki Ajmer wali trip?",
+      "image": "a wall calendar with dates crossed out and a new date circled in red",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Agar shaadi badli, toh woh trip bhi badlegi. Follow karo."
+    }
+  ]
+}

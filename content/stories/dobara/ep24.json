@@ -1,0 +1,68 @@
+{
+  "story": "dobara",
+  "episode": 24,
+  "title": "Gaayab mechanic",
+  "caption": "Police report: brake purane the. Aur woh mechanic shehar se gaayab.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, papa bach gaye. Par Vikram hospital mein sabse pehle pahuncha. Agli subah, police aayi.",
+      "image": "a police inspector with a notepad in a hospital waiting area, morning light"
+    },
+    {
+      "who": "ananya",
+      "text": "Inspector sahab, brake kaate gaye the. Maine raat ko garage mein kisi ko dekha tha.",
+      "image": "{ananya} with a bandage on her forehead, speaking urgently to an unseen officer"
+    },
+    {
+      "who": "narrator",
+      "text": "Inspector ne file kholi. Garage ki report. Sab kuch padh ke sunaya. Purani gaadi. Brake pad ghise hue. Normal wear and tear."
+    },
+    {
+      "who": "mahendra",
+      "text": "Dekha, beta? Maine kaha tha na. Gaadi purani thi. Tum bekaar mein darr rahi ho.",
+      "image": "{mahendra} gently patting {ananya}'s shoulder, calm face"
+    },
+    {
+      "who": "narrator",
+      "text": "Par Ananya ke paas ek naam tha. Woh garage receipt. Brake service. Vikram ki car mein mili thi. Woh seedha us garage pahunchi.",
+      "image": "a small dusty car garage on a Jaipur street, shutters half closed"
+    },
+    {
+      "who": "narrator",
+      "text": "Garage khula tha. Par mechanic nahi tha. Kursi pe uska chashma pada tha. Chai ka cup aadha bhara. Jaise koi achanak chala gaya ho.",
+      "image": "an empty garage interior, a half-full tea glass and spectacles on a chair, eerie",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Woh kahan gaya? Kal tak toh yahin tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Padosi dukaandar ne dheere se kaha. Kal raat ek kaali gaadi aayi thi. Mechanic usme baitha. Aur tab se phone band."
+    },
+    {
+      "who": "ananya",
+      "text": "Saboot mita rahe hain. Ek ek karke.",
+      "image": "close-up of {ananya} outside a garage, fist clenched, determined",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ka phone baja. Kabir. Uski awaaz mein kuch ajeeb tha."
+    },
+    {
+      "who": "kabir",
+      "text": "Ananya, mujhe tumhe kuch batana hai. Ek letter ke baare mein. Jo maine tumhe bheja tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Letter? Kab? Follow karo."
+    }
+  ]
+}

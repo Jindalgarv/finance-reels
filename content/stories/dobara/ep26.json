@@ -1,0 +1,66 @@
+{
+  "story": "dobara",
+  "episode": 26,
+  "title": "Aadha sach",
+  "caption": "Jale hue kaagaz pe bacha tha sirf ek line: MR tumhare ghar mein hi hai.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne Riya ko phir kuch jalaate dekha. Usne darwaza dhakka dekar khola.",
+      "image": "a bedroom door bursting open, firelight inside, dramatic"
+    },
+    {
+      "who": "ananya",
+      "text": "Kya jala rahi hai, Riya?",
+      "image": "{ananya} standing in a doorway, furious"
+    },
+    {
+      "who": "riya",
+      "text": "Purane notes. College ke. Tu itna kyun chilla rahi hai?",
+      "image": "{riya} standing up quickly from a smoking bin, defensive"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne bin mein haath daala. Garam raakh. Ek kona bacha tha. Aadha jala. Kisi ki likhaai.",
+      "image": "close-up of a woman's fingers pulling a half-burnt paper corner from ashes",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Us pe sirf aadhi line padhi ja sakti thi. M R. Tumhare ghar mein hi hai. Saavdhaan."
+    },
+    {
+      "who": "ananya",
+      "text": "M R. Tumhare ghar mein hi hai. Yeh kisne likha? Kiske liye tha yeh?",
+      "image": "{ananya} reading a burnt note, hands shaking"
+    },
+    {
+      "who": "riya",
+      "text": "Mujhe kya pata? Kooda hai. Phek de.",
+      "image": "{riya} looking away, nervous"
+    },
+    {
+      "who": "narrator",
+      "text": "Ghar mein hi. Matlab koi apna. Koi jo roz unke saath khana khaata hai. Ananya ke dimaag mein ek ek chehra ghooma. Papa. Dadi. Riya. Vikram. Aur..."
+    },
+    {
+      "who": "narrator",
+      "text": "Peeche se kadmon ki awaaz. Bhaari. Shaant. Darwaze pe koi khada tha.",
+      "image": "a tall shadow falling across a bedroom doorway, ominous",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "mahendra",
+      "text": "Kya hua, bachchon? Itni raat ko jhagda? Aur yeh dhuaan kaisa?",
+      "image": "{mahendra} standing in the doorway in a shawl, calm concerned face"
+    },
+    {
+      "who": "narrator",
+      "text": "Mahendra chacha. Ananya ne jala hua kaagaz mutthi mein daba liya. Kya chacha ne dekh liya? Follow karo."
+    }
+  ]
+}

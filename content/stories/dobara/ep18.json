@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 18,
+  "title": "Dushman se dosti",
+  "caption": "Ananya aur Kabir ne haath milaya. Shart: duniya ke saamne dushmani.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ko Ananya ke sign pe shak ho gaya. Ananya phir pahunchi Kabir ke paas. Is baar ek deal lekar.",
+      "image": "a rooftop terrace cafe in Jaipur at sunset, nobody around, pink sky"
+    },
+    {
+      "who": "ananya",
+      "text": "Aap Vikram ko giraana chahte ho, main bhi. Aap ko Rathore Textiles ka ek deal chahiye tha. Main dila dungi. Badle mein, aapki madad.",
+      "image": "{ananya} sitting across from {kabir} at a rooftop table, serious negotiation"
+    },
+    {
+      "who": "kabir",
+      "text": "Deal manzoor. Par ek shart. Duniya ke saamne hum dushman rahenge. Jitni nafrat dikhegi, utna koi shak nahi karega.",
+      "image": "{kabir} leaning back, half smile, sunset behind him"
+    },
+    {
+      "who": "ananya",
+      "text": "Nafrat ki acting? Woh toh main aajkal sabse achhi karti hoon."
+    },
+    {
+      "who": "narrator",
+      "text": "Dono ne haath milaya. Ek pal ke liye, Kabir ne haath nahi chhoda.",
+      "image": "close-up of a man's and a woman's hands in a handshake, warm sunset light"
+    },
+    {
+      "who": "kabir",
+      "text": "Tumhari aankhon mein kuch hai, Ananya. Jaise tumne kuch bahut bura dekha ho."
+    },
+    {
+      "who": "ananya",
+      "text": "Dekha hai. Ek baar. Dobara nahi dekhungi."
+    },
+    {
+      "who": "narrator",
+      "text": "Par us cafe ke kone mein, ek aadmi akhbaar padh raha tha. Ya padhne ka natak kar raha tha. Uske phone ka camera chalu tha.",
+      "image": "a man hiding behind a newspaper in a cafe corner, phone camera pointed at a couple",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Click. Ek photo. Ananya aur Kabir. Haath mein haath. Sunset ke saath. Aur photo seedha gayi ek number pe."
+    },
+    {
+      "who": "vikram",
+      "text": "Kabir Shekhawat? Mere saath dhokha?",
+      "image": "{vikram} staring at a photo on his phone, face red with anger",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ka gussa. Ab kya karega woh? Follow karo."
+    }
+  ]
+}

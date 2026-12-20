@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 27,
+  "title": "Phate panne",
+  "caption": "Dadi ki purani diary mein jawab tha. Par kisi ne panne phaad diye.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko ek jala kaagaz mila. M R tumhare ghar mein hi hai. Usne pehli baar Dadi ka purana sandook khola.",
+      "image": "an old wooden trunk opened in a dim storeroom, old saris and diaries inside, dust in light beams"
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi har saal ki diary likhti thi. Pachaas saal se. Ananya ne woh saal dhoondha jab maa gayi thi. Pandrah saal pehle.",
+      "image": "{ananya} sitting on a storeroom floor, flipping through old diaries, lantern light"
+    },
+    {
+      "who": "dadi",
+      "text": "Kya dhoondh rahi hai, laado? Meri purani diaries? Usme kuch nahi hai, sirf sabzi ka hisaab.",
+      "image": "{dadi} standing at the storeroom door, leaning on a stick"
+    },
+    {
+      "who": "ananya",
+      "text": "Dadi, maa ke saal wali diary. Mujhe padhni hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi chup ho gayi. Phir dheere se paas aayi. Aur diary khud kholi. Maa ki maut ka mahina. Aur wahan..."
+    },
+    {
+      "who": "narrator",
+      "text": "Panne phate hue. Ek nahi. Do nahi. Poore das panne. Kisi ne bade dhyan se blade se kaate the.",
+      "image": "close-up of an old diary with pages cleanly cut out, blade marks, dramatic light",
+      "fx": [
+        "flash",
+        "shake"
+      ]
+    },
+    {
+      "who": "dadi",
+      "text": "Yeh... yeh maine nahi phaade. Kal tak yeh theek the.",
+      "image": "close-up of {dadi}'s face, frightened, glasses trembling"
+    },
+    {
+      "who": "ananya",
+      "text": "Kal tak? Dadi, aapne kal yeh diary kisi ko dikhayi thi?"
+    },
+    {
+      "who": "dadi",
+      "text": "Kal raat... Mahendra aaya tha. Bola, purani photo chahiye maa ki. Main so gayi thi."
+    },
+    {
+      "who": "narrator",
+      "text": "Mahendra chacha. Phir se. Par Ananya ka dil nahi maan raha tha. Woh chacha jinhone use goad mein khilaya tha?"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi hospital se phone aaya. Papa ko hosh aa gaya tha. Aur woh kuch kehna chahte the. Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "story": "dobara",
+  "episode": 17,
+  "title": "Nakli sign",
+  "caption": "Ananya ne sign kiya... par aise ki kaagaz kisi kaam ka na rahe. Vikram ne dekha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ne Ananya ke saamne power of attorney rakhi. Chhupa ke. Ananya ne pen uthaya.",
+      "image": "close-up of a pen touching a signature line on a legal document"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne sign kiya. Teeno jagah. Ek mithi si muskaan ke saath. Vikram ne kaagaz turant utha liye.",
+      "image": "{ananya} handing papers to {vikram}, both smiling, tension underneath"
+    },
+    {
+      "who": "vikram",
+      "text": "Thank you, meri jaan. Ab sab kuch... ek ho gaya.",
+      "image": "{vikram} holding papers to his chest, triumphant smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Par Ananya jaanti thi ek baat jo Vikram nahi jaanta tha. Company ke registered kaagazon mein uska poora naam tha. Ananya Rajendra Rathore. Aur usne sign kiya tha sirf, Anu R."
+    },
+    {
+      "who": "ananya",
+      "text": "Bank wale yeh sign kabhi nahi maanenge. Sabse pehla rule, sign registered sign se match hona chahiye.",
+      "image": "{ananya} alone in her room, smirking, looking at a passbook with her registered signature"
+    },
+    {
+      "who": "narrator",
+      "text": "Kaagaz bekaar the. Par Ananya ki khushi zyada der nahi tiki. Raat ko Vikram ka message aaya."
+    },
+    {
+      "who": "vikram",
+      "text": "Ek baat batao, jaan. Tumhara sign itna chhota kab se ho gaya?",
+      "image": "a phone screen glowing in the dark with a message, ominous",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ke haath thande pad gaye. Vikram ne dekh liya tha. Ya shayad, kisi aur ne use dikhaya tha."
+    },
+    {
+      "who": "ananya",
+      "text": "Arre, jaldi jaldi mein kiya. Kal dobara kar dungi.",
+      "image": "{ananya} typing a reply on her phone in bed, nervous"
+    },
+    {
+      "who": "narrator",
+      "text": "Kal. Kal tak use ek saathi chahiye tha. Jo Vikram ke khilaaf khada ho sake. Aur uske paas sirf ek naam tha. Follow karo."
+    }
+  ]
+}

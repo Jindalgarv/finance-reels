@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 21,
+  "title": "Raat ki parchai",
+  "caption": "Trip se pehle ki raat, Ananya ne garage mein kisi ko dekha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, papa ne kal Ajmer jaane ka faisla kiya. Ananya ne har koshish ki. Papa nahi maane.",
+      "image": "{ananya} pacing in her room at night, phone in hand, anxious"
+    },
+    {
+      "who": "ananya",
+      "text": "Kabir, kal papa Ajmer ja rahe hain. Wahi highway. Mujhe lagta hai kal hi kuch hoga.",
+      "image": "{ananya} on a phone call in a dark room, whispering"
+    },
+    {
+      "who": "kabir",
+      "text": "Main subah se tumhari gaadi ke peeche rahunga. Par tum papa ki gaadi mein baithna. Akele mat jaane dena.",
+      "image": "{kabir} on a phone call in his car at night, serious"
+    },
+    {
+      "who": "narrator",
+      "text": "Raat ke ek baje. Ananya ko neend nahi aa rahi thi. Khidki se bahar dekha. Garage ki light jal rahi thi."
+    },
+    {
+      "who": "narrator",
+      "text": "Garage mein papa ki gaadi. Aur uske neeche, ek aadmi. Haath mein tool. Torch muh mein daba ke.",
+      "image": "a man lying under a car in a dim garage at night, flashlight in his mouth, sinister",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Kaun hai wahan?",
+      "image": "{ananya} creeping down a dark staircase, holding her phone"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya neeche pahunchi. Garage khaali tha. Sirf ek cheez gire hui thi. Ek chaabi ka chhalla. Us pe ek naam likha tha. Rathore Textiles. Factory gate number do.",
+      "image": "close-up of a key ring with a tag lying on a garage floor, torchlight",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Factory gate do ki chaabi. Factory ka floor kaun sambhalta tha? Mahendra chacha ke log."
+    },
+    {
+      "who": "ananya",
+      "text": "Chacha ke log? Nahi. Yeh ho nahi sakta."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne chaabi jeb mein rakh li. Abhi sochne ka waqt nahi tha. Kal subah, use ek gaadi mein baithna tha jiska brake shayad kaat diya gaya tha. Follow karo."
+    }
+  ]
+}

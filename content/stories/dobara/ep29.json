@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 29,
+  "title": "Pehredaar",
+  "caption": "Kabir ne papa ke liye ek nurse bheji. Aur nurse ne Riya ko pakda.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, papa ki halat bigdi. Doctor ne bataya, galat dawai ki wajah se. Ab Ananya kisi pe bharosa nahi kar sakti thi.",
+      "image": "a doctor speaking to {ananya} in a hospital corridor, serious faces"
+    },
+    {
+      "who": "kabir",
+      "text": "Meri ek bharosemand nurse hai. Sister Meena. Bees saal ka experience. Woh papa ke kamre se ek second ke liye nahi hilegi.",
+      "image": "{kabir} standing in a hospital corridor at night, arm in a sling"
+    },
+    {
+      "who": "ananya",
+      "text": "Tumhara haath? Abhi bhi dard hai?"
+    },
+    {
+      "who": "kabir",
+      "text": "Haath theek ho jayega. Tumhare papa pehle.",
+      "image": "{kabir} giving a small reassuring smile, warm light"
+    },
+    {
+      "who": "narrator",
+      "text": "Teen din. Sister Meena din raat papa ke saath. Papa sudharne lage. Aur chauthi raat, do baje, Ananya ka phone baja."
+    },
+    {
+      "who": "kabir",
+      "text": "Ananya, jaldi hospital aao. Sister Meena ne kisi ko pakda hai. Papa ki dawai ki tray ke paas.",
+      "image": "{kabir} on the phone at night, urgent"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya bhaagti hui pahunchi. Kamre ke bahar, Sister Meena ne ek ladki ka haath kas ke pakda hua tha. Ladki ne dupatte se chehra dhaka tha.",
+      "image": "a nurse gripping the wrist of a young woman with a dupatta over her face in a hospital corridor at night",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne dupatta kheencha."
+    },
+    {
+      "who": "riya",
+      "text": "Anu... main bas uncle ko dekhne aayi thi. Yeh nurse pagal hai.",
+      "image": "{riya} with her face uncovered, caught, fake innocent expression",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Riya. Aur uski mutthi mein ek chhoti si sheeshi thi. Ab Ananya ke paas do saboot the. Kya ab sach saamne aayega? Follow karo."
+    }
+  ]
+}

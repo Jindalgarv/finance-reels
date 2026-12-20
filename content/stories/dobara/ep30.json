@@ -1,0 +1,67 @@
+{
+  "story": "dobara",
+  "episode": 30,
+  "title": "Pardaafaash",
+  "caption": "Ananya ne poore parivaar ke saamne Riya ka sach khol diya. Riya muskurayi: main akeli nahi thi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya hospital mein papa ki dawai ke paas pakdi gayi. Agli subah, haveli ka bada hall. Poora parivaar.",
+      "image": "a grand haveli hall with the whole family seated, tense morning, a TV screen on the wall"
+    },
+    {
+      "who": "ananya",
+      "text": "Aaj main aap sabko kuch dikhana chahti hoon.",
+      "image": "{ananya} standing in front of the family holding a remote, composed"
+    },
+    {
+      "who": "narrator",
+      "text": "TV pe video chala. Raat teen baje. Ananya ka kamra. Riya. Goliyan badalte hue. Phir hospital ka CCTV. Riya. Papa ki dawai ki tray ke paas.",
+      "image": "a TV screen in a hall showing grainy CCTV footage of a woman at night",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "papa",
+      "text": "Riya? Tum? Jisko maine beti ki tarah paala?",
+      "image": "{papa} in a wheelchair, heartbroken, staring at the TV"
+    },
+    {
+      "who": "riya",
+      "text": "Uncle, yeh sab jhooth hai. Video edit kiya hai isne.",
+      "image": "{riya} standing up, panicked"
+    },
+    {
+      "who": "dadi",
+      "text": "Bas kar, ladki. Mere bachpan se dekh rahi hoon tujhe. Aaj saaf dikh raha hai.",
+      "image": "{dadi} pointing her walking stick at {riya}, fierce"
+    },
+    {
+      "who": "narrator",
+      "text": "Kisi ne Riya ka saath nahi diya. Vikram bhi nahi. Woh chupchaap khada raha. Jaise Riya ko jaanta hi na ho.",
+      "image": "{vikram} standing silently at the back of the hall, avoiding eye contact"
+    },
+    {
+      "who": "papa",
+      "text": "Is ghar se nikal jao. Abhi. Isi waqt.",
+      "image": "{papa} pointing to the door, angry"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya ne apna bag uthaya. Darwaze tak gayi. Phir mudi. Aur Ananya ki taraf dekh ke muskurayi. Ek thandi, khatarnak muskaan.",
+      "image": "{riya} at the haveli door, turning back with a cold smile",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "riya",
+      "text": "Tujhe lagta hai tu jeet gayi? Main akeli nahi thi, Anu. Kabhi nahi thi."
+    },
+    {
+      "who": "narrator",
+      "text": "Pehla dushman gaya. Par asli khel ab shuru hoga. Follow karo."
+    }
+  ]
+}

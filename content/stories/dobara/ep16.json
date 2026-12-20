@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 16,
+  "title": "Shaadi ke kaagaz",
+  "caption": "Plan B ek kaagaz tha. Aur papa ne pen Ananya ke haath mein de diya.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ne Plan B ki baat ki. Shaadi se pehle hi. Agli subah, Ananya ko jawab mil gaya.",
+      "image": "a haveli study in the morning, documents spread on a desk, sunlight through jharokha windows"
+    },
+    {
+      "who": "papa",
+      "text": "Beta, idhar aao. Vikram ne shaadi ke saare kaagaz tayyar kar diye hain. Registration ke liye. Bas sign karna hai.",
+      "image": "{papa} smiling at a desk with a stack of papers, holding out a pen"
+    },
+    {
+      "who": "vikram",
+      "text": "Bas formality hai, jaan. Teen jagah sign. Do minute ka kaam.",
+      "image": "{vikram} standing beside the desk, relaxed smile, hand on {papa}'s chair"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne pen liya. Pehla page. Marriage registration. Doosra page. Address proof. Teesra page. Chhote chhote akshar. Bahut chhote."
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, chashma dena zara. Main padh ke sign karti hoon.",
+      "image": "close-up of {ananya} squinting at fine print on a document"
+    },
+    {
+      "who": "vikram",
+      "text": "Arre, padhne ki kya zaroorat? Main hoon na."
+    },
+    {
+      "who": "narrator",
+      "text": "Par Ananya padh chuki thi. Teesra page shaadi ka nahi tha. Power of attorney thi. Uske naam ke saare shares, saari property, Vikram ke haath mein.",
+      "image": "close-up of a legal document with the words power of attorney highlighted in shadow",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ek sign. Aur woh shaadi se pehle hi sab kuch kho deti. Phir uski zaroorat hi nahi rehti. Na zinda, na mari hui.",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Theek hai. Jaisa tum kaho, Vikram.",
+      "image": "{ananya} smiling sweetly while holding a pen above a document, cold eyes"
+    },
+    {
+      "who": "narrator",
+      "text": "Usne pen kaagaz pe rakha. Vikram ki saans ruk gayi. Papa muskuraye. Kya Ananya sach mein sign karegi? Follow karo."
+    }
+  ]
+}

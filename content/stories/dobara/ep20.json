@@ -1,0 +1,57 @@
+{
+  "story": "dobara",
+  "episode": 20,
+  "title": "Waqt kam hai",
+  "caption": "Shaadi pehle. Aur papa ki highway trip ab kal hai.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Vikram ne shaadi das din pehle karwa di. Agli subah, nashte ki table pe, papa ne ek aur bomb phoda.",
+      "image": "a haveli breakfast table in the morning, family eating, sunlight"
+    },
+    {
+      "who": "papa",
+      "text": "Shaadi jaldi hai toh kaam bhi jaldi nipataane padenge. Kal subah main Ajmer ja raha hoon. Ek zaroori deal hai.",
+      "image": "{papa} sipping tea at breakfast, cheerful"
+    },
+    {
+      "who": "narrator",
+      "text": "Kal. Ajmer. Wahi highway. Wahi gaadi. Pichhli zindagi mein yeh trip shaadi se ek din pehle thi. Ab kal thi.",
+      "image": "a long empty highway through Rajasthan desert at dawn, ominous clouds"
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, mat jaiye. Please. Phone pe meeting kar lijiye.",
+      "image": "{ananya} grabbing {papa}'s hand across the table, pleading"
+    },
+    {
+      "who": "papa",
+      "text": "Arre beta, yeh deal phone pe nahi hoti. Mahendra bhi bol raha tha, mujhe khud jaana chahiye."
+    },
+    {
+      "who": "mahendra",
+      "text": "Haan bhaiya. Badi party hai. Aapke bina nahi maanenge.",
+      "image": "{mahendra} nodding calmly, buttering toast"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne Vikram ki taraf dekha. Vikram chai pee raha tha. Shaant. Bilkul shaant. Jaise use sab pata ho."
+    },
+    {
+      "who": "ananya",
+      "text": "Toh main bhi chalungi aapke saath, papa.",
+      "image": "close-up of {ananya} determined, {vikram} pausing mid sip in the background",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Tum? Shaadi ki itni taiyaari hai, jaan. Tum kahan jaogi?"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ki awaaz mein pehli baar ghabrahat thi. Ananya ne dekh li. Ab use pakka pata tha. Kal kuch hone wala tha. Follow karo."
+    }
+  ]
+}

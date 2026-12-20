@@ -1,0 +1,66 @@
+{
+  "story": "dobara",
+  "episode": 23,
+  "title": "Zinda",
+  "caption": "Kabir ne apni gaadi daav pe laga di. Papa bach gaye. Par hospital mein pehle kaun pahuncha?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, papa ki gaadi ke brake fail ho gaye. Saamne khaai thi. Tabhi Kabir ki SUV bagal mein aayi.",
+      "image": "a black SUV pulling ahead of a speeding sedan on a mountain road, dust, dramatic"
+    },
+    {
+      "who": "kabir",
+      "text": "Ananya! Main aage aa raha hoon. Meri gaadi se takrao. Dheere dheere!",
+      "image": "{kabir} shouting through an open car window while driving fast"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ne SUV aage nikaali. Aur apni speed kam ki. Papa ki gaadi peeche se takraayi. Ek baar. Do baar. Dhaatu ki cheekh. Dhool. Dhuaan.",
+      "image": "two cars colliding gently on a curve, sparks and dust, slow motion feel",
+      "fx": [
+        "shake",
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Aur phir... sannata. Dono gaadiyan mod se sirf das kadam pehle ruk gayi thi."
+    },
+    {
+      "who": "ananya",
+      "text": "Papa! Papa, aankhen kholo!",
+      "image": "{ananya} with a scratch on her forehead, holding her injured father in a damaged car"
+    },
+    {
+      "who": "kabir",
+      "text": "Ambulance aa rahi hai. Saans chal rahi hai. Woh theek ho jayenge.",
+      "image": "{kabir} with a bleeding arm, kneeling by the car door, calm voice"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne Kabir ka haath dekha. Khoon beh raha tha. Usne ek ajnabi ke liye apni jaan daav pe laga di thi. Kyun?"
+    },
+    {
+      "who": "narrator",
+      "text": "Do ghante baad. City hospital. Papa ICU mein. Zinda. Ananya bhaagte hue corridor mein aayi. Aur ruk gayi.",
+      "image": "a hospital corridor at night, ICU sign glowing, cold light"
+    },
+    {
+      "who": "narrator",
+      "text": "ICU ke shishe ke paar, papa ke bed ke paas, pehle se koi baitha tha. Papa ka haath pakde hue. Aansu bahate hue."
+    },
+    {
+      "who": "vikram",
+      "text": "Uncle, main aa gaya. Ab aapko kuch nahi hoga. Main hoon na.",
+      "image": "{vikram} sitting by a hospital bed holding an unconscious man's hand, fake tears",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram. Ananya se bhi pehle pahunch gaya tha. Usko kisne bataya? Follow karo."
+    }
+  ]
+}

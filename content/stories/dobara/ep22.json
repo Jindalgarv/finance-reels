@@ -1,0 +1,66 @@
+{
+  "story": "dobara",
+  "episode": 22,
+  "title": "Highway",
+  "caption": "Ajmer highway. Papa ke saath Ananya. Aur phir... brake fail.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne raat ko garage mein kisi ko papa ki gaadi ke neeche dekha. Subah, woh zid karke papa ke saath gaadi mein baith gayi.",
+      "image": "a white sedan driving on a Rajasthan highway in the morning, desert on both sides"
+    },
+    {
+      "who": "papa",
+      "text": "Kitni zid karti hai tu. Bilkul apni maa jaisi.",
+      "image": "{papa} driving a car, smiling at his daughter in the passenger seat"
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, aaj gaadi dheere chalaiye. Please.",
+      "image": "{ananya} in the passenger seat, gripping the seat, glancing at the mirror"
+    },
+    {
+      "who": "narrator",
+      "text": "Side mirror mein, kaafi peeche, ek kaali SUV. Kabir. Ananya ki saans thodi si sambhli."
+    },
+    {
+      "who": "narrator",
+      "text": "Pachaas kilometer. Sab theek. Sau kilometer. Sab theek. Phir aaya ghaati wala utaar. Lamba. Tedha.",
+      "image": "a winding downhill road through Aravalli hills, steep curves, cinematic"
+    },
+    {
+      "who": "papa",
+      "text": "Yeh kya? Brake... brake kaam nahi kar raha!",
+      "image": "close-up of a man's foot pressing a brake pedal to the floor",
+      "fx": [
+        "shake",
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Gaadi ki speed badh rahi thi. Saath. Assi. Sau. Saamne mod. Aur mod ke baad, khaai.",
+      "image": "a car speeding downhill toward a sharp curve, motion blur, danger",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, handbrake! Dheere dheere kheencho!",
+      "image": "{ananya} screaming in a speeding car, grabbing the handbrake"
+    },
+    {
+      "who": "papa",
+      "text": "Ananya, pakad ke baitho!"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi peeche se zor ki awaaz. Kaali SUV ne raftaar pakdi. Aur seedha unki gaadi ke bagal mein aa gayi. Kabir kya karne wala tha? Follow karo.",
+      "image": "a black SUV racing alongside a white sedan on a curving road, dust flying",
+      "fx": [
+        "shake"
+      ]
+    }
+  ]
+}
