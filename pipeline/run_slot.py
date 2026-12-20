@@ -102,7 +102,17 @@ def main() -> int:
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     ap.add_argument("--script")
+    ap.add_argument("--min-gap-hours", type=float, default=0,
+                    help="skip if the last post was more recent than this (backup crons for late GitHub schedules)")
     a = ap.parse_args()
+    if a.min_gap_hours and not a.dry_run:
+        posts = read_json(ANALYTICS / "posts.json") if (ANALYTICS / "posts.json").exists() else []
+        if posts:
+            last = dt.datetime.fromisoformat(posts[-1]["posted_at_ist"])
+            age = (dt.datetime.now(IST) - last).total_seconds() / 3600
+            if age < a.min_gap_hours:
+                print(f"last post was {age:.1f} h ago; this slot is already done, skipping")
+                return 0
     cfg = load_config()
 
     candidates = [Path(a.script)] if a.script else next_scripts()

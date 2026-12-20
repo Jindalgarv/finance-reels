@@ -2,7 +2,7 @@ name: Pull insights
 
 on:
   schedule:
-    - cron: "30 23 * * *" # 5:00 AM IST, before the daily script-writing run
+    - cron: "7 22 * * *" # 3:37 AM IST (GitHub runs it late), well before, before the daily script-writing run
   workflow_dispatch:
 
 concurrency:

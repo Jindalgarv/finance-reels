@@ -2,9 +2,15 @@ name: Post reel
 
 on:
   schedule:
-    # 12:30 PM and 7:30 PM IST (cron is UTC; GitHub may start a few minutes late)
-    - cron: "0 7 * * *"
-    - cron: "0 14 * * *"
+    # 12:30 PM and 7:30 PM IST. GitHub often starts scheduled runs hours late or drops them,
+    # so each slot has three tries; the first that runs posts, the others skip (--min-gap-hours).
+    # Off-the-hour minutes are less congested.
+    - cron: "53 6 * * *"
+    - cron: "23 7 * * *"
+    - cron: "53 7 * * *"
+    - cron: "53 13 * * *"
+    - cron: "23 14 * * *"
+    - cron: "53 14 * * *"
   push:
     branches: [main]
     paths: ["triggers/post-now"]
@@ -68,6 +74,7 @@ jobs:
           ARGS=""
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --min-gap-hours 4"; fi
           set -o pipefail
           mkdir -p analytics
           cd pipeline && python run_slot.py $ARGS 2>&1 | tail -c 20000 | tee ../analytics/last-run.log
