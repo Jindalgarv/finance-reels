@@ -22,6 +22,7 @@ export type Scene = {
   words: Word[];
   onscreen?: string;
   visual: Visual;
+  fx?: string[];
 };
 
 export type ReelProps = {
@@ -31,4 +32,5 @@ export type ReelProps = {
   disclaimer: string;
   scenes: Scene[];
   music?: string | null;
+  mode?: 'finance' | 'story';
 };

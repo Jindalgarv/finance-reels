@@ -13,6 +13,7 @@ import {
 import {loadFont} from '@remotion/google-fonts/Poppins';
 import {ChartSpec, ReelProps, Scene, Word} from './types';
 import {COLORS, FPS, PAD_SEC} from './constants';
+import {StoryImage, StoryOverlay} from './StoryFx';
 
 const {fontFamily} = loadFont('normal', {weights: ['500', '700', '800'], subsets: ['latin', 'devanagari']});
 
@@ -346,15 +347,22 @@ const Captions: React.FC<{words: Word[]}> = ({words}) => {
 
 // ---------- Scene ----------
 
-const SceneView: React.FC<{scene: Scene; index: number}> = ({scene, index}) => {
+const SceneView: React.FC<{scene: Scene; index: number; story?: boolean}> = ({scene, index, story}) => {
   const frame = useCurrentFrame();
   const frames = sceneFrames(scene);
   // simple transition: fade + slight slide in at scene start
   const enter = interpolate(frame, [0, 8], [0, 1], {extrapolateRight: 'clamp'});
   const v = scene.visual;
   return (
-    <AbsoluteFill style={{opacity: index === 0 ? 1 : enter, transform: `translateY(${(1 - enter) * 40}px)`}}>
-      {v.type === 'image' ? <KenBurnsImage src={v.src} index={index} frames={frames} /> : <GradientBg seed={index} />}
+    <AbsoluteFill style={story ? {} : {opacity: index === 0 ? 1 : enter, transform: `translateY(${(1 - enter) * 40}px)`}}>
+      {story && v.type === 'image' ? (
+        <StoryImage src={v.src} index={index} frames={frames} fx={scene.fx ?? []} />
+      ) : v.type === 'image' ? (
+        <KenBurnsImage src={v.src} index={index} frames={frames} />
+      ) : (
+        <GradientBg seed={index} />
+      )}
+      {story ? <StoryOverlay index={index} frames={frames} fx={scene.fx ?? []} /> : null}
       {v.type === 'title' && <TitleCard text={v.text} />}
       {v.type === 'chart' && <ChartScene c={v.chart} />}
       {scene.onscreen && v.type !== 'title' && v.type !== 'chart' && <OnscreenText text={scene.onscreen} />}
@@ -380,7 +388,7 @@ export const Reel: React.FC<ReelProps> = (props) => {
     const f = sceneFrames(s);
     const el = (
       <Sequence key={i} from={from} durationInFrames={f}>
-        <SceneView scene={s} index={i} />
+        <SceneView scene={s} index={i} story={props.mode === 'story'} />
       </Sequence>
     );
     from += f;

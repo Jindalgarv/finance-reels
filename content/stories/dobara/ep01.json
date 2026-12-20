@@ -23,7 +23,10 @@
       "who": "narrator",
       "text": "Ananya ne aankhein band ki. Peeche se payal ki awaaz aayi. Riya. Uski bachpan ki best friend.",
       "deva": "अनन्या ने आँखें बंद कीं। पीछे से पायल की आवाज़ आई। रिया। उसकी बचपन की बेस्ट फ्रेंड।",
-      "image": "{riya} stepping out of the shadows on a haveli terrace at night, anklets, sinister smile, wedding lights behind"
+      "image": "{riya} stepping out of the shadows on a haveli terrace at night, anklets, sinister smile, wedding lights behind",
+      "fx": [
+        "shake"
+      ]
     },
     {
       "who": "riya",
@@ -39,7 +42,11 @@
       "who": "narrator",
       "text": "Ek dhakka. Hawa. Aur neeche, patthar ka aangan.",
       "deva": "एक धक्का। हवा। और नीचे, पत्थर का आँगन।",
-      "image": "a red bridal dupatta flying in the night wind above a dark stone courtyard of an old haveli, dramatic, no people"
+      "image": "a red bridal dupatta flying in the night wind above a dark stone courtyard of an old haveli, dramatic, no people",
+      "fx": [
+        "shake",
+        "flash"
+      ]
     },
     {
       "who": "riya",
@@ -50,7 +57,10 @@
       "who": "narrator",
       "text": "Andhera. Phir... ek alarm ki awaaz.",
       "deva": "अँधेरा। फिर... एक अलार्म की आवाज़।",
-      "image": "{ananya} waking up gasping in a bed in a sunlit bedroom of a Jaipur haveli, engagement ring on her finger, shocked"
+      "image": "{ananya} waking up gasping in a bed in a sunlit bedroom of a Jaipur haveli, engagement ring on her finger, shocked",
+      "fx": [
+        "flash"
+      ]
     },
     {
       "who": "ananya",
@@ -82,7 +92,10 @@
       "who": "narrator",
       "text": "Woh aadmi jisne kal raat use maara tha... neeche uska intezaar kar raha tha. Kahani abhi shuru hui hai. Follow karo, agla episode miss mat karna.",
       "deva": "वो आदमी जिसने कल रात उसे मारा था... नीचे उसका इंतज़ार कर रहा था। कहानी अभी शुरू हुई है। फ़ॉलो करो, अगला एपिसोड मिस मत करना।",
-      "image": "{vikram} waiting in a grand haveli hall holding red roses, smiling, ominous shadows, cold blue light"
+      "image": "{vikram} waiting in a grand haveli hall holding red roses, smiling, ominous shadows, cold blue light",
+      "fx": [
+        "rain"
+      ]
     }
   ],
   "caption": "Shaadi ki raat... ek dhakka... aur phir sab kuch 30 din pehle. Episode 1 shuru."

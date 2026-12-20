@@ -65,15 +65,15 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
     log.append(f"voice engine: {engine}")
 
     # group lines into scenes: a line with "image" starts a new scene
-    groups: list[tuple[str, list[int]]] = []
+    groups: list[tuple[str, list[int], list[str]]] = []
     for i, l in enumerate(ep["lines"]):
         if l.get("image") or not groups:
-            groups.append((l.get("image") or ep["lines"][0].get("image", ""), []))
+            groups.append((l.get("image") or ep["lines"][0].get("image", ""), [], l.get("fx", [])))
         groups[-1][1].append(i)
 
     style = cfg.get("story_image_style", "")
     scenes = []
-    for si, (prompt, idx) in enumerate(groups):
+    for si, (prompt, idx, fx) in enumerate(groups):
         mp3 = work / f"s{si}.mp3"
         concat([wavs[i] for i in idx], mp3)
         words, t = [], 0.0
@@ -96,11 +96,11 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
         elif si == len(groups) - 1:
             onscreen = f"Episode {n + 1} jaldi aa raha hai"
         scenes.append({"audio": str(rel / mp3.name), "durationSec": round(media_duration(mp3), 3),
-                       "words": words, "onscreen": onscreen, "visual": visual})
+                       "words": words, "onscreen": onscreen, "visual": visual, "fx": fx})
     props = {"id": rid, "title": ep["title"], "handle": cfg["handle"],
              "disclaimer": f"{meta['title']} · Episode {n} · AI fictional story",
              "music": "music/story.mp3" if (PUBLIC / "music" / "story.mp3").exists() else None,
-             "scenes": scenes}
+             "scenes": scenes, "mode": "story"}
     write_json(work / "props.json", props)
     out = OUT / f"{rid}.mp4"
     out.parent.mkdir(parents=True, exist_ok=True)
