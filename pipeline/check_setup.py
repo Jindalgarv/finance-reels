@@ -29,6 +29,13 @@ else:
 r = requests.get(f"{host}/{uid}/content_publishing_limit", params={"fields": "quota_usage,config", "access_token": tok}, timeout=30)
 print("Publishing limit:", r.status_code, r.text[:300])
 
+sid = cfg.get("story_ig_user_id")
+if sid:
+    r = requests.get(f"{host}/{sid}", params={"fields": "username,followers_count,media_count", "access_token": tok}, timeout=30)
+    print("Story account:", r.status_code, r.json() if r.ok else r.text[:400])
+    r = requests.get(f"{host}/{sid}/content_publishing_limit", params={"fields": "quota_usage,config", "access_token": tok}, timeout=30)
+    print("Story publishing limit:", r.status_code, r.text[:300])
+
 acct, cft = os.environ.get("CF_ACCOUNT_ID"), os.environ.get("CF_API_TOKEN")
 r = requests.post(
     f"https://api.cloudflare.com/client/v4/accounts/{acct}/ai/run/{cfg['image_model']}",
