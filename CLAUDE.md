@@ -26,8 +26,8 @@ Posting is fully automatic. There is no human review, so accuracy rules below ar
 
 See `content/queue/*.json` or `content/backup/*.json` for complete examples. Fields:
 `id, topic, category, hook_style, language ("hinglish"), title, scenes[], caption, hashtags[], facts[], created_by, created_on`.
-Each scene has `voiceover` (Roman Hinglish, used for the Gemini voice and the on-screen captions) and
-`voiceover_deva` (the same words in Devanagari, used if the backup Sarvam voice is needed).
+Each scene has `voiceover` (Roman Hinglish, used for the on-screen captions) and
+`voiceover_deva` (the same words in Devanagari, spoken by the Sarvam voice, which is the main finance voice since 2026-12-20; Gemini is kept for the story channel). Keep both in sync.
 
 - `scenes`: 5–7 scenes; scene 0 is `{"type":"title","text":<hook, max 6 words>}`.
   Other visuals: `{"type":"image","prompt":<scene description; no text in image>}` or
