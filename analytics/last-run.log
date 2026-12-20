@@ -1,13 +1,11 @@
-== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-20-a.json
+== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-21-a.json
 images enabled: True
+voice engine: sarvam
 image report:
-  scene 1: ok (304919 bytes)
-  scene 3: ok (292669 bytes)
-  scene 4: ok (295797 bytes)
-  scene 5: ok (222610 bytes)
-remote: 
-remote: Create a pull request for 'media' on GitHub by visiting:        
-remote:      https://github.com/Jindalgarv/finance-reels/pull/new/media        
-remote: 
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-20-a.mp4
-posted {'media_id': '17956323195057360', 'permalink': 'https://www.instagram.com/reel/DhInDiuBlE3/', 'timestamp': '2026-12-19T15:06:54+0000'}
+  scene 1: ok (367252 bytes)
+  scene 2: ok (316726 bytes)
+  scene 3: ok (410769 bytes)
+  scene 4: ok (336020 bytes)
+  scene 5: ok (245293 bytes)
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-21-a.mp4
+posted {'media_id': '17936997000162460', 'permalink': 'https://www.instagram.com/reel/DhKZ4oahE-Z/', 'timestamp': '2026-12-20T07:49:53+0000'}
