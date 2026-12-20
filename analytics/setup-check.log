@@ -1,4 +1,6 @@
-Instagram account: 200 {'id': '17841480337050388', 'followers_count': 0, 'media_count': 0, 'username': 'moneyin60sec.in'}
+Instagram account: 200 {'id': '17841480337050388', 'followers_count': 0, 'media_count': 1, 'username': 'moneyin60sec.in'}
 Granted permissions: ['instagram_basic', 'instagram_content_publish', 'instagram_manage_insights', 'public_profile']
-Publishing limit: 200 {"data":[{"quota_usage":0,"config":{"quota_total":100,"quota_duration":86400}}]}
+Publishing limit: 200 {"data":[{"quota_usage":1,"config":{"quota_total":100,"quota_duration":86400}}]}
+Story account: 200 {'id': '17841454530245029', 'followers_count': 0, 'media_count': 0, 'username': 'dhadkan.stories'}
+Story publishing limit: 200 {"data":[{"quota_usage":0,"config":{"quota_total":100,"quota_duration":86400}}]}
 Cloudflare image test: 200 image OK
