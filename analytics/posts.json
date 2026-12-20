@@ -36,5 +36,24 @@
     "media_id": "17936997000162460",
     "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/",
     "timestamp": "2026-12-20T07:49:53+0000"
+  },
+  {
+    "id": "2026-12-21-b",
+    "topic": "50/30/20 budget rule",
+    "category": "budgeting",
+    "hook_style": "number",
+    "visual_mix": [
+      "title",
+      "image",
+      "chart",
+      "image",
+      "image",
+      "image"
+    ],
+    "posted_at_ist": "2026-12-20T19:25+05:30",
+    "from": "queue",
+    "media_id": "18384381328210304",
+    "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/",
+    "timestamp": "2026-12-20T13:55:16+0000"
   }
 ]

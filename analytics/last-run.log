@@ -1,11 +1,10 @@
-== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-21-a.json
+== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-21-b.json
 images enabled: True
 voice engine: sarvam
 image report:
-  scene 1: ok (367252 bytes)
-  scene 2: ok (316726 bytes)
-  scene 3: ok (410769 bytes)
-  scene 4: ok (336020 bytes)
-  scene 5: ok (245293 bytes)
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-21-a.mp4
-posted {'media_id': '17936997000162460', 'permalink': 'https://www.instagram.com/reel/DhKZ4oahE-Z/', 'timestamp': '2026-12-20T07:49:53+0000'}
+  scene 1: FAILED image generation failed: 429 {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (24ea4f67-b45a-40a4-8123-650116660f4a)","code":4006}],"success":false,"result":{},"messages":[]}
+  scene 3: FAILED image generation failed: 429 {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7f745b3f-f57d-464b-ace6-3c4f028e9047)","code":4006}],"success":false,"result":{},"messages":[]}
+  scene 4: FAILED image generation failed: 429 {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8d040de6-b6d6-4fe4-88e7-ca57aed2bfc8)","code":4006}],"success":false,"result":{},"messages":[]}
+  scene 5: FAILED image generation failed: 429 {"errors":[{"message":"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (de91f842-68f7-47de-93a3-e8cb84e88fb3)","code":4006}],"success":false,"result":{},"messages":[]}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-21-b.mp4
+posted {'media_id': '18384381328210304', 'permalink': 'https://www.instagram.com/reel/DhLDsIYtzJG/', 'timestamp': '2026-12-20T13:55:16+0000'}
