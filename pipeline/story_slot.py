@@ -8,6 +8,7 @@ Usage: python pipeline/story_slot.py [--dry-run] [--episode N] [--min-gap-hours 
 """
 import argparse
 import datetime as dt
+import hashlib
 import os
 import shutil
 import subprocess
@@ -23,6 +24,11 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 STORIES = CONTENT / "stories"
 LOG = ANALYTICS / "story-posts.json"
 GAP = 0.35
+CACHE = Path(os.environ.get("STORY_CACHE", "/tmp/story-cache"))
+
+
+def key(*parts) -> str:
+    return hashlib.sha1("|".join(map(str, parts)).encode()).hexdigest()[:12]
 
 
 def posted() -> list[dict]:
@@ -43,6 +49,11 @@ def concat(parts: list[Path], dst: Path):
                     "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-b:a", "192k", str(dst)], check=True)
 
 
+def json_dump(x) -> str:
+    import json
+    return json.dumps(x, sort_keys=True, ensure_ascii=False)
+
+
 def fill(prompt: str, cast: dict) -> str:
     for who, c in cast.items():
         prompt = prompt.replace("{" + who + "}", c.get("look", who))
@@ -61,7 +72,21 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
     work = PUBLIC / rel
     shutil.rmtree(work, ignore_errors=True)
     work.mkdir(parents=True)
-    wavs, engine = voice_episode(ep, cast, work / "voice", log)
+    # reuse voice and images from earlier runs (dry run then real post) so free quotas are not spent twice
+    vkey = key(json_dump(ep["lines"]), json_dump({w: c.get("gemini") for w, c in cast.items()}))
+    vdir = CACHE / rid / f"voice-{vkey}"
+    if vdir.exists() and len(list(vdir.glob("line*.wav"))) == len(ep["lines"]):
+        wavs = [vdir / f"line{i:02d}.wav" for i in range(len(ep["lines"]))]
+        engine = (vdir / "engine.txt").read_text().strip() if (vdir / "engine.txt").exists() else "cached"
+        log.append(f"voice from cache ({engine})")
+    else:
+        wavs, engine = voice_episode(ep, cast, work / "voice", log)
+        if engine == "gemini" or os.environ.get("STORY_TTS") == "sarvam":
+            vdir.mkdir(parents=True, exist_ok=True)
+            for i, w in enumerate(wavs):
+                shutil.copy(w, vdir / f"line{i:02d}.wav")
+            (vdir / "engine.txt").write_text(engine)
+            wavs = [vdir / f"line{i:02d}.wav" for i in range(len(wavs))]
     log.append(f"voice engine: {engine}")
 
     # group lines into scenes: a line with "image" starts a new scene
@@ -83,13 +108,21 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
                 words.append({**w, "start": w["start"] + t, "end": w["end"] + t})
             t += d + GAP
         visual = {"type": "gradient"}
-        if os.environ.get("CF_ACCOUNT_ID"):
-            jpg = work / f"s{si}.jpg"
+        jpg = work / f"s{si}.jpg"
+        cached = CACHE / rid / f"img-{key(fill(prompt, cast), style)}.jpg"
+        if cached.exists():
+            shutil.copy(cached, jpg)
+            visual = {"type": "image", "src": str(rel / jpg.name)}
+        elif os.environ.get("CF_ACCOUNT_ID"):
             try:
                 image_cloudflare(fill(prompt, cast) + ". " + style, jpg, {**cfg, "image_style": style})
                 visual = {"type": "image", "src": str(rel / jpg.name)}
+                cached.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(jpg, cached)
             except Exception as e:
-                log.append(f"image {si} failed: {e}")
+                log.append(f"image {si} failed: {str(e)[:160]}")
+        if visual["type"] != "image":
+            raise RuntimeError(f"image for scene {si} missing; not posting an episode with blank scenes")
         onscreen = None
         if si == 0:
             onscreen = f"Episode {n}: {ep['title']}"
@@ -163,6 +196,12 @@ def main() -> int:
     rec = {"story": story, "episode": n, "title": info["ep"]["title"], "voice": info["engine"],
            "duration": round(d, 1), "posted_at_ist": dt.datetime.now(IST).isoformat(timespec="minutes"), **result}
     write_json(LOG, posted() + [rec])
+    for d in CACHE.glob(f"{story}-ep*"):  # keep the cache small: drop episodes already posted
+        try:
+            if int(d.name.rsplit("ep", 1)[1]) <= n:
+                shutil.rmtree(d)
+        except ValueError:
+            pass
     print(f"posted {rec}")
     return 0
 

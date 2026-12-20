@@ -45,6 +45,8 @@ jobs:
           npm ci
           npx remotion browser ensure
           pip install -r pipeline/requirements.txt
+      - name: Restore voice and image cache
+        run: git clone -q --depth 1 -b story-cache "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" /tmp/story-cache || mkdir -p /tmp/story-cache
       - name: Render and post the next episode
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -66,6 +68,12 @@ jobs:
           set -o pipefail
           mkdir -p analytics
           cd pipeline && python story_slot.py $ARGS 2>&1 | tail -c 20000 | tee ../analytics/story-last-run.log
+      - name: Save voice and image cache
+        if: always()
+        run: |
+          cd /tmp/story-cache && rm -rf .git && git init -q -b story-cache && git add -A
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "cache ${{ github.run_id }}" || exit 0
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" story-cache
       - name: Save preview and log
         if: always()
         run: |
