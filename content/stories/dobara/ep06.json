@@ -1,0 +1,69 @@
+{
+  "story": "dobara",
+  "episode": 6,
+  "title": "Phone ka password",
+  "caption": "Vikram ke phone mein chhupa tha 8 crore ka raaz. Par messages khud delete kyun ho rahe the?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne suna, Vikram kisi Bade Sahab ke liye kaam karta hai. Ab use saboot chahiye tha. Aur saboot tha Vikram ke phone mein.",
+      "image": "{vikram} laughing at a family lunch table in a haveli, his phone lying face down beside his plate"
+    },
+    {
+      "who": "narrator",
+      "text": "Sunday lunch. Poora Rathore parivaar ek table pe. Vikram ne phone table pe rakha. Ananya ne use unlock karte waqt dekha tha. Ek, nau, ek, nau."
+    },
+    {
+      "who": "ananya",
+      "text": "Vikram, zara paani laa doge? Kitchen se. Please.",
+      "image": "{ananya} smiling sweetly across a dining table, eyes on a phone"
+    },
+    {
+      "who": "vikram",
+      "text": "Tumhare liye toh chaand bhi le aaun. Abhi aaya."
+    },
+    {
+      "who": "narrator",
+      "text": "Jaise hi Vikram uthha, Ananya ne phone utha liya. Ek nau ek nau. Phone khul gaya. Bank ki app. Loan. Notice. Aath crore rupaye ka karz.",
+      "image": "close-up of a woman's hand holding a phone under a table showing bank notices, tense"
+    },
+    {
+      "who": "ananya",
+      "text": "Aath crore? Isiliye isse yeh shaadi chahiye.",
+      "image": "{ananya} staring at a phone under the table, shocked"
+    },
+    {
+      "who": "narrator",
+      "text": "Usne jaldi jaldi screenshots liye. Phir chats khole. Ek chat ka naam tha, B S. Par tabhi kuch ajeeb hua. Messages ek ek karke gaayab hone lage.",
+      "image": "a phone screen with chat messages disappearing one by one, glitch effect, dark",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Koi door baithe, Vikram ka phone saaf kar raha tha. Jaise use pata ho, ki phone kisi aur ke haath mein hai."
+    },
+    {
+      "who": "papa",
+      "text": "Ananya beta, kya dekh rahi ho phone mein? Khana thanda ho jayega.",
+      "image": "{papa} at the head of a dining table, smiling kindly"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne phone wapas rakha. Ek second baad Vikram lauta. Gilaas haath mein. Aur aankhen seedha uske phone pe.",
+      "image": "{vikram} standing behind {ananya} holding a glass of water, suspicious eyes on the phone",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Mera phone... kisi ne chhua kya?"
+    },
+    {
+      "who": "narrator",
+      "text": "Kya Vikram ko shak ho gaya? Follow karo, agle episode mein pata chalega."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 9,
+  "title": "Surprise planning",
+  "caption": "Riya ko jawab mil gaya... par Ananya ko mila ek mechanic ka parcha. Us pe papa ki car ka number tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Riya ne Ananya ke laptop pe Vikram ke bank documents dekh liye. Ananya ne saans li. Aur muskurayi.",
+      "image": "{ananya} turning around in a chair with a bright fake smile, laptop behind her"
+    },
+    {
+      "who": "ananya",
+      "text": "Shhh! Kisi ko mat batana. Vikram ke liye shaadi ka surprise gift plan kar rahi hoon. Uska saara karz main chupke se chuka dungi.",
+      "image": "{ananya} putting a finger on her lips, playful, to {riya}"
+    },
+    {
+      "who": "riya",
+      "text": "Tu... uska karz chukayegi? Itna pyaar?",
+      "image": "{riya} looking surprised, then forcing a smile"
+    },
+    {
+      "who": "ananya",
+      "text": "Pati hai mera. Uski tension, meri tension. Tu bhi help karegi na?"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya ne gale lagaya. Par uske kandhe ke peeche, dono ki aankhon mein ek hi cheez thi. Shak.",
+      "image": "two young women hugging in a bedroom, both with suspicious eyes over each other's shoulders"
+    },
+    {
+      "who": "narrator",
+      "text": "Shaam ko Vikram ki car haveli mein khadi thi. Ananya ne darwaza khola. Pichhli seat pe ek mudha hua parcha pada tha.",
+      "image": "{ananya} opening the back door of a black car parked in a haveli courtyard at dusk"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek garage ki receipt. Brake service. Aur neeche likha tha ek car number. R J Chaudah, P A, Saat Saat Saat.",
+      "image": "close-up of a crumpled garage receipt in a woman's hand, dim light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Saat saat saat? Yeh toh papa ki car ka number hai.",
+      "image": "{ananya} staring at a receipt in shock inside a car",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ki car mein papa ki car ki brake service ki receipt kya kar rahi thi? Aur phir Ananya ko kuch yaad aaya. Kuch bahut bura."
+    },
+    {
+      "who": "narrator",
+      "text": "Pichhli zindagi ka ek din. Ek phone call. Ek highway. Aur papa ki laash. Follow karo, agla episode sab badal dega."
+    }
+  ]
+}

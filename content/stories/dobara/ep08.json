@@ -1,0 +1,61 @@
+{
+  "story": "dobara",
+  "episode": 8,
+  "title": "Nayi Ananya",
+  "caption": "Ananya ne khel badal diya. Ab woh bhi actress hai. Par Riya ne kuch dekh liya...",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, papa ne Ananya ki baat nahi maani. Us raat Ananya ne aaine mein khud se ek vaada kiya.",
+      "image": "{ananya} looking at herself in an ornate mirror at night, determined, applying kajal"
+    },
+    {
+      "who": "ananya",
+      "text": "Woh actor hai? Theek hai. Toh main bhi acting karungi. Aur unse behtar."
+    },
+    {
+      "who": "narrator",
+      "text": "Agli subah, ek nayi Ananya neeche aayi. Hasti hui. Sharmati hui. Vikram ke liye chai lekar.",
+      "image": "{ananya} smiling sweetly, carrying a tray of tea cups into a sunny haveli courtyard"
+    },
+    {
+      "who": "ananya",
+      "text": "Sorry Vikram. Kal main pagal ho gayi thi. Shaadi ka stress hai na. Maaf kar do."
+    },
+    {
+      "who": "vikram",
+      "text": "Arre, maaf kis baat ki? Tum toh meri jaan ho.",
+      "image": "{vikram} taking a cup of tea, relieved smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram muskuraya. Papa muskuraye. Sab khush. Sirf ek insaan khush nahi thi. Riya. Woh door se sab dekh rahi thi.",
+      "image": "{riya} watching from a balcony above the courtyard, arms crossed, suspicious eyes"
+    },
+    {
+      "who": "narrator",
+      "text": "Dopahar mein Ananya apne kamre mein screenshots ka backup bana rahi thi. Pen drive mein. Laptop mein. Email mein. Tabhi darwaza khula."
+    },
+    {
+      "who": "riya",
+      "text": "Kya kar rahi hai, Anu? Itni dhyan se?",
+      "image": "{riya} standing at a bedroom door, looking at a laptop screen over {ananya}'s shoulder",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Screen pe Vikram ke bank notice khule the. Riya ki nazar unpe padi. Ek second ke liye, uska chehra sakht ho gaya."
+    },
+    {
+      "who": "riya",
+      "text": "Yeh... Vikram ke documents tere laptop mein kya kar rahe hain?",
+      "image": "close-up of {riya}'s face turning cold, eyes narrowed"
+    },
+    {
+      "who": "narrator",
+      "text": "Ek galti. Aur poora plan khatam ho sakta tha. Ananya ke paas sirf do second the. Follow karo."
+    }
+  ]
+}

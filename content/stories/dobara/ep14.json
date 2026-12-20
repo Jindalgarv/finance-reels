@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 14,
+  "title": "Raat teen baje",
+  "caption": "CCTV ne sach dikha diya: raat 3 baje Ananya ke kamre mein kaun tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko pata chala, uski goliyan badli ja rahi hain. Ab use dekhna tha, kaun badal raha hai.",
+      "image": "{ananya} hiding a tiny camera behind books on a shelf in her bedroom at night"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ka diya hua ek chhota sa camera. Kitabon ke peeche. Uski dawai ki shelf ki taraf."
+    },
+    {
+      "who": "kabir",
+      "text": "Camera raat bhar record karega. Phone pe live dekh sakti ho. Bas, khud kuch mat karna. Pehle saboot.",
+      "image": "{kabir} speaking on the phone in a dark car, serious"
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ne sone ka natak kiya. Aankhen band. Saansein dheemi. Ghadi ki tik tik. Do baje. Dhai baje. Teen baje.",
+      "image": "{ananya} pretending to sleep in bed, eyes slightly open, phone hidden under pillow, dark room"
+    },
+    {
+      "who": "narrator",
+      "text": "Darwaza dheere se khula. Ek parchai andar aayi. Seedha dawai ki shelf ki taraf."
+    },
+    {
+      "who": "riya",
+      "text": "Soti raho, meri jaan. Bas thode din aur.",
+      "image": "{riya} in a dark room at night, swapping pills from a bottle, lit by phone screen glow",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Riya. Phone pe sab record ho raha tha. Uske haath. Uski goliyan. Uski muskaan. Ananya ka dil chahta tha uthkar uska gala pakad le. Par usne aankhen band rakhi."
+    },
+    {
+      "who": "narrator",
+      "text": "Riya chali gayi. Ananya uthi. Aur phone pe video dekha. Saaf. Ekdum saaf.",
+      "image": "close-up of a phone screen showing night vision CCTV footage of a woman at a shelf"
+    },
+    {
+      "who": "ananya",
+      "text": "Ek saboot mil gaya, Riya. Ab bas sahi waqt ka intezaar."
+    },
+    {
+      "who": "narrator",
+      "text": "Par usi waqt, Ananya ke phone pe ek message aaya. Unknown number se. Sirf chaar shabd. Camera hata do. Warna.",
+      "image": "a phone screen showing a threatening text message from an unknown number, dark room",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Kisi ko camera ke baare mein pata tha. Kaise? Follow karo."
+    }
+  ]
+}

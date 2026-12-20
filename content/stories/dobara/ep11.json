@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 11,
+  "title": "Dushman ka darwaza",
+  "caption": "Ananya madad maangne Kabir ke paas gayi. Kabir ne mana kar diya... phir ek file aage badhayi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko pata chala, papa ke paas sirf das din hain. Woh gayi shehar ke sabse khatarnak aadmi ke paas.",
+      "image": "a modern glass office tower in Jaipur at evening, dramatic sky"
+    },
+    {
+      "who": "kabir",
+      "text": "Rathore family ki beti. Mere office mein. Kisi ne dekh liya toh aapke papa ka BP badh jayega.",
+      "image": "{kabir} sitting behind a large dark desk in a glass office, city lights behind, amused"
+    },
+    {
+      "who": "ananya",
+      "text": "Mujhe aapki madad chahiye, Mister Shekhawat. Mere papa ki jaan khatre mein hai.",
+      "image": "{ananya} standing firmly in front of a desk, serious"
+    },
+    {
+      "who": "kabir",
+      "text": "Aur main kyun madad karun? Aapke papa ne pichhle saal mera ek deal tod diya tha. Rathore family pe mera bharosa nahi."
+    },
+    {
+      "who": "ananya",
+      "text": "Kyunki aap mere funeral pe aaye the.",
+      "image": "{ananya} looking straight into {kabir}'s eyes, intense"
+    },
+    {
+      "who": "narrator",
+      "text": "Kabir ki pen ruk gayi. Usne pehli baar seedha Ananya ki aankhon mein dekha.",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "kabir",
+      "text": "Aapka funeral? Aap zinda khadi hain, Miss Rathore."
+    },
+    {
+      "who": "ananya",
+      "text": "Abhi tak. Bas itna samajh lijiye, mujhe pata hai kya hone wala hai. Aur aap akele insaan hain jo is ghar ka hissa nahi."
+    },
+    {
+      "who": "narrator",
+      "text": "Lambi khamoshi. Phir Kabir ne drawer khola. Ek file nikaali. Aur Ananya ki taraf sarka di.",
+      "image": "close-up of a man's hand sliding a thick file across a dark desk"
+    },
+    {
+      "who": "kabir",
+      "text": "Main madad nahi karta. Par yeh file main teen mahine se rakh ke baitha hoon. Vikram Sethi ka karz kisi bank ka nahi hai. Ek shell company ka hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Ek nakli company. Jiska asli maalik chhupa hua tha. Kaun tha woh? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 13,
+  "title": "Pagal dulhan",
+  "caption": "Riya ne sabke saamne Ananya ko pagal saabit kar diya. Aur uski dawai ki bottle mein kuch aur tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Dadi ne M R naam sunke apni aankhein chura li. Agli subah, ghar mein ek naya toofan tha.",
+      "image": "a haveli living room in the morning, family members gathered, tense mood"
+    },
+    {
+      "who": "riya",
+      "text": "Uncle, mujhe Ananya ki bahut fikar ho rahi hai. Raat ko akeli ghoomti hai. Dushman ke office jaati hai. Kal kisi se baat kar rahi thi, funeral, funeral.",
+      "image": "{riya} speaking with fake worry to {papa} in a living room, hands clasped"
+    },
+    {
+      "who": "papa",
+      "text": "Funeral? Ananya, yeh sab kya hai?",
+      "image": "{papa} looking confused and worried"
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, woh sirf..."
+    },
+    {
+      "who": "mahendra",
+      "text": "Bhaiya, shaadi ka stress hai. Bachchi hai. Zyada mat socho. Main doctor se baat kar leta hoon.",
+      "image": "{mahendra} putting a calm hand on {papa}'s shoulder, kind uncle smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Mahendra chacha. Hamesha shaant. Hamesha sabko sambhalne wale. Unhone Ananya ke sar pe haath rakha. Aur Ananya ko achha laga. Kam se kam koi toh uske saath tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Raat ko Ananya ne apni vitamin ki goli nikaali. Roz ki tarah. Par aaj goli ka rang alag tha. Thoda sa safed. Thoda sa bada.",
+      "image": "close-up of white pills spilling from a small bottle onto a dark wooden table, ominous light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh meri goli nahi hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Aur tab use yaad aaya. Pichhli zindagi mein shaadi se pehle use chakkar aate the. Kamzori. Bhoolna. Sab kehte the stress hai.",
+      "image": "{ananya} holding a pill up to the lamp light, horrified face",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Koi use dheere dheere kamzor kar raha tha. Taaki shaadi ki raat, woh lad bhi na sake. Kaun? Follow karo."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "story": "dobara",
+  "episode": 5,
+  "title": "Bade Sahab",
+  "caption": "Riya aur Vikram ka sach saamne aa gaya. Par phone pe 'Bade Sahab' kaun hai?",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ne Riya ko aadhi raat Vikram ki car mein baithte dekha. Agle din, woh auto lekar unke peeche gayi.",
+      "image": "{ananya} in a dupatta covering her head, sitting in an auto rickshaw in a busy Jaipur street, following a car"
+    },
+    {
+      "who": "narrator",
+      "text": "Car ruki ek purane farmhouse ke bahar. Ananya khidki ke neeche chhup gayi. Andar se hasne ki awaaz aa rahi thi."
+    },
+    {
+      "who": "riya",
+      "text": "Bas tees din, Vikram. Phir woh haveli, woh company, sab kuch hamara.",
+      "image": "{riya} laughing, sitting close to {vikram} on a sofa in a dim farmhouse room, wine glasses"
+    },
+    {
+      "who": "vikram",
+      "text": "Aur Ananya? Woh toh mujhpe aankh band karke bharosa karti hai.",
+      "image": "{vikram} smirking, leaning back on a sofa, cold eyes"
+    },
+    {
+      "who": "riya",
+      "text": "Isliye toh shaadi ki raat hi kaam khatam karenge. Ek accident. Terrace se pair phisal gaya. Bechari dulhan."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya ki aankhon mein aansu nahi the. Sirf aag thi. Toh yeh plan pehle din se tha. Uski maut, ek mahine pehle likhi ja chuki thi.",
+      "image": "close-up of {ananya} crouching under a window outside, eyes burning with anger, tears held back",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Hasso, jitna hasna hai. Is baar kahani main likhungi.",
+      "image": "{ananya} recording on her phone through a window gap, determined face"
+    },
+    {
+      "who": "narrator",
+      "text": "Tabhi Vikram ka phone baja. Screen pe naam chamka. Bade Sahab. Vikram ka chehra ek second mein safed pad gaya.",
+      "image": "a phone screen glowing on a table showing an incoming call, dark room, ominous",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "vikram",
+      "text": "Ji... ji Bade Sahab. Sab plan ke hisaab se chal raha hai. Haan, papa wala kaam bhi."
+    },
+    {
+      "who": "narrator",
+      "text": "Papa wala kaam? Ananya ka dil zor se dhadka. Bade Sahab kaun tha? Aur woh uske papa ke baare mein kya jaanta tha? Follow karo."
+    }
+  ]
+}

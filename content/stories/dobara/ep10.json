@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 10,
+  "title": "Bees tareekh",
+  "caption": "Ananya ko yaad aa gaya: papa ka accident kab hua tha. Sirf das din bache hain.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko Vikram ki car mein papa ki car ki brake service ki receipt mili. Aur ek yaad lauti.",
+      "image": "{ananya} sitting on the floor of her room at night, hugging her knees, memories, dim blue light"
+    },
+    {
+      "who": "narrator",
+      "text": "Pichhli zindagi. Shaadi se ek din pehle. Papa Ajmer gaye the. Ek zaroori meeting. Wapas kabhi nahi aaye.",
+      "image": "a car on a dark highway at night, headlights in fog, lonely road, cinematic"
+    },
+    {
+      "who": "ananya",
+      "text": "Brake fail. Police ne kaha tha, purani gaadi thi, brake ghis gaye the. Sab ne maan liya. Maine bhi.",
+      "image": "close-up of {ananya} with tears in her eyes, flashback light"
+    },
+    {
+      "who": "narrator",
+      "text": "Shaadi ke din, Ananya ne papa ki photo ke saamne phere liye the. Aur Vikram ne uska haath pakad ke kaha tha..."
+    },
+    {
+      "who": "vikram",
+      "text": "Main hoon na. Ab tumhara sab kuch main sambhaalunga.",
+      "image": "{vikram} holding a crying bride's hand in front of a garlanded photo frame, fake sympathy"
+    },
+    {
+      "who": "narrator",
+      "text": "Sab kuch. Company. Haveli. Paisa. Ab sab samajh aa raha tha. Riya ne terrace pe sach kaha tha. Papa ka accident, accident nahi tha.",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Bees tareekh. Aaj das tareekh hai. Sirf das din bache hain.",
+      "image": "a wall calendar with a date circled in red marker, dramatic light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Das din. Apne papa ko bachane ke liye. Bina kisi ko bataye. Kyunki is ghar mein koi bhi dushman ho sakta tha."
+    },
+    {
+      "who": "narrator",
+      "text": "Use ek aisa insaan chahiye tha jo Rathore family se darta na ho. Jiska apna koi faayda na ho. Aur shehar mein aisa sirf ek aadmi tha.",
+      "image": "{ananya} looking at a business card with a determined face, night"
+    },
+    {
+      "who": "ananya",
+      "text": "Kabir Shekhawat."
+    },
+    {
+      "who": "narrator",
+      "text": "Kya Kabir uski madad karega? Ya woh bhi ek aur dushman hai? Follow karo."
+    }
+  ]
+}

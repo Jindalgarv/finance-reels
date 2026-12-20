@@ -1,0 +1,63 @@
+{
+  "story": "dobara",
+  "episode": 15,
+  "title": "Plan B",
+  "caption": "Ananya ne goliyan wapas badal di. Par Vikram ne kaha: Plan B, shaadi se pehle hi.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, kisi ne Ananya ko camera hataane ki dhamki di. Ananya ne camera hata diya. Par saboot pehle hi teen jagah save tha.",
+      "image": "{ananya} saving files to a pen drive and laptop at night, focused face"
+    },
+    {
+      "who": "narrator",
+      "text": "Ab use apni goliyan bachani thi. Usne dawai ki dukaan se asli vitamin ki ek nayi bottle li. Aur roz raat, Riya ki rakhi goli ki jagah, asli goli."
+    },
+    {
+      "who": "ananya",
+      "text": "Tum badalti raho, Riya. Main wapas badalti rahungi.",
+      "image": "close-up of a woman's hands swapping pills between two identical bottles"
+    },
+    {
+      "who": "narrator",
+      "text": "Teen din. Ananya roz subah thaki hone ka natak karti. Riya roz khush hoti. Aur Ananya roz aur mazboot.",
+      "image": "{ananya} pretending to be tired at breakfast, {riya} watching her with a satisfied smile"
+    },
+    {
+      "who": "riya",
+      "text": "Tu theek hai na, Anu? Bahut kamzor lag rahi hai.",
+      "image": "{riya} touching {ananya}'s forehead with fake concern"
+    },
+    {
+      "who": "ananya",
+      "text": "Pata nahi yaar. Neend hi neend aati hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Us raat Ananya ne Riya ke kamre ke bahar ek awaaz suni. Riya phone pe thi. Speaker pe. Doosri taraf Vikram.",
+      "image": "{ananya} pressing her ear against a closed door in a dark corridor"
+    },
+    {
+      "who": "vikram",
+      "text": "Goliyan dheere kaam kar rahi hain. Bade Sahab ko jaldi chahiye. Plan B.",
+      "image": "a phone on speaker lying on a bed, glowing screen, dark room"
+    },
+    {
+      "who": "riya",
+      "text": "Plan B matlab?"
+    },
+    {
+      "who": "vikram",
+      "text": "Matlab shaadi ka intezaar nahi. Shaadi se pehle hi.",
+      "image": "close-up of {ananya}'s face behind the door, eyes wide in fear",
+      "fx": [
+        "shake",
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Shaadi se pehle hi kya? Ananya ki maut? Ya papa ki? Follow karo, kyunki ab khel aur khatarnak hone wala hai."
+    }
+  ]
+}

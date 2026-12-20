@@ -1,0 +1,64 @@
+{
+  "story": "dobara",
+  "episode": 4,
+  "title": "Aadhi raat ka raaz",
+  "caption": "Riya raat ke do baje kahan ja rahi thi? Ananya ne peecha kiya... aur jo dekha, uske hosh udd gaye.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Kabir Shekhawat ne kaha, Ananya badli hui lag rahi hai. Par us raat, Ananya ko neend nahi aayi.",
+      "image": "{ananya} lying awake in bed at night in a dark haveli bedroom, moonlight on her face, worried"
+    },
+    {
+      "who": "narrator",
+      "text": "Raat ke do baje. Corridor mein halki si awaaz. Payal ki chhan chhan."
+    },
+    {
+      "who": "ananya",
+      "text": "Riya? Itni raat ko kahan ja rahi hai yeh?",
+      "image": "{ananya} peeking from behind a door into a dim haveli corridor at night"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya dabe paon seedhiyan utri. Haath mein phone. Chehre pe ek ajeeb si muskaan. Ananya ne chappal utaari, aur uske peeche chal di."
+    },
+    {
+      "who": "riya",
+      "text": "Haan, bas aa rahi hoon. Sab so gaye hain. Koi nahi jaagega.",
+      "image": "{riya} sneaking down a dark haveli staircase at night, whispering into a phone, sly smile"
+    },
+    {
+      "who": "narrator",
+      "text": "Haveli ka pichhla darwaza. Bahar galli mein ek kaali car khadi thi. Headlights band. Engine chalu."
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh car... yeh toh main pehchanti hoon.",
+      "image": "a black luxury car parked in a narrow Jaipur lane at night, headlights off, mist",
+      "fx": [
+        "rain"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Car ka shisha neeche hua. Andar baitha aadmi muskuraya. Woh muskaan Ananya ne aaj subah bhi dekhi thi. Gulab ke saath."
+    },
+    {
+      "who": "vikram",
+      "text": "Aa gayi meri jaan? Bahut der laga di.",
+      "image": "{vikram} smiling from the driver's seat of a car at night, window rolled down, dim streetlight"
+    },
+    {
+      "who": "narrator",
+      "text": "Riya car mein baith gayi. Aur Ananya ki saans wahin ruk gayi. Vikram. Uska hone wala pati. Aur uski best friend. Aadhi raat ko. Ek saath.",
+      "image": "close-up of {ananya} hiding behind a wall at night, hand over her mouth in shock",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Car chal padi. Par Ananya ne number plate yaad kar liya tha. Kal woh jaanegi, yeh dono kahan jaate hain. Follow karo, agla episode bahut bada hai."
+    }
+  ]
+}

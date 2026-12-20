@@ -1,0 +1,63 @@
+{
+  "story": "dobara",
+  "episode": 12,
+  "title": "M R Holdings",
+  "caption": "Shell company ka naam: MR Holdings. Aur Dadi ne yeh naam pehle suna tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Kabir ne bataya, Vikram ka karz ek nakli company ka hai. Ananya ne file kholi.",
+      "image": "{ananya} reading documents in a car at night, phone torch light"
+    },
+    {
+      "who": "narrator",
+      "text": "Page ke upar ek naam. M R Holdings Private Limited. Directors ke naam ki jagah sirf number. Address, Mumbai ka ek band office."
+    },
+    {
+      "who": "ananya",
+      "text": "M R? Kaun hai yeh M R?",
+      "image": "close-up of a document with a company name highlighted, torch light",
+      "fx": [
+        "flash"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Ghar pahunchi toh Dadi angan mein jhoola jhool rahi thi. Haath mein mala. Kaan pe chashma. Aur hamesha ki tarah, sab kuch sunte hue bhi kuch nahi sunte hue.",
+      "image": "{dadi} sitting on a wooden swing in a haveli courtyard at night, lantern light"
+    },
+    {
+      "who": "dadi",
+      "text": "Aa gayi, laado? Itni raat ko kahan ghoom rahi thi? Vikram ke saath?",
+      "image": "{dadi} peering over her round glasses, sly smile"
+    },
+    {
+      "who": "ananya",
+      "text": "Dadi, ek baat poochun? Aapne kabhi M R Holdings naam suna hai?"
+    },
+    {
+      "who": "narrator",
+      "text": "Jhoola ruk gaya. Dadi ki ungliyan mala pe ruk gayi. Unhone dheere se chashma utaara."
+    },
+    {
+      "who": "dadi",
+      "text": "M R... yeh naam suna hai. Bahut saal pehle. Tumhari maa ke jaane se pehle.",
+      "image": "close-up of {dadi}'s face turning serious, old eyes full of memory",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "ananya",
+      "text": "Maa? Maa ka isse kya lena dena, Dadi?"
+    },
+    {
+      "who": "dadi",
+      "text": "Kuch nahi, laado. Budhi ho gayi hoon. Yaad nahi rehta. Jaa, so jaa."
+    },
+    {
+      "who": "narrator",
+      "text": "Dadi jhooth bol rahi thi. Ananya ne pehli baar unki aankhon mein dar dekha. Is ghar ke andar ek aur kahani chhupi thi. Follow karo."
+    }
+  ]
+}

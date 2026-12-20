@@ -1,0 +1,70 @@
+{
+  "story": "dobara",
+  "episode": 7,
+  "title": "Papa ka faisla",
+  "caption": "Ananya ne papa ko sach bataya. Par Vikram ka jawab tayyar tha.",
+  "lines": [
+    {
+      "who": "narrator",
+      "text": "Pichhle episode mein, Ananya ko Vikram ke aath crore ke karz ka saboot mila. Usi shaam, woh seedha papa ke kamre mein gayi.",
+      "image": "{papa} reading files at a wooden desk in a haveli study, evening lamp light"
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, mujhe aapse kuch zaroori baat karni hai. Vikram par aath crore ka karz hai.",
+      "image": "{ananya} standing nervously in front of a desk, holding her phone out"
+    },
+    {
+      "who": "papa",
+      "text": "Kya? Yeh kya keh rahi ho beta? Vikram toh achha khaasa kama raha hai.",
+      "image": "{papa} looking up from his files, shocked, taking off his glasses"
+    },
+    {
+      "who": "ananya",
+      "text": "Yeh dekhiye. Bank ke notice. Papa, woh hamare paise ke liye shaadi kar raha hai."
+    },
+    {
+      "who": "narrator",
+      "text": "Papa ne screenshots dekhe. Unke chehre pe pareshani aayi. Par tabhi darwaze pe dastak hui. Vikram andar aaya. Jaise use sab pehle se pata ho.",
+      "image": "{vikram} entering a study through a door, calm smile, holding a folder"
+    },
+    {
+      "who": "vikram",
+      "text": "Uncle, main khud aapko batane wala tha. Yeh karz mere papa ki factory ka hai. Unke jaane ke baad sab mere naam aa gaya. Main chupke se chuka raha hoon. Kisi pe bojh nahi banna chahta tha.",
+      "image": "{vikram} speaking with fake emotion, eyes moist, hand on heart"
+    },
+    {
+      "who": "narrator",
+      "text": "Aankhon mein aansu. Awaaz mein dard. Ek perfect actor ki tarah. Aur papa pighal gaye.",
+      "image": "{papa} putting a hand on {vikram}'s shoulder, moved"
+    },
+    {
+      "who": "papa",
+      "text": "Beta, tumne yeh akele kyun uthaya? Hum family hain. Ananya, tumhe aise shak nahi karna chahiye tha."
+    },
+    {
+      "who": "ananya",
+      "text": "Papa, aap samajh nahi rahe..."
+    },
+    {
+      "who": "papa",
+      "text": "Bas. Shaadi hogi. Final. Ab is baare mein koi baat nahi.",
+      "image": "close-up of {ananya} stunned, {vikram} smiling behind her shoulder",
+      "fx": [
+        "shake"
+      ]
+    },
+    {
+      "who": "narrator",
+      "text": "Vikram ne jaate waqt Ananya ke kaan mein kaha. Bahut dheere se."
+    },
+    {
+      "who": "vikram",
+      "text": "Agli baar seedha mujhse pooch lena, jaan."
+    },
+    {
+      "who": "narrator",
+      "text": "Ananya samajh gayi. Seedhi ladaai mein woh haar jayegi. Ab use khel badalna tha. Follow karo."
+    }
+  ]
+}

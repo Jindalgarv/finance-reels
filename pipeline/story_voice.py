@@ -87,12 +87,27 @@ def gemini_lines(lines: list[dict], cast: dict, work: Path, log: list) -> list[P
     return [out[i] for i in range(len(lines))]
 
 
+def _to_deva(text: str) -> str:
+    """Roman Hinglish -> Devanagari with Sarvam's transliterate API; falls back to the Roman text."""
+    try:
+        r = requests.post("https://api.sarvam.ai/transliterate",
+                          headers={"api-subscription-key": os.environ["SARVAM_API_KEY"]},
+                          json={"input": text, "source_language_code": "en-IN", "target_language_code": "hi-IN"},
+                          timeout=60)
+        if r.ok and r.json().get("transliterated_text"):
+            return r.json()["transliterated_text"]
+    except requests.RequestException:
+        pass
+    return text
+
+
 def sarvam_lines(lines: list[dict], cast: dict, work: Path, log: list) -> list[Path]:
     out = []
     for i, l in enumerate(lines):
+        text = l.get("deva") or _to_deva(l["text"])
         r = requests.post("https://api.sarvam.ai/text-to-speech",
                           headers={"api-subscription-key": os.environ["SARVAM_API_KEY"]},
-                          json={"text": l.get("deva") or l["text"], "target_language_code": "hi-IN",
+                          json={"text": text, "target_language_code": "hi-IN",
                                 "speaker": cast[l["who"]]["sarvam"], "model": "bulbul:v3", "pace": 1.0},
                           timeout=120)
         if not r.ok:
