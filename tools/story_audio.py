@@ -74,7 +74,11 @@ if "gemini" in engines and os.environ.get("GEMINI_API_KEY"):
             j = r.json()
             tokens += j.get("usageMetadata", {}).get("totalTokenCount", 0)
             wav = OUT / f"g_{who}.wav"
-            _pcm_to_wav(base64.b64decode(j["candidates"][0]["content"]["parts"][0]["inlineData"]["data"]), wav)
+            try:
+                pcm = base64.b64decode(j["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+            except (KeyError, IndexError):
+                raise RuntimeError(f"{who}: no audio, response {json.dumps(j)[:400]}")
+            _pcm_to_wav(pcm, wav)
             d = OUT / f"g_{who}"; d.mkdir(exist_ok=True)
             pieces = split_scenes(wav, texts, d) if len(texts) > 1 else [(wav, _duration(wav))]
             for i, (p, _) in zip(idx, pieces):
