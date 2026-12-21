@@ -1,23 +1,10 @@
-== trying /home/runner/work/finance-reels/finance-reels/content/backup/b-cibil-score.json
+== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-22-a.json
 images enabled: True
 voice engine: sarvam
 image report:
-  scene 1: ok (329089 bytes)
-  scene 2: ok (406307 bytes)
-  scene 3: ok (248168 bytes)
-  scene 4: ok (273266 bytes)
-  scene 5: ok (325048 bytes)
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/b-cibil-score.mp4
-Traceback (most recent call last):
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 167, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 153, in main
-    result = publish_reel(mp4, make_caption(data, cfg), video_url=host_publicly(mp4))
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 51, in publish_reel
-    c = _check(requests.post(f"{HOST}/{_uid()}/media", data={**base, "video_url": video_url}, timeout=60))
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
-    raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
-RuntimeError: Instagram API error 400: {'error': {'message': 'API access blocked.', 'code': 200, 'type': 'OAuthException', 'error_subcode': 5258005, 'fbtrace_id': 'ACDkdCznaF3kT7PrjuJQGrQ'}}
+  scene 1: ok (316608 bytes)
+  scene 2: ok (307992 bytes)
+  scene 4: ok (264722 bytes)
+  scene 5: ok (256990 bytes)
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-22-a.mp4
+posted {'media_id': '18084896006388248', 'permalink': 'https://www.instagram.com/reel/DhNrzCLyiNY/', 'timestamp': '2026-12-21T14:24:23+0000'}
