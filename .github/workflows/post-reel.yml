@@ -80,6 +80,8 @@ jobs:
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="--dry-run"; fi
           if [ -n "${{ inputs.script }}" ]; then ARGS="$ARGS --script ${{ inputs.script }}"; fi
           if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="$ARGS --scheduled"; fi
+          # A push of triggers/post-now whose first line is "scheduled" (from the Claude timer) gets the same guard.
+          if [ "${{ github.event_name }}" = "push" ] && [ "$(sed -n 1p triggers/post-now)" = "scheduled" ]; then ARGS="$ARGS --scheduled"; fi
           set -o pipefail
           mkdir -p analytics
           cd pipeline && python run_slot.py $ARGS 2>&1 | tail -c 20000 | tee ../analytics/last-run.log
