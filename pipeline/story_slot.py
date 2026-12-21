@@ -166,7 +166,7 @@ def main() -> int:
         if not any(lo <= m <= hi for lo, hi in [(540, 690), (900, 1050), (1260, 1439)]):
             print(f"outside story slot windows ({now:%H:%M} IST); skipping")
             return 0
-        a.min_gap_hours = max(a.min_gap_hours, 3)
+        a.min_gap_hours = max(a.min_gap_hours, 2.5)
     if not a.dry_run and not load_config().get("story_live"):
         print("story posting is switched off (config story_live=false)")
         return 0
