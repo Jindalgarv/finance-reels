@@ -1,6 +1,6 @@
 {
-  "pulled_at": "2026-12-20T02:07+00:00",
-  "followers": 0,
+  "pulled_at": "2026-12-21T01:02+00:00",
+  "followers": null,
   "reels": [
     {
       "id": "2026-12-20-a",
@@ -8,19 +8,29 @@
       "category": "investing-basics",
       "hook_style": "question",
       "posted_at_ist": "2026-12-19T20:37+05:30",
+      "age_days": 1.4,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/"
+    },
+    {
+      "id": "2026-12-21-a",
+      "topic": "UPI PIN is only for sending money",
+      "category": "scams-safety",
+      "hook_style": "myth",
+      "posted_at_ist": "2026-12-20T13:19+05:30",
+      "age_days": 0.7,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/"
+    },
+    {
+      "id": "2026-12-21-b",
+      "topic": "50/30/20 budget rule",
+      "category": "budgeting",
+      "hook_style": "number",
+      "posted_at_ist": "2026-12-20T19:25+05:30",
       "age_days": 0.5,
       "early": true,
-      "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/",
-      "views": 0,
-      "reach": 0,
-      "likes": 0,
-      "comments": 0,
-      "shares": 0,
-      "saved": 0,
-      "total_interactions": 0,
-      "ig_reels_avg_watch_time": 146605,
-      "ig_reels_video_view_total_time": 146605,
-      "reels_skip_rate": 0
+      "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/"
     }
   ]
 }
