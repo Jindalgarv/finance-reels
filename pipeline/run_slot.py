@@ -98,22 +98,38 @@ def log_post(data: dict, result: dict, src: Path) -> None:
     write_json(posts_file, posts)
 
 
+SLOT_WINDOWS = {"midday": (dt.time(12, 0), dt.time(16, 0)), "evening": (dt.time(19, 0), dt.time(23, 0))}
+
+
+def current_slot(t: dt.datetime):
+    t = t.astimezone(IST).time()
+    for name, (lo, hi) in SLOT_WINDOWS.items():
+        if lo <= t < hi:
+            return name
+    return None
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--mock", action="store_true")
     ap.add_argument("--script")
-    ap.add_argument("--min-gap-hours", type=float, default=0,
-                    help="skip if the last post was more recent than this (backup crons for late GitHub schedules)")
+    ap.add_argument("--scheduled", action="store_true",
+                    help="cron run: post only inside a slot window, once per slot per IST day")
+    ap.add_argument("--min-gap-hours", type=float, default=0, help=argparse.SUPPRESS)  # old flag, ignored
     a = ap.parse_args()
-    if a.min_gap_hours and not a.dry_run:
+    if (a.scheduled or a.min_gap_hours) and not a.dry_run:
+        slot = current_slot(dt.datetime.now(IST))
+        if slot is None:
+            print("outside the posting windows (12:00-16:00, 19:00-23:00 IST); skipping")
+            return 0
         posts = read_json(ANALYTICS / "posts.json") if (ANALYTICS / "posts.json").exists() else []
-        if posts:
-            last = dt.datetime.fromisoformat(posts[-1]["posted_at_ist"])
-            age = (dt.datetime.now(IST) - last).total_seconds() / 3600
-            if age < a.min_gap_hours:
-                print(f"last post was {age:.1f} h ago; this slot is already done, skipping")
-                return 0
+        today = dt.datetime.now(IST).date()
+        todays = [dt.datetime.fromisoformat(p["posted_at_ist"]) for p in posts]
+        todays = [t for t in todays if t.astimezone(IST).date() == today]
+        if len(todays) >= 2 or any(current_slot(t) == slot for t in todays):
+            print(f"slot {slot} already posted today ({len(todays)} posts today); skipping")
+            return 0
     cfg = load_config()
 
     candidates = [Path(a.script)] if a.script else next_scripts()
