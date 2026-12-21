@@ -60,7 +60,8 @@ jobs:
         run: |
           export IG_USER_ID=$(python -c "import json;print(json.load(open('pipeline/config.json'))['story_ig_user_id'])")
           ARGS=""
-          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--min-gap-hours 3"; fi
+          if [ "${{ github.event_name }}" = "schedule" ]; then ARGS="--scheduled"; fi
+          if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD | grep -q "triggers/story-post-now" && [ "$(sed -n 1p triggers/story-post-now)" = "scheduled" ]; then ARGS="--scheduled"; fi
           if [ "${{ github.event_name }}" = "push" ] && git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q "triggers/story-dry-run"; then
             ARGS="--dry-run"; EP=$(sed -n 1p triggers/story-dry-run); [ -n "$EP" ] && ARGS="$ARGS --episode $EP"
             E=$(sed -n 2p triggers/story-dry-run); [ -n "$E" ] && export STORY_TTS="$E"
