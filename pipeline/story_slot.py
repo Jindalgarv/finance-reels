@@ -130,7 +130,7 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
             onscreen = f"Episode {n + 1} jaldi aa raha hai"
         scenes.append({"audio": str(rel / mp3.name), "durationSec": round(media_duration(mp3), 3),
                        "words": words, "onscreen": onscreen, "visual": visual, "fx": fx})
-    props = {"id": rid, "title": ep["title"], "handle": cfg["handle"],
+    props = {"id": rid, "title": ep["title"], "handle": cfg.get("story_handle") or cfg["handle"],
              "disclaimer": f"{meta['title']} · Episode {n} · AI fictional story",
              "music": "music/story.mp3" if (PUBLIC / "music" / "story.mp3").exists() else None,
              "scenes": scenes, "mode": "story"}
