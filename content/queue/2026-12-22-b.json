@@ -1,0 +1,116 @@
+{
+  "id": "2026-12-22-b",
+  "topic": "DICGC deposit insurance ₹5 lakh per bank",
+  "category": "banking",
+  "hook_style": "question",
+  "language": "hinglish",
+  "title": "Bank doob jaaye toh?",
+  "scenes": [
+    {
+      "voiceover": "Agar aapka bank band ho jaaye, toh aapke account ka paisa kitna safe hai? Answer hai, paanch lakh rupaye tak.",
+      "voiceover_deva": "अगर आपका बैंक बंद हो जाए, तो आपके अकाउंट का पैसा कितना सेफ़ है? आंसर है, पांच लाख रुपये तक.",
+      "visual": {
+        "type": "title",
+        "text": "Bank band ho jaaye toh?"
+      }
+    },
+    {
+      "voiceover": "India mein DICGC naam ki ek body hai, jo RBI ki subsidiary hai. Yeh bank deposits ko insure karti hai. Iska premium bank bharta hai, aap nahi.",
+      "voiceover_deva": "इंडिया में डी आई सी जी सी नाम की एक बॉडी है, जो आर बी आई की सब्सिडियरी है. यह बैंक डिपॉज़िट्स को इंश्योर करती है. इसका प्रीमियम बैंक भरता है, आप नहीं.",
+      "onscreen": "DICGC: bank deposits ka insurance",
+      "visual": {
+        "type": "image",
+        "prompt": "a strong steel umbrella protecting a small bank building from rain"
+      }
+    },
+    {
+      "voiceover": "Savings, FD, current, RD, sab cover hote hain. Limit hai paanch lakh rupaye, ek depositor ke liye, ek bank mein. Isme principal aur interest dono milake ginte hain.",
+      "voiceover_deva": "सेविंग्स, एफ़ डी, करंट, आर डी, सब कवर होते हैं. लिमिट है पांच लाख रुपये, एक डिपॉज़िटर के लिए, एक बैंक में. इसमें प्रिंसिपल और इंटरेस्ट दोनों मिलाके गिनते हैं.",
+      "onscreen": "₹5 lakh per depositor, per bank",
+      "visual": {
+        "type": "image",
+        "prompt": "passbook, fixed deposit receipt and a debit card neatly arranged on a desk, Indian setting"
+      }
+    },
+    {
+      "voiceover": "Socho, ek hi bank mein aapke saat lakh rupaye hain. Toh insured sirf paanch lakh hai. Baaki do lakh rupaye cover nahi hote, chahe woh savings mein ho ya FD mein.",
+      "voiceover_deva": "सोचो, एक ही बैंक में आपके सात लाख रुपये हैं. तो इंश्योर्ड सिर्फ़ पांच लाख है. बाक़ी दो लाख रुपये कवर नहीं होते, चाहे वो सेविंग्स में हो या एफ़ डी में.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Ek bank mein ₹7 lakh",
+          "labels": [
+            "Insured",
+            "Cover nahi"
+          ],
+          "values": [
+            500000,
+            200000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Achhi baat, yeh limit har bank ke liye alag lagti hai. Toh bada amount hai, toh do alag banks mein rakhne ka option socho. Tension mat lo, bas yeh limit yaad rakho. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "अच्छी बात, यह लिमिट हर बैंक के लिए अलग लगती है. तो बड़ा अमाउंट है, तो दो अलग बैंक्स में रखने का ऑप्शन सोचो. टेंशन मत लो, बस यह लिमिट याद रखो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Limit har bank ke liye alag",
+      "visual": {
+        "type": "image",
+        "prompt": "two different bank buildings side by side on an Indian street, daytime"
+      }
+    }
+  ],
+  "caption": "DICGC har bank mein ₹5 lakh tak (principal + interest) insure karta hai. Limit har bank ke liye alag lagti hai. Kya aapko yeh pata tha? Save karo!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#banking",
+    "#fixeddeposit",
+    "#financialliteracy",
+    "#savings"
+  ],
+  "facts": [
+    {
+      "claim": "DICGC insures each depositor in a bank up to a maximum of ₹5,00,000 for both principal and interest",
+      "source": "https://www.dicgc.org.in/FAQs",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "DICGC insures all deposits such as savings, fixed, current, recurring",
+      "source": "https://www.dicgc.org.in/FAQs",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "The deposit insurance limit is applied separately to deposits in each bank",
+      "source": "https://www.dicgc.org.in/FAQs",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "Deposit insurance premium is borne entirely by the insured bank",
+      "source": "https://www.dicgc.org.in/FAQs",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "DICGC is a wholly owned subsidiary of the Reserve Bank of India",
+      "source": "https://www.dicgc.org.in/sites/default/files/2025-10/dicgc-informationleaflet-2024-25-eng.pdf",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "Limit still ₹5 lakh per depositor per bank (in effect since 4 Feb 2020, unchanged in 2025-26)",
+      "source": "https://www.dicgc.org.in/sites/default/files/2026-10/dicgc-annual-report-2025-26-english-version-compressed.pdf",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "Example: ₹7 lakh in one bank -> ₹5 lakh insured, ₹2 lakh not covered (7-5=2)",
+      "source": "https://www.dicgc.org.in/FAQs",
+      "checked_on": "2026-12-21"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-21"
+}

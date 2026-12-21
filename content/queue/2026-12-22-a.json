@@ -1,0 +1,100 @@
+{
+  "id": "2026-12-22-a",
+  "topic": "Start investing 10 years early (compounding)",
+  "category": "investing-basics",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "10 saal pehle shuru karo",
+  "scenes": [
+    {
+      "voiceover": "Do dost, Riya aur Aman. Dono har saal ek jaisa paisa bachate hain, par ek ke paas end mein lagbhag teen guna zyada hai. Kaise?",
+      "voiceover_deva": "दो दोस्त, रिया और अमन. दोनों हर साल एक जैसा पैसा बचाते हैं, पर एक के पास एंड में लगभग तीन गुना ज़्यादा है. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "10 saal ki deri, ₹68 lakh kam"
+      }
+    },
+    {
+      "voiceover": "Riya pachchees saal ki umar mein shuru karti hai. Har saal chhattees hazaar rupaye, matlab teen hazaar mahina, saath saal ki umar tak.",
+      "voiceover_deva": "रिया पच्चीस साल की उमर में शुरू करती है. हर साल छत्तीस हज़ार रुपये, मतलब तीन हज़ार महीना, साठ साल की उमर तक.",
+      "onscreen": "Riya: 25 ki umar se ₹36,000/saal",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman in her twenties at a desk with a laptop and a small notebook, warm light"
+      }
+    },
+    {
+      "voiceover": "Aman sochta hai, abhi toh time hai. Woh paintees saal mein shuru karta hai, same amount, saath saal tak.",
+      "voiceover_deva": "अमन सोचता है, अभी तो टाइम है. वो पैंतीस साल में शुरू करता है, सेम अमाउंट, साठ साल तक.",
+      "onscreen": "Aman: 35 ki umar se, same amount",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man in his thirties relaxing on a sofa with a phone, calendar on the wall"
+      }
+    },
+    {
+      "voiceover": "Maan lo paisa das percent saalana se badhta hai. Saath saal par Riya ke paas lagbhag ek crore saat lakh, aur Aman ke paas sirf untaalees lakh ke aas paas.",
+      "voiceover_deva": "मान लो पैसा दस परसेंट सालाना से बढ़ता है. साठ साल पर रिया के पास लगभग एक करोड़ सात लाख, और अमन के पास सिर्फ़ उनतालीस लाख के आस पास.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "60 ki umar par (agar 10% saalana badhe)",
+          "labels": [
+            "Riya (25 se)",
+            "Aman (35 se)"
+          ],
+          "values": [
+            10732565,
+            3894544
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Riya ne sirf teen lakh saath hazaar rupaye zyada daale, par farak hai lagbhag adsath lakh. Yeh hai compounding, yaani interest par bhi interest.",
+      "voiceover_deva": "रिया ने सिर्फ़ तीन लाख साठ हज़ार रुपये ज़्यादा डाले, पर फ़र्क़ है लगभग अड़सठ लाख. यह है कंपाउंडिंग, यानी इंटरेस्ट पर भी इंटरेस्ट.",
+      "onscreen": "Interest par bhi interest",
+      "visual": {
+        "type": "image",
+        "prompt": "a small sapling growing into a large tree in stages, side by side, soft morning light"
+      }
+    },
+    {
+      "voiceover": "Matlab sabse bada hero amount nahi, time hai. Chhota amount bhi chalega, bas jaldi shuru karo. Returns kabhi fixed nahi hote, yeh sirf ek example hai. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "मतलब सबसे बड़ा हीरो अमाउंट नहीं, टाइम है. छोटा अमाउंट भी चलेगा, बस जल्दी शुरू करो. रिटर्न्स कभी फ़िक्स्ड नहीं होते, यह सिर्फ़ एक एग्ज़ाम्पल है. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Amount se bada hero: TIME",
+      "visual": {
+        "type": "image",
+        "prompt": "an hourglass next to a stack of rupee coins on a wooden table"
+      }
+    }
+  ],
+  "caption": "₹36,000 saalana, 25 vs 35 ki umar se. Agar 10% saalana badhe toh 60 par ~₹1.07 crore vs ~₹39 lakh. 10 saal ka farak, ~₹68 lakh ka farak. Aapne kis umar mein shuru kiya? Save karo!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#compounding",
+    "#investing",
+    "#financialliteracy",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Compounding means earning returns on your earlier interest/returns; starting early gives money more time to compound",
+      "source": "https://investor.sebi.gov.in/early_investing_impt.html",
+      "checked_on": "2026-12-21"
+    },
+    {
+      "claim": "Hypothetical: ₹36,000 invested at the start of each year, growing at 10% a year compounded yearly. Age 25 to 60 (35 years): ₹1,07,32,565, invested ₹12,60,000. Age 35 to 60 (25 years): ₹38,94,544, invested ₹9,00,000. Extra invested ₹3,60,000; difference ₹68,38,021; ratio 2.76x (computed in Python)",
+      "source": "https://investor.sebi.gov.in/early_investing_impt.html",
+      "checked_on": "2026-12-21"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-21"
+}
