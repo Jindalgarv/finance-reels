@@ -158,12 +158,12 @@ def main() -> int:
     ap.add_argument("--episode", type=int)
     ap.add_argument("--min-gap-hours", type=float, default=0)
     ap.add_argument("--scheduled", action="store_true",
-                    help="timer run: post only inside a slot window (IST 9:00-11:30, 15:00-17:30, 21:30-23:59)")
+                    help="timer run: post only inside a slot window (IST 9:00-11:30, 15:00-17:30, 21:00-23:59)")
     a = ap.parse_args()
     if a.scheduled and not a.dry_run:
         now = dt.datetime.now(IST)
         m = now.hour * 60 + now.minute
-        if not any(lo <= m <= hi for lo, hi in [(540, 690), (900, 1050), (1290, 1439)]):
+        if not any(lo <= m <= hi for lo, hi in [(540, 690), (900, 1050), (1260, 1439)]):
             print(f"outside story slot windows ({now:%H:%M} IST); skipping")
             return 0
         a.min_gap_hours = max(a.min_gap_hours, 3)
