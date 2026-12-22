@@ -1,12 +1,4 @@
-gemini gemini-3.1-flash-tts-preview: 2294 tokens
-gemini gemini-3.1-flash-tts-preview: 335 tokens
+voice from cache (gemini)
 voice engine: gemini
-image 5 failed: image generation failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (b3f48776-aca5-4608-b3e6-8585de435d0f)","code":8007}],
-::error::render failed: Traceback (most recent call last):
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 185, in main
-    mp4, info = build(story, n, log)
-                ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 125, in build
-    raise RuntimeError(f"image for scene {si} missing; not posting an episode with blank scenes")
-RuntimeError: image for scene 5 missing; not posting an episode with blank scenes
-
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep04.mp4
+posted {'story': 'dobara', 'episode': 4, 'title': 'Aadhi raat ka raaz', 'voice': 'gemini', 'duration': 78.1, 'posted_at_ist': '2026-12-22T16:15+05:30', 'media_id': '18121471511612329', 'permalink': 'https://www.instagram.com/reel/DhP3hMxSLh-/', 'timestamp': '2026-12-22T10:45:14+0000'}
