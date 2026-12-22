@@ -1,6 +1,6 @@
 {
-  "pulled_at": "2026-12-21T01:02+00:00",
-  "followers": null,
+  "pulled_at": "2026-12-22T03:12+00:00",
+  "followers": 1,
   "reels": [
     {
       "id": "2026-12-20-a",
@@ -8,9 +8,19 @@
       "category": "investing-basics",
       "hook_style": "question",
       "posted_at_ist": "2026-12-19T20:37+05:30",
-      "age_days": 1.4,
-      "early": true,
-      "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/"
+      "age_days": 2.5,
+      "early": false,
+      "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/",
+      "views": 1,
+      "reach": 1,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 73805,
+      "ig_reels_video_view_total_time": 147610,
+      "reels_skip_rate": 100
     },
     {
       "id": "2026-12-21-a",
@@ -18,9 +28,19 @@
       "category": "scams-safety",
       "hook_style": "myth",
       "posted_at_ist": "2026-12-20T13:19+05:30",
-      "age_days": 0.7,
+      "age_days": 1.8,
       "early": true,
-      "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/"
+      "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/",
+      "views": 108,
+      "reach": 101,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 3272,
+      "ig_reels_video_view_total_time": 346845,
+      "reels_skip_rate": 73.3
     },
     {
       "id": "2026-12-21-b",
@@ -28,9 +48,39 @@
       "category": "budgeting",
       "hook_style": "number",
       "posted_at_ist": "2026-12-20T19:25+05:30",
+      "age_days": 1.6,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/",
+      "views": 110,
+      "reach": 97,
+      "likes": 2,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 4,
+      "ig_reels_avg_watch_time": 5529,
+      "ig_reels_video_view_total_time": 580642,
+      "reels_skip_rate": 77.5
+    },
+    {
+      "id": "2026-12-22-a",
+      "topic": "Start investing 10 years early (compounding)",
+      "category": "investing-basics",
+      "hook_style": "story",
+      "posted_at_ist": "2026-12-21T19:54+05:30",
       "age_days": 0.5,
       "early": true,
-      "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/"
+      "permalink": "https://www.instagram.com/reel/DhNrzCLyiNY/",
+      "views": 114,
+      "reach": 103,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saved": 1,
+      "total_interactions": 2,
+      "ig_reels_avg_watch_time": 6450,
+      "ig_reels_video_view_total_time": 670830,
+      "reels_skip_rate": 75.7
     }
   ]
 }
