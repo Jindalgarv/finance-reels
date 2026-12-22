@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-22T03:12+00:00",
+  "pulled_at": "2026-12-22T20:00+00:00",
   "followers": 1,
   "reels": [
     {
@@ -7,8 +7,16 @@
       "topic": "Rule of 72",
       "category": "investing-basics",
       "hook_style": "question",
+      "visual_mix": [
+        "title",
+        "image",
+        "chart",
+        "image",
+        "image",
+        "image"
+      ],
       "posted_at_ist": "2026-12-19T20:37+05:30",
-      "age_days": 2.5,
+      "age_days": 3.2,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/",
       "views": 1,
@@ -18,8 +26,8 @@
       "shares": 0,
       "saved": 0,
       "total_interactions": 0,
-      "ig_reels_avg_watch_time": 73805,
-      "ig_reels_video_view_total_time": 147610,
+      "ig_reels_avg_watch_time": 49649,
+      "ig_reels_video_view_total_time": 148949,
       "reels_skip_rate": 100
     },
     {
@@ -27,9 +35,17 @@
       "topic": "UPI PIN is only for sending money",
       "category": "scams-safety",
       "hook_style": "myth",
+      "visual_mix": [
+        "title",
+        "image",
+        "image",
+        "image",
+        "image",
+        "image"
+      ],
       "posted_at_ist": "2026-12-20T13:19+05:30",
-      "age_days": 1.8,
-      "early": true,
+      "age_days": 2.5,
+      "early": false,
       "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/",
       "views": 108,
       "reach": 101,
@@ -38,8 +54,8 @@
       "shares": 1,
       "saved": 1,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 3272,
-      "ig_reels_video_view_total_time": 346845,
+      "ig_reels_avg_watch_time": 3255,
+      "ig_reels_video_view_total_time": 348332,
       "reels_skip_rate": 73.3
     },
     {
@@ -47,9 +63,17 @@
       "topic": "50/30/20 budget rule",
       "category": "budgeting",
       "hook_style": "number",
+      "visual_mix": [
+        "title",
+        "image",
+        "chart",
+        "image",
+        "image",
+        "image"
+      ],
       "posted_at_ist": "2026-12-20T19:25+05:30",
-      "age_days": 1.6,
-      "early": true,
+      "age_days": 2.3,
+      "early": false,
       "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/",
       "views": 110,
       "reach": 97,
@@ -67,20 +91,83 @@
       "topic": "Start investing 10 years early (compounding)",
       "category": "investing-basics",
       "hook_style": "story",
+      "visual_mix": [
+        "title",
+        "image",
+        "image",
+        "chart",
+        "image",
+        "image"
+      ],
       "posted_at_ist": "2026-12-21T19:54+05:30",
-      "age_days": 0.5,
+      "age_days": 1.2,
       "early": true,
       "permalink": "https://www.instagram.com/reel/DhNrzCLyiNY/",
-      "views": 114,
-      "reach": 103,
-      "likes": 0,
+      "views": 115,
+      "reach": 104,
+      "likes": 1,
       "comments": 0,
       "shares": 1,
       "saved": 1,
+      "total_interactions": 3,
+      "ig_reels_avg_watch_time": 6791,
+      "ig_reels_video_view_total_time": 719871,
+      "reels_skip_rate": 76
+    },
+    {
+      "id": "2026-12-22-b",
+      "topic": "DICGC deposit insurance ₹5 lakh per bank",
+      "category": "banking",
+      "hook_style": "question",
+      "visual_mix": [
+        "title",
+        "image",
+        "image",
+        "chart",
+        "image"
+      ],
+      "posted_at_ist": "2026-12-22T12:53+05:30",
+      "age_days": 0.5,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhPgaifCZDV/",
+      "views": 113,
+      "reach": 100,
+      "likes": 1,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
       "total_interactions": 2,
-      "ig_reels_avg_watch_time": 6450,
-      "ig_reels_video_view_total_time": 670830,
-      "reels_skip_rate": 75.7
+      "ig_reels_avg_watch_time": 5286,
+      "ig_reels_video_view_total_time": 555049,
+      "reels_skip_rate": 76
+    },
+    {
+      "id": "2026-12-23-a",
+      "topic": "Belated ITR deadline 31 December 2026",
+      "category": "tax",
+      "hook_style": "mistake",
+      "visual_mix": [
+        "title",
+        "image",
+        "chart",
+        "image",
+        "image",
+        "image"
+      ],
+      "posted_at_ist": "2026-12-22T19:53+05:30",
+      "age_days": 0.2,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhQQjuwBEry/",
+      "views": 45,
+      "reach": 39,
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 2843,
+      "ig_reels_video_view_total_time": 119430,
+      "reels_skip_rate": 90.2
     }
   ]
 }
