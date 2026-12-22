@@ -1,4 +1,5 @@
-voice from cache (gemini)
+gemini gemini-3.1-flash-tts-preview: 2206 tokens
+gemini gemini-3.1-flash-tts-preview: 589 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep04.mp4
-posted {'story': 'dobara', 'episode': 4, 'title': 'Aadhi raat ka raaz', 'voice': 'gemini', 'duration': 78.1, 'posted_at_ist': '2026-12-22T16:15+05:30', 'media_id': '18121471511612329', 'permalink': 'https://www.instagram.com/reel/DhP3hMxSLh-/', 'timestamp': '2026-12-22T10:45:14+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep05.mp4
+posted {'story': 'dobara', 'episode': 5, 'title': 'Bade Sahab', 'voice': 'gemini', 'duration': 78.9, 'posted_at_ist': '2026-12-22T21:40+05:30', 'media_id': '18033524537923333', 'permalink': 'https://www.instagram.com/reel/DhQcvA0hDlN/', 'timestamp': '2026-12-22T16:10:22+0000'}
