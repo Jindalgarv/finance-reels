@@ -7,7 +7,7 @@ on:
     paths: ["triggers/check-setup"]
 
 concurrency:
-  group: repo-writer
+  group: check-setup
   cancel-in-progress: false
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p analytics
-          cd pipeline && python check_setup.py 2>&1 | tee ../analytics/setup-check.log
+          cd pipeline && python check_setup.py 2>&1 | python redact.py | tee ../analytics/setup-check.log
       - name: Save result
         if: always()
         run: |

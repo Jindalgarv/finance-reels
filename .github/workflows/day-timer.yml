@@ -1,0 +1,52 @@
+name: Day timer
+
+# Starts the five daily posts on time without a Claude run for each one.
+# The 5:35 AM IST script run pushes to main, which starts this workflow. Each job then waits on its
+# environment's wait timer (no runner is used while waiting) and starts the posting workflow.
+# Needs these environments in Settings > Environments, each with only a "Wait timer" (minutes):
+#   slot-0910: 212, slot-1247: 429, slot-1510: 572, slot-1947: 849, slot-2110: 932
+# Without them the jobs start at once, and the slot guard skips because no window is open.
+on:
+  push:
+    branches: [main]
+    paths: ["analytics/strategy.md", "content/queue/**"]
+
+permissions:
+  actions: write
+
+jobs:
+  morning:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      go: ${{ steps.t.outputs.go }}
+    steps:
+      - id: t
+        name: Only the early-morning push starts the day
+        run: |
+          H=$(TZ=Asia/Kolkata date +%-H)
+          if [ "$H" -ge 5 ] && [ "$H" -lt 8 ]; then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi
+
+  slot:
+    needs: morning
+    if: needs.morning.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { env: slot-0910, workflow: story-post.yml }
+          - { env: slot-1247, workflow: post-reel.yml }
+          - { env: slot-1510, workflow: story-post.yml }
+          - { env: slot-1947, workflow: post-reel.yml }
+          - { env: slot-2110, workflow: story-post.yml }
+    environment: ${{ matrix.env }}
+    steps:
+      - name: Start the posting workflow
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ARGS=""
+          if [ "${{ matrix.workflow }}" = "post-reel.yml" ]; then ARGS="-f slot=true -f dry_run=false"; fi
+          gh workflow run "${{ matrix.workflow }}" --repo "${{ github.repository }}" --ref main $ARGS

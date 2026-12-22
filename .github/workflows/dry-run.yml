@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: repo-writer
+  group: dry-run
   cancel-in-progress: false
 
 permissions:
@@ -48,7 +48,7 @@ jobs:
           SCRIPT=$(sed -n 1p triggers/dry-run)
           export TTS_ENGINE=$(sed -n 2p triggers/dry-run)
           V=$(sed -n 3p triggers/dry-run); [ -n "$V" ] && export TTS_VOICE="$V"
-          cd pipeline && python run_slot.py --dry-run ${SCRIPT:+--script ../$SCRIPT} 2>&1 | tail -c 20000 | tee /tmp/dry-run.log
+          cd pipeline && python run_slot.py --dry-run ${SCRIPT:+--script ../$SCRIPT} 2>&1 | python redact.py | tail -c 20000 | tee /tmp/dry-run.log
       - name: Publish preview to the preview branch
         if: always()
         run: |

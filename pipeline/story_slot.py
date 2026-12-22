@@ -17,10 +17,10 @@ import traceback
 from pathlib import Path
 
 from common import ANALYTICS, CONTENT, OUT, PUBLIC, ROOT, load_config, media_duration, read_json, write_json
+from slot_guard import IST, skip_reason
 from story_voice import voice_episode
 from tts_engines import estimate_words
 
-IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
 STORIES = CONTENT / "stories"
 LOG = ANALYTICS / "story-posts.json"
 GAP = 0.35
@@ -161,12 +161,10 @@ def main() -> int:
                     help="timer run: post only inside a slot window (IST 9:00-11:30, 15:00-17:30, 21:00-23:59)")
     a = ap.parse_args()
     if a.scheduled and not a.dry_run:
-        now = dt.datetime.now(IST)
-        m = now.hour * 60 + now.minute
-        if not any(lo <= m <= hi for lo, hi in [(540, 690), (900, 1050), (1260, 1439)]):
-            print(f"outside story slot windows ({now:%H:%M} IST); skipping")
+        reason = skip_reason("story")
+        if reason:
+            print(f"skipping: {reason}")
             return 0
-        a.min_gap_hours = max(a.min_gap_hours, 2.5)
     if not a.dry_run and not load_config().get("story_live"):
         print("story posting is switched off (config story_live=false)")
         return 0

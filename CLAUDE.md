@@ -6,8 +6,9 @@ Posting is fully automatic. There is no human review, so accuracy rules below ar
 
 ## Your daily job (scheduled run, about 6 AM IST)
 
-1. `git pull`. Read `analytics/insights.json`, `analytics/history.csv`, `analytics/posts.json`,
-   `analytics/strategy.md`, and the file names in `content/posted/` (last 30 days).
+1. `git pull`. Read `analytics/summary.md` (one line per reel from the last 30 days, with topics) and
+   `analytics/strategy.md`. Do not open `insights.json`, `history.csv` or `posts.json` unless a number
+   looks wrong: they grow every day. For a script example read one backup file, not all of them.
 2. Update `analytics/strategy.md` (keep it under 60 lines): what is working, judged on reels at
    least 2 days old. Rank by average watch time and skip rate first (hook strength), then saves and
    shares (usefulness), then views and follows. Note patterns by category, hook_style and visual mix.
