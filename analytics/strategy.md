@@ -14,3 +14,8 @@ Judge reels only after 2 full days of data.
   by Meta ("API access blocked", subcode 5258005) since 20 Dec ~23:30 IST, so queue/backup are not draining.
   Testing for 22 Dec: investing-basics + story hook (start 10 years early, compounding bar chart) and banking + question
   hook (DICGC ₹5 lakh per bank, bar chart). After 2 days: compare question vs myth vs number vs story hooks on watch time/skip rate.
+- 2026-12-22: still nothing to judge. 4 reels live, but metrics are blank for all of them in the 21 Dec pull (it ran while Meta
+  was blocking API access; access came back 21 Dec ~18:30 IST) and today's pull had not run yet at 5:35 IST. First usable read should be 23 Dec
+  (Rule of 72, UPI PIN and 50/30/20 are then 2+ days old). Ignore the 20 Dec row (0 views, 146,605 ms watch time at age 0.5 days).
+  Testing for 23 Dec: tax + mistake hook (belated ITR by 31 Dec, timely, fee bar chart; must post before 31 Dec) and
+  credit + shock hook (credit card minimum due, bar chart). All 7 hook styles except curiosity are now live or queued.

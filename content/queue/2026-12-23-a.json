@@ -1,0 +1,120 @@
+{
+  "id": "2026-12-23-a",
+  "topic": "Belated ITR deadline 31 December 2026",
+  "category": "tax",
+  "hook_style": "mistake",
+  "language": "hinglish",
+  "title": "ITR miss ho gaya?",
+  "scenes": [
+    {
+      "voiceover": "ITR file karna bhool gaye? Ek aur mauka hai, par sirf ikattis December tak.",
+      "voiceover_deva": "आई टी आर फ़ाइल करना भूल गए? एक और मौक़ा है, पर सिर्फ़ इकत्तीस दिसंबर तक.",
+      "visual": {
+        "type": "title",
+        "text": "ITR miss? 31 December yaad rakho"
+      }
+    },
+    {
+      "voiceover": "Baat ho rahi hai April do hazaar pachchees se March do hazaar chhabbees ki income ki. Due date nikal gayi, toh ab jo return bharte hain, use belated return kehte hain. Matlab, late wala return.",
+      "voiceover_deva": "बात हो रही है अप्रैल दो हज़ार पच्चीस से मार्च दो हज़ार छब्बीस की इनकम की. ड्यू डेट निकल गई, तो अब जो रिटर्न भरते हैं, उसे बिलेटेड रिटर्न कहते हैं. मतलब, लेट वाला रिटर्न.",
+      "onscreen": "Belated return = late wala ITR",
+      "visual": {
+        "type": "image",
+        "prompt": "worried young Indian man at a desk looking at a wall calendar, laptop and papers in front of him"
+      }
+    },
+    {
+      "voiceover": "Late fee kitni? Total income paanch lakh rupaye tak hai, toh ek hazaar. Usse zyada hai, toh paanch hazaar. Aur tax baaki hai, toh uspar interest alag.",
+      "voiceover_deva": "लेट फ़ीस कितनी? टोटल इनकम पांच लाख रुपये तक है, तो एक हज़ार. उससे ज़्यादा है, तो पांच हज़ार. और टैक्स बाक़ी है, तो उसपर इंटरेस्ट अलग.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Late ITR ki fee",
+          "labels": [
+            "₹5 lakh tak income",
+            "₹5 lakh se zyada"
+          ],
+          "values": [
+            1000,
+            5000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Socho, Neha ki income saadhe chaar lakh hai, aur uska aath hazaar ka tax refund banta hai. Ek hazaar late fee kategi, phir bhi saat hazaar wapas mil sakte hain.",
+      "voiceover_deva": "सोचो, नेहा की इनकम साढ़े चार लाख है, और उसका आठ हज़ार का टैक्स रिफ़ंड बनता है. एक हज़ार लेट फ़ीस कटेगी, फिर भी सात हज़ार वापस मिल सकते हैं.",
+      "onscreen": "₹8,000 - ₹1,000 = ₹7,000",
+      "visual": {
+        "type": "image",
+        "prompt": "happy young Indian woman looking at her phone at home, rupee coins floating towards her wallet"
+      }
+    },
+    {
+      "voiceover": "Par ikattis December nikal gaya, toh belated return band. Uske baad updated return ka option hai, lekin usse aap refund claim nahi kar sakte.",
+      "voiceover_deva": "पर इकत्तीस दिसंबर निकल गया, तो बिलेटेड रिटर्न बंद. उसके बाद अपडेटेड रिटर्न का ऑप्शन है, लेकिन उससे आप रिफ़ंड क्लेम नहीं कर सकते.",
+      "onscreen": "Updated return se refund nahi",
+      "visual": {
+        "type": "image",
+        "prompt": "a large door slowly closing with an hourglass running out beside it"
+      }
+    },
+    {
+      "voiceover": "Toh last day ka wait mat karo. Income Tax ke official portal par file karo, aur e-verify karna mat bhoolna. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो लास्ट डे का वेट मत करो. इनकम टैक्स के ऑफ़िशियल पोर्टल पर फ़ाइल करो, और ई-वेरिफ़ाई करना मत भूलना. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "File karo + e-verify karo",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian person at a laptop with a large green check mark above it, cup of tea on the table"
+      }
+    }
+  ],
+  "caption": "FY 2025-26 (AY 2026-27) ka belated ITR 31 December 2026 tak file ho sakta hai. Late fee: ₹5 lakh tak ki total income par ₹1,000, usse zyada par ₹5,000. Us dost ko bhejo jo har baar ITR bhool jaata hai!",
+  "hashtags": [
+    "#incometax",
+    "#itrfiling",
+    "#taxindia",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "A belated return for AY 2026-27 can be filed on or before 31 December 2026, or before completion of assessment, whichever is earlier",
+      "source": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Late filing fee under section 234F: ₹1,000 if total income does not exceed ₹5,00,000, ₹5,000 in other cases",
+      "source": "https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf/05f80c1a-073c-a5d7-fb6f-55509242be53",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "A tax refund can be claimed in a belated return; interest under section 234A may apply on unpaid tax",
+      "source": "https://cleartax.in/s/how-to-file-income-tax-return-for-last-years",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "An updated return cannot result in a decrease in total tax liability or an increase in refund",
+      "source": "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/%20income%20tax%20returns-faq",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "An updated return cannot be used to claim a refund; no extension of the 31 December 2026 belated deadline reported as of 8 Dec 2026",
+      "source": "https://www.simpletaxindia.net/2026/12/missed-itr-deadline-or-made-mistake.html",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Example: ₹8,000 refund less ₹1,000 late fee (total income ₹4.5 lakh, below ₹5 lakh) = ₹7,000",
+      "source": "https://www.incometaxindia.gov.in/documents/81799/11848482/FAQs-on-Interplay-and-Transition.pdf/05f80c1a-073c-a5d7-fb6f-55509242be53",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-22"
+}

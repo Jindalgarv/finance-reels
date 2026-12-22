@@ -1,0 +1,108 @@
+{
+  "id": "2026-12-23-b",
+  "topic": "Credit card minimum due trap",
+  "category": "credit",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Minimum due ka trap",
+  "scenes": [
+    {
+      "voiceover": "Credit card ka minimum due bhara, pachchees sau sattar rupaye. Aur bill kam hua, sirf aath sau. Baaki paisa kahan gaya?",
+      "voiceover_deva": "क्रेडिट कार्ड का मिनिमम ड्यू भरा, पच्चीस सौ सत्तर रुपये. और बिल कम हुआ, सिर्फ़ आठ सौ. बाक़ी पैसा कहां गया?",
+      "visual": {
+        "type": "title",
+        "text": "₹2,570 bhara, ₹800 kam hua"
+      }
+    },
+    {
+      "voiceover": "Maan lo card par chalees hazaar rupaye baaki hain. Interest hai teen point saat paanch percent, har mahine. Saal ka paintaalees percent. Yeh ek example hai, har card ka rate alag hota hai.",
+      "voiceover_deva": "मान लो कार्ड पर चालीस हज़ार रुपये बाक़ी हैं. इंटरेस्ट है तीन पॉइंट सात पांच परसेंट, हर महीने. साल का पैंतालीस परसेंट. यह एक एग्ज़ाम्पल है, हर कार्ड का रेट अलग होता है.",
+      "onscreen": "3.75% mahina = 45% saalana",
+      "visual": {
+        "type": "image",
+        "prompt": "worried young Indian man holding a credit card and a long bill at a dining table"
+      }
+    },
+    {
+      "voiceover": "Ek mahine ka interest, pandrah sau. Uspar GST, do sau sattar. Bill mein se kam hue, sirf aath sau. Yaani zyada paisa interest aur tax mein gaya.",
+      "voiceover_deva": "एक महीने का इंटरेस्ट, पंद्रह सौ. उसपर जी एस टी, दो सौ सत्तर. बिल में से कम हुए, सिर्फ़ आठ सौ. यानी ज़्यादा पैसा इंटरेस्ट और टैक्स में गया.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹2,570 minimum due kahan gaya?",
+          "labels": [
+            "Interest",
+            "GST",
+            "Bill kam hua"
+          ],
+          "values": [
+            1500.0,
+            270.0,
+            800.0
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Ek aur jhatka. Pichhla bill poora clear nahi hai, toh interest-free period bhi ruk jaata hai. Matlab nayi shopping par bhi interest lag sakta hai.",
+      "voiceover_deva": "एक और झटका. पिछला बिल पूरा क्लियर नहीं है, तो इंटरेस्ट-फ़्री पीरियड भी रुक जाता है. मतलब नई शॉपिंग पर भी इंटरेस्ट लग सकता है.",
+      "onscreen": "Interest-free period bhi ruk jaata hai",
+      "visual": {
+        "type": "image",
+        "prompt": "shopping bags chained to a heavy iron ball shaped like a coin, Indian market background"
+      }
+    },
+    {
+      "voiceover": "Toh rule simple hai. Statement mein minimum due nahi, total amount due dekho, aur due date se pehle poora bharo. Poora possible nahi? Toh jitna zyada bharoge, interest utna kam. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो रूल सिंपल है. स्टेटमेंट में मिनिमम ड्यू नहीं, टोटल अमाउंट ड्यू देखो, और ड्यू डेट से पहले पूरा भरो. पूरा पॉसिबल नहीं? तो जितना ज़्यादा भरोगे, इंटरेस्ट उतना कम. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Minimum nahi, TOTAL due bharo",
+      "visual": {
+        "type": "image",
+        "prompt": "relaxed Indian woman paying a bill on her phone, credit card and small plant on the table"
+      }
+    }
+  ],
+  "caption": "Example: ₹40,000 baaki, 3.75% monthly interest, 18% GST, aur minimum due mein balance ka 2%. Har card ke rates alag hote hain, apna statement check karo. Aap total due bharte ho ya minimum? Save karo!",
+  "hashtags": [
+    "#creditcard",
+    "#creditcardtips",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#debtfree",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Interest-free credit period is suspended if any balance from the previous month's bill is outstanding; on partial payment interest may be levied from the date of transaction on the outstanding amount",
+      "source": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Interest is levied only on the outstanding amount, adjusted for payments",
+      "source": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Card-issuers must warn that making only the minimum payment every month stretches repayment over months/years with compounded interest",
+      "source": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Real-world basis for the example: a large issuer charges 3.75% per month (45% p.a.) on unsecured cards, 18% GST on interest, and minimum due = GST + finance charges + fees/EMI + 2% of remaining balance",
+      "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/kfs/key-fact-statement.pdf",
+      "checked_on": "2026-12-22"
+    },
+    {
+      "claim": "Example computed in Python: ₹40,000 x 3.75% = ₹1,500 interest; 18% GST = ₹270; 2% of balance = ₹800; minimum due = ₹2,570",
+      "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/kfs/key-fact-statement.pdf",
+      "checked_on": "2026-12-22"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-22"
+}
