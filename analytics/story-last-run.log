@@ -1,6 +1,12 @@
-gemini gemini-3.1-flash-tts-preview: 2236 tokens
-gemini gemini-3.1-flash-tts-preview: 795 tokens
-gemini gemini-3.1-flash-tts-preview: 167 tokens
+gemini gemini-3.1-flash-tts-preview: 2294 tokens
+gemini gemini-3.1-flash-tts-preview: 335 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep03.mp4
-posted {'story': 'dobara', 'episode': 3, 'title': 'Engagement dinner', 'voice': 'gemini', 'duration': 86.5, 'posted_at_ist': '2026-12-22T09:21+05:30', 'media_id': '18086083556561059', 'permalink': 'https://www.instagram.com/reel/DhPIHmUMikO/', 'timestamp': '2026-12-22T03:51:15+0000'}
+image 5 failed: image generation failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (b3f48776-aca5-4608-b3e6-8585de435d0f)","code":8007}],
+::error::render failed: Traceback (most recent call last):
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 185, in main
+    mp4, info = build(story, n, log)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 125, in build
+    raise RuntimeError(f"image for scene {si} missing; not posting an episode with blank scenes")
+RuntimeError: image for scene 5 missing; not posting an episode with blank scenes
+
