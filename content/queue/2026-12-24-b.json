@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-24-b",
+  "topic": "Insurance free look period (30 days to return a policy)",
+  "category": "insurance",
+  "hook_style": "curiosity",
+  "language": "hinglish",
+  "title": "Insurance bhi return hota hai",
+  "scenes": [
+    {
+      "voiceover": "Online kapde pasand na aaye toh return kar dete ho. Par kya aapko pata hai, insurance policy bhi return ho sakti hai?",
+      "voiceover_deva": "ऑनलाइन कपड़े पसंद ना आए तो रिटर्न कर देते हो. पर क्या आपको पता है, इंश्योरेंस पॉलिसी भी रिटर्न हो सकती है?",
+      "visual": {
+        "type": "title",
+        "text": "Insurance policy bhi return hoti hai?"
+      }
+    },
+    {
+      "voiceover": "Socho Rohan ne jaldi mein ek policy le li. Ghar aakar padha, toh pata chala premium bees saal tak bharna hai.",
+      "voiceover_deva": "सोचो रोहन ने जल्दी में एक पॉलिसी ले ली. घर आकर पढ़ा, तो पता चला प्रीमियम बीस साल तक भरना है.",
+      "onscreen": "Policy li, baad mein shock laga",
+      "visual": {
+        "type": "image",
+        "prompt": "worried young Indian man reading a thick document at a dining table at home, evening light"
+      }
+    },
+    {
+      "voiceover": "Yahan kaam aata hai free look period. Nayi life ya health policy, jo ek saal ya usse zyada ki ho, usme aapko tees din milte hain. Ginti policy document milne ke din se.",
+      "voiceover_deva": "यहां काम आता है फ़्री लुक पीरियड. नई लाइफ़ या हेल्थ पॉलिसी, जो एक साल या उससे ज़्यादा की हो, उसमें आपको तीस दिन मिलते हैं. गिनती पॉलिसी डॉक्यूमेंट मिलने के दिन से.",
+      "onscreen": "Free look period = 30 din",
+      "visual": {
+        "type": "image",
+        "prompt": "a wall calendar beside an envelope and a policy folder on a wooden table, warm light"
+      }
+    },
+    {
+      "voiceover": "Pasand nahi aayi? Company ko likh kar cancel karo. Rule hai ki request milne ke saat din mein refund dena hoga.",
+      "voiceover_deva": "पसंद नहीं आई? कंपनी को लिख कर कैंसल करो. रूल है कि रिक्वेस्ट मिलने के सात दिन में रिफ़ंड देना होगा.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Free look: yaad rakhne wale din",
+          "labels": [
+            "Cancel karne ka time",
+            "Refund ka time"
+          ],
+          "values": [
+            30,
+            7
+          ],
+          "unit": " din",
+          "unitPosition": "suffix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Par poora paisa nahi aata. Jitne din cover mila uska thoda charge, medical test ka kharcha aur stamp duty katti hai. Aur haan, claim kar liya toh yeh option nahi milega.",
+      "voiceover_deva": "पर पूरा पैसा नहीं आता. जितने दिन कवर मिला उसका थोड़ा चार्ज, मेडिकल टेस्ट का खर्चा और स्टैंप ड्यूटी कटती है. और हां, क्लेम कर लिया तो यह ऑप्शन नहीं मिलेगा.",
+      "onscreen": "Chhoti katauti, baaki refund",
+      "visual": {
+        "type": "image",
+        "prompt": "a stack of rupee coins with a few coins set aside next to a stethoscope and a rubber stamp"
+      }
+    },
+    {
+      "voiceover": "Toh policy aate hi drawer mein mat daalo. Pehle premium, kitne saal, aur kya cover nahi hai, yeh teen cheezein padho. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो पॉलिसी आते ही ड्रॉअर में मत डालो. पहले प्रीमियम, कितने साल, और क्या कवर नहीं है, यह तीन चीज़ें पढ़ो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Premium, saal, kya cover nahi",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian couple reading a policy document together on a sofa with a pen and tea cups"
+      }
+    }
+  ],
+  "caption": "Nayi life ya health policy (1 saal ya zyada) li hai? Document milne se 30 din tak return kar sakte ho, agar claim nahi kiya. Email ya delivery ki date sambhal kar rakho. Us dost ko bhejo jisne abhi policy li hai!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#insurance",
+    "#freelookperiod",
+    "#financialliteracy",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "IRDAI has a standard 30-day free look period for policies with a term of one year or more (PIB, 23 April 2026)",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2254950&reg=3&lang=1",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "The 30 days run from receipt of the policy document, and the insurer must refund within 7 days of receiving the cancellation request",
+      "source": "https://www.legal500.com/intelligence/india/insurance/irdai-regulations-2024-india",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "The 30-day free look period applies to both life and health policies",
+      "source": "https://taxguru.in/corporate-law/irdai-strengthens-measures-empower-policyholders.html",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "Cancellation is by written request, only if no claim was made; refund is less proportionate risk premium for the period of cover, medical examination expenses and stamp duty",
+      "source": "https://www.sbilife.co.in/documents/d/sbil/policy-document-15",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "Free look applies to new policies, not renewals",
+      "source": "https://joinditto.in/articles/health-insurance/free-look-period-in-health-insurance/",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-23"
+}

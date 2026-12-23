@@ -19,3 +19,11 @@ Judge reels only after 2 full days of data.
   (Rule of 72, UPI PIN and 50/30/20 are then 2+ days old). Ignore the 20 Dec row (0 views, 146,605 ms watch time at age 0.5 days).
   Testing for 23 Dec: tax + mistake hook (belated ITR by 31 Dec, timely, fee bar chart; must post before 31 Dec) and
   credit + shock hook (credit card minimum due, bar chart). All 7 hook styles except curiosity are now live or queued.
+- 2026-12-23: first usable read, but thin (about 110 views per reel, 1 follower), so treat as hints. Judged at 2+ days: 50/30/20 (budgeting, number,
+  bar chart) avg watch 5.5 s, skip 77.5%; UPI PIN (scams, myth, no chart) 3.3 s, skip 73.3%. Saves and shares equal (1 each). Rule of 72 has 1 view: ignore.
+  Early, not judged: compounding story 6.8 s and DICGC question 5.3 s lead; belated ITR (tax, mistake) 2.8 s, 90% skip after 5 hours.
+  Pattern to test: a chart plus a concrete rupee gap holds longer than a rule or warning. Every reel loses 70%+ at the hook, so
+  open with two people or a rupee gap in the first sentence and keep title cards short.
+  Testing for 24 Dec: investing-basics + story hook (1% fee gap, two friends, bar chart; repeats the compounding format) and
+  insurance + curiosity hook (30-day free look; first insurance reel, first curiosity hook). All 7 hook styles are then live or queued.
+  Source note: policyholder.gov.in still shows the old 15-day free look; PIB (23 Apr 2026) confirms 30 days.

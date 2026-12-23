@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-24-a",
+  "topic": "1% extra mutual fund fee over 30 years (expense ratio)",
+  "category": "investing-basics",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "1% fees ka asli kharcha",
+  "scenes": [
+    {
+      "voiceover": "Do dost, Neha aur Kabir. Same mutual fund, same ek lakh rupaye. Par tees saal baad Kabir ke paas saadhe teen lakh se zyada kam hai. Kyun?",
+      "voiceover_deva": "दो दोस्त, नेहा और कबीर. सेम म्यूचुअल फंड, सेम एक लाख रुपये. पर तीस साल बाद कबीर के पास साढ़े तीन लाख से ज़्यादा कम है. क्यों?",
+      "visual": {
+        "type": "title",
+        "text": "Sirf 1% fees, ₹3.66 lakh kam"
+      }
+    },
+    {
+      "voiceover": "Wajah hai ek chhoti si fees, expense ratio. Yeh fund chalane ka kharcha hai, jo har saal aapke paise mein se chupchaap katta hai.",
+      "voiceover_deva": "वजह है एक छोटी सी फ़ीस, एक्सपेंस रेशियो. यह फंड चलाने का खर्चा है, जो हर साल आपके पैसे में से चुपचाप कटता है.",
+      "onscreen": "Expense ratio = fund ki saalana fees",
+      "visual": {
+        "type": "image",
+        "prompt": "a glass jar full of coins with a few coins slipping out through a small gap at the bottom, soft light"
+      }
+    },
+    {
+      "voiceover": "Regular plan mein agent ya distributor ka commission bhi juda hota hai, isliye fees zyada. Direct plan mein commission nahi, isliye fees kam. Andar ka portfolio same.",
+      "voiceover_deva": "रेगुलर प्लान में एजेंट या डिस्ट्रीब्यूटर का कमीशन भी जुड़ा होता है, इसलिए फ़ीस ज़्यादा. डायरेक्ट प्लान में कमीशन नहीं, इसलिए फ़ीस कम. अंदर का पोर्टफ़ोलियो सेम.",
+      "onscreen": "Portfolio same, fees alag",
+      "visual": {
+        "type": "image",
+        "prompt": "two identical gift boxes on a table, one with an extra price tag attached, Indian home setting"
+      }
+    },
+    {
+      "voiceover": "Maan lo fund das percent saalana badhta hai. Neha ki fees aadha percent, Kabir ki dedh percent. Tees saal baad Neha ke paas lagbhag pandrah lakh baais hazaar, Kabir ke paas gyarah lakh chhappan hazaar.",
+      "voiceover_deva": "मान लो फंड दस परसेंट सालाना बढ़ता है. नेहा की फ़ीस आधा परसेंट, कबीर की डेढ़ परसेंट. तीस साल बाद नेहा के पास लगभग पंद्रह लाख बाईस हज़ार, कबीर के पास ग्यारह लाख छप्पन हज़ार.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹1 lakh, 30 saal (agar 10% saalana badhe)",
+          "labels": [
+            "Neha (0.5% fees)",
+            "Kabir (1.5% fees)"
+          ],
+          "values": [
+            1522031,
+            1155825
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Matlab regular plan bura hai? Nahi. Wahan aapko guidance mil sakti hai. Bas pata hona chahiye ki uski keemat kya hai.",
+      "voiceover_deva": "मतलब रेगुलर प्लान बुरा है? नहीं. वहां आपको गाइडेंस मिल सकती है. बस पता होना चाहिए कि उसकी कीमत क्या है.",
+      "onscreen": "Fees do, par jaan kar do",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man talking with a financial advisor across a desk, friendly mood, papers and a calculator"
+      }
+    },
+    {
+      "voiceover": "Toh aaj hi apne fund ka expense ratio check karo. Returns kabhi fixed nahi hote, yeh sirf example hai. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो आज ही अपने फंड का एक्सपेंस रेशियो चेक करो. रिटर्न्स कभी फ़िक्स्ड नहीं होते, यह सिर्फ़ एग्ज़ाम्पल है. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Apna expense ratio check karo",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman checking her phone with a magnifying glass resting on a notebook, cozy desk"
+      }
+    }
+  ],
+  "caption": "₹1 lakh, 30 saal, agar 10% saalana badhe: 0.5% fees par ~₹15.22 lakh, 1.5% fees par ~₹11.56 lakh. Switch karne se pehle exit load aur tax zaroor dekho. Aapko apne fund ka expense ratio pata hai? Save karo!",
+  "hashtags": [
+    "#personalfinance",
+    "#moneytips",
+    "#financeindia",
+    "#mutualfunds",
+    "#expenseratio",
+    "#financialliteracy",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Regular plans have a higher expense ratio because it includes intermediary commission; direct plans have a lower one with no commission; the underlying portfolio is the same",
+      "source": "https://investor.sebi.gov.in/regular_and_direct_mutual_funds.html",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "Hypothetical using SEBI's example rates (10% gross; 1.5% expense ratio gives 8.5% net, 0.5% gives 9.5% net): ₹1,00,000 for 30 years compounded yearly = ₹1522031 at 9.5% and ₹1155825 at 8.5%, difference ₹366206 (computed in Python)",
+      "source": "https://investor.sebi.gov.in/regular_and_direct_mutual_funds.html",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "claim": "Expenses are deducted from scheme assets; regular-plan distributors may help with selection and monitoring; switching from regular to direct may trigger capital gains tax and exit load",
+      "source": "https://www.businesstoday.in/mutual-funds/story/bt-explainer-mutual-fund-direct-plans-to-become-default-on-amc-apps-from-november-1-what-investors-need-to-know-564461-2026-10-29",
+      "checked_on": "2026-12-23"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-23"
+}
