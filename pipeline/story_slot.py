@@ -121,6 +121,13 @@ def build(story: str, n: int, log: list) -> tuple[Path, dict]:
                 shutil.copy(jpg, cached)
             except Exception as e:
                 log.append(f"image {si} failed: {str(e)[:160]}")
+                # The image filter sometimes refuses a harmless prompt. Repeat the previous scene's
+                # picture (not cached) so one refused prompt cannot stop the whole series.
+                prev = work / f"s{si - 1}.jpg"
+                if "NSFW" in str(e) and prev.exists():
+                    shutil.copy(prev, jpg)
+                    visual = {"type": "image", "src": str(rel / jpg.name)}
+                    log.append(f"image {si}: reused the previous scene's image")
         if visual["type"] != "image":
             raise RuntimeError(f"image for scene {si} missing; not posting an episode with blank scenes")
         onscreen = None
