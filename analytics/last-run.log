@@ -1,9 +1,10 @@
-== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-23-b.json
+== trying /home/runner/work/finance-reels/finance-reels/content/queue/2026-12-24-a.json
 images enabled: True
 voice engine: sarvam
 image report:
-  scene 1: ok (415293 bytes)
-  scene 3: ok (497916 bytes)
-  scene 4: ok (356696 bytes)
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-23-b.mp4
-posted {'media_id': '18125501779952302', 'permalink': 'https://www.instagram.com/reel/DhSE8GKvY5j/', 'timestamp': '2026-12-23T07:20:51+0000'}
+  scene 1: ok (298876 bytes)
+  scene 2: ok (347645 bytes)
+  scene 4: ok (324216 bytes)
+  scene 5: ok (447004 bytes)
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-24-a.mp4
+posted {'media_id': '18056255957820161', 'permalink': 'https://www.instagram.com/reel/DhS1D3MxtMk/', 'timestamp': '2026-12-23T14:21:22+0000'}
