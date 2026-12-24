@@ -1,12 +1,4 @@
-gemini gemini-3.1-flash-tts-preview: 2741 tokens
-gemini gemini-3.1-flash-tts-preview: 214 tokens
+voice from cache (gemini)
 voice engine: gemini
-image 2 failed: image generation failed: 400 {"errors":[{"message":"AiError: AiError: Input prompt contains NSFW content. (4af75843-de2c-4634-b596-1cbf9c7c20b0)","code":8007}],
-::error::render failed: Traceback (most recent call last):
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 185, in main
-    mp4, info = build(story, n, log)
-                ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 125, in build
-    raise RuntimeError(f"image for scene {si} missing; not posting an episode with blank scenes")
-RuntimeError: image for scene 2 missing; not posting an episode with blank scenes
-
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep10.mp4
+posted {'story': 'dobara', 'episode': 10, 'title': 'Bees tareekh', 'voice': 'gemini', 'duration': 78.4, 'posted_at_ist': '2026-12-24T16:27+05:30', 'media_id': '18122627507022187', 'permalink': 'https://www.instagram.com/reel/DhVCcGHgPCf/', 'timestamp': '2026-12-24T10:57:05+0000'}
