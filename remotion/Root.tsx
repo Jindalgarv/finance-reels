@@ -3,6 +3,8 @@ import {Composition, CalculateMetadataFunction} from 'remotion';
 import {Reel} from './Reel';
 import {ReelProps} from './types';
 import {FPS, PAD_SEC} from './constants';
+import {HoldPad, HoldPadProps} from './HoldPad';
+import holdpad from '../public/tech/holdpad-timeline.json';
 
 const sample: ReelProps = {
   id: 'sample',
@@ -55,6 +57,16 @@ const calculateMetadata: CalculateMetadataFunction<ReelProps> = ({props}) => {
 };
 
 export const RemotionRoot: React.FC = () => (
+  <>
+  <Composition
+    id="HoldPad"
+    component={HoldPad}
+    width={1080}
+    height={1920}
+    fps={60}
+    durationInFrames={Math.floor(holdpad.total * 60)}
+    defaultProps={holdpad as HoldPadProps}
+  />
   <Composition
     id="Reel"
     component={Reel}
@@ -65,4 +77,5 @@ export const RemotionRoot: React.FC = () => (
     defaultProps={sample}
     calculateMetadata={calculateMetadata}
   />
+  </>
 );
