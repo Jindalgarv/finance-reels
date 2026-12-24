@@ -2,7 +2,8 @@ name: Tech reel voice
 
 on:
   push:
-    branches: ["claude/project-thread-xi50z7"]
+    # work branches only: a run on main would replace the voice without re-timing the reel
+    branches: ["claude/**"]
     paths: ["triggers/tech-voice"]
 
 permissions:

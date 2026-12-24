@@ -2,7 +2,7 @@
 // Look: "Braun / Swiss orange" from Garv's styles folder. Light grid, one headline, one visual,
 // no pills, no HUD, no "//". The on-screen pad copies the app's own overlay (Overlay.swift).
 import React from 'react';
-import {AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Img, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 
 type Word = {text: string; start: number; end: number};
 export type HoldPadProps = {
@@ -17,17 +17,20 @@ const ORANGE = '#FF5500';
 const SANS = 'HP Inter';
 const MONO = 'HP Mono';
 
-if (typeof document !== 'undefined') {
-  const wait = delayRender('fonts');
-  Promise.all(
-    [
-      [SANS, 'fonts/inter.woff2'],
-      [MONO, 'fonts/jetbrains-mono.woff2'],
-    ].map(([name, file]) =>
-      new FontFace(name, `url(${staticFile(file)})`, {weight: '100 900'}).load().then((f) => (document.fonts as any).add(f)),
-    ),
-  ).then(() => continueRender(wait));
-}
+/** Loads this reel's fonts only when it is rendered, so the other reels never wait for them. */
+const useFonts = () => {
+  const [wait] = React.useState(() => delayRender('HoldPad fonts'));
+  React.useEffect(() => {
+    Promise.all(
+      [
+        [SANS, 'fonts/inter.woff2'],
+        [MONO, 'fonts/jetbrains-mono.woff2'],
+      ].map(([name, file]) =>
+        new FontFace(name, `url(${staticFile(file)})`, {weight: '100 900'}).load().then((f) => (document.fonts as any).add(f)),
+      ),
+    ).then(() => continueRender(wait), cancelRender);
+  }, [wait]);
+};
 
 // ---------- motion helpers ----------
 const clamp = (x: number, a = 0, b = 1) => Math.min(b, Math.max(a, x));
@@ -434,6 +437,7 @@ const Cta: React.FC<{t: number; st: St}> = ({t, st}) => {
 
 // ---------- the whole reel ----------
 export const HoldPad: React.FC<HoldPadProps> = (d) => {
+  useFonts();
   const {fps} = useVideoConfig();
   const t = useCurrentFrame() / fps;
   const st = stateAt(t, d);
