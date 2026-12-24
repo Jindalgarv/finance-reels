@@ -17,7 +17,9 @@ jobs:
     steps:
       - name: Probe (prints counts, flags and errors only; the log is public)
         run: |
-          g() { curl -s -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
+          g() { curl -gs -H "Authorization: Bearer ${2:-$TOKEN}" "https://graph.facebook.com/$1"; }
+          PT=$(g "me/accounts?fields=access_token,instagram_business_account" | jq -r --arg ig "$IG" '.data[]? | select(.instagram_business_account.id == $ig) | .access_token')
+          if [ -n "$PT" ]; then echo "::add-mask::$PT"; echo '{"page_token":true}'; else echo '{"page_token":false}'; fi
           DB=$(curl -s -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database?name=reels-dm-bot" | jq -r '.result[0].uuid')
           PEOPLE=$(curl -s -X POST -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H "Content-Type: application/json" -d '{"sql":"SELECT person, status, last_error FROM comments ORDER BY created LIMIT 5"}' "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/d1/database/$DB/query")
           echo "$PEOPLE" | jq -c '.result[0].results | map({status, last_error})'
