@@ -1,0 +1,25 @@
+{
+  "id": "tech-holdpad-v2",
+  "topic": "HoldPad: your Mac's trackpad talks back",
+  "language": "hinglish",
+  "source": "https://github.com/jindalgarv/holdpad",
+  "speakers": {
+    "pad": "the trackpad: cheeky, loud, proud, a stand-up comic who roasts the owner",
+    "user": "the owner: a sleepy guy who has only ever scrolled"
+  },
+  "lines": [
+    {"who": "pad", "style": "shouting to get attention, cheeky and very excited", "text": "Oye! Apne trackpad ko aise aaj tak use nahi kiya hoga!", "deva": "ओए! अपने trackpad को ऐसे आज तक use नहीं किया होगा!"},
+    {"who": "user", "style": "startled and scared, high pitched", "text": "Kaun bola?!", "tag": "<gasp> ", "deva": "कौन बोला?!"},
+    {"who": "pad", "style": "sarcastic stand-up comedian roasting a friend, big ups and downs in pitch", "text": "Main! Tera trackpad! Itna mehnga Mac liya, aur mujhse kya karwata hai? Scroll! Din bhar scroll!", "deva": "मैं! तेरा trackpad! इतना महंगा Mac लिया, और मुझसे क्या करवाता है? Scroll! दिन भर scroll!"},
+    {"who": "user", "style": "lazy, annoyed, defensive", "text": "Toh aur kya karega tu?", "deva": "तो और क्या करेगा तू?"},
+    {"who": "pad", "style": "low, mischievous and confident, then bursting with excitement on the last words", "text": "Achha? Right Option daba ke rakh. Ab dekh!", "tag": "<chuckle> ", "deva": "अच्छा? Right Option दबा के रख। अब देख!"},
+    {"who": "pad", "style": "fast, thrilled, like a cricket commentator at a last-ball six", "text": "Idhar slide kar, volume! Udhar slide kar, brightness! Upar tap maar, gaana change!", "deva": "इधर slide कर, volume! उधर slide कर, brightness! ऊपर tap मार, गाना change!"},
+    {"who": "user", "style": "genuinely amazed", "text": "Arre waah!", "deva": "अरे वाह!"},
+    {"who": "pad", "style": "showing off like a magician, teasing then triumphant", "text": "Ruk ruk, asli cheez toh ab aayegi! Circle bana, screenshot! Z bana, undo!", "deva": "रुक रुक, असली चीज़ तो अब आएगी! Circle बना, screenshot! ज़ेड बना, undo!"},
+    {"who": "user", "style": "mind blown, laughing", "text": "Bhai, ye kaunsa jaadu hai?", "deva": "भाई, ये कौनसा जादू है?"},
+    {"who": "pad", "style": "very proud, swagger", "text": "Jaadu nahi, HoldPad! Aur bilkul free!", "deva": "जादू नहीं, HoldPad! और बिल्कुल free!"},
+    {"who": "user", "style": "worried", "text": "Aur scroll?", "deva": "और scroll?"},
+    {"who": "pad", "style": "casual and funny, dismissive", "text": "Key chhod de, wapas normal!", "deva": "Key छोड़ दे, वापस normal!"},
+    {"who": "pad", "style": "talking straight to the audience, warm, energetic, inviting", "text": "Tumhe bhi chahiye? Comment karo HoldPad, link seedha tumhare DM mein!", "deva": "तुम्हें भी चाहिए? Comment करो HoldPad, link सीधा तुम्हारे DM में!"}
+  ]
+}

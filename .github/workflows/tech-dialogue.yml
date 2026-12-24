@@ -1,0 +1,28 @@
+name: Tech reel dialogue
+
+on:
+  push:
+    # work branches only, so that merging never records a new voice
+    branches: ["claude/**"]
+    paths: ["triggers/tech-dialogue"]
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests faster-whisper
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python tools/tech_dialogue.py "$(sed -n 1p triggers/tech-dialogue)" content/tech/voice-v2 $(sed -n 2p triggers/tech-dialogue)
+      - run: |
+          git add content/tech/voice-v2
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Tech reel dialogue"
+          git push -q
