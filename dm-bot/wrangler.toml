@@ -7,10 +7,10 @@ workers_dev = false
 crons = ["* * * * *"]
 
 [vars]
-# Instagram user id of the tech account (1784...). Empty = the bot does nothing.
-IG_USER_ID = ""
+# Instagram user id of the account to answer on. Empty = the bot does nothing.
+IG_USER_ID = "17841470557476620" # @techin60sec.in
 # "false": collect matching comments but send nothing. "true": reply and DM for real.
-LIVE = "false"
+LIVE = "true"
 # "api": this bot sends the DM. "suite": Meta Business Suite's own automation sends it,
 # and this bot only writes the public reply.
 DM_VIA = "api"
