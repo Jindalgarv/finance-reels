@@ -61,11 +61,11 @@ jobs:
         run: |
           # This log is public, so print only counts and errors, never message contents.
           ID=$(sed -n 's/^IG_USER_ID = "\([0-9]*\)".*/\1/p' wrangler.toml)
-          for path in "media?fields=id" "conversations?platform=instagram&fields=id"; do
+          for path in "media?fields=id,comments_count" "conversations?platform=instagram&fields=id"; do
             echo "$path"
             curl -s -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$ID/$path" \
-              | jq -c 'if .error then {code: .error.code, message: .error.message} else {ok: true, items: (.data | length)} end'
+              | jq -c 'if .error then {code: .error.code, message: .error.message} else {ok: true, items: (.data | length), comments: ([.data[].comments_count // 0] | add)} end'
           done
       - name: Show counts
         if: steps.key.outputs.ready
-        run: npx wrangler d1 execute reels-dm-bot --remote --json --command "SELECT status, count(*) AS n, max(last_error) AS last_error FROM comments GROUP BY status"
+        run: npx wrangler d1 execute reels-dm-bot --remote --json --command "SELECT status, count(*) AS n, max(attempts) AS attempts, max(last_error) AS last_error FROM comments GROUP BY status; SELECT media_id, datetime(newest / 1000, 'unixepoch') AS newest_comment_seen FROM scans"
