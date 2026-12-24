@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, test } from "node:test";
 import bot, { scan, send } from "../src/index.js";
-import { mentions } from "../src/rules.js";
+import { RULES, mentions } from "../src/rules.js";
 
 const MIN = 60_000;
 const NOW = Date.now();
@@ -71,7 +71,7 @@ test("keyword matching", () => {
 });
 
 test("DMs the link, then replies, once per person", async () => {
-  comments = [comment(3, "holdpad", "asha"), comment(2, "nice video"), comment(1, "Hold pad!", "asha")];
+  comments = [comment(3, "holdpad", "asha"), comment(1, "Hold pad!", "asha")];
   await bot.scheduled({}, env);
   await bot.scheduled({}, env);
   const posts = calls.filter((c) => c.body);
@@ -83,11 +83,19 @@ test("DMs the link, then replies, once per person", async () => {
   assert.match(posts[1].body.message, /DM/);
 });
 
-test("answers emoji and sticker comments, but not other words", async () => {
-  comments = [comment(1, "🙌"), comment(2, ""), comment(3, undefined), comment(4, "❤️🔥 !!"), comment(5, "nice 🙌"), comment(6, "बढ़िया")];
+test("answers every commenter, whatever they wrote", async () => {
+  comments = [comment(1, "🙌"), comment(2, ""), comment(3, undefined), comment(4, "nice video"), comment(5, "बढ़िया"), comment(6, "holdpad")];
   await bot.scheduled({}, env);
-  assert.deepEqual(rows().map((r) => r.id), ["1", "2", "3", "4"]);
-  assert.equal(sent("/messages").length, 4);
+  assert.equal(rows().length, 6);
+  assert.equal(sent("/messages").length, 6);
+});
+
+test("a rule can be limited to the keyword", async (t) => {
+  RULES[0].everyone = false;
+  t.after(() => { RULES[0].everyone = true; });
+  comments = [comment(1, "nice video"), comment(2, "hold pad")];
+  await scan(env, NOW);
+  assert.deepEqual(rows().map((r) => r.id), ["2"]);
 });
 
 test("ignores the account's own comments and comments past the window", async () => {

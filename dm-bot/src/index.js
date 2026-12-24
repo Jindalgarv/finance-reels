@@ -1,7 +1,7 @@
-// Runs every minute: finds new comments with a keyword or only emoji, sends the link by DM (Instagram's
+// Runs every minute: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
 // that was not sent.
-import { RULES, mentions, wordless } from "./rules.js";
+import { RULES, mentions } from "./rules.js";
 
 const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
@@ -42,7 +42,7 @@ async function scanPost(env, media, rule, now) {
     const res = await graph(env, `${media.id}/comments?fields=id,text,timestamp,username,from&limit=50${after}`);
     const comments = (res.data || []).map((c) => ({ ...c, at: Date.parse(c.timestamp) }));
     const inserts = comments
-      .filter((c) => (mentions(c.text, rule.keyword) || wordless(c.text)) && now - c.at < REPLY_WINDOW)
+      .filter((c) => (rule.everyone || mentions(c.text, rule.keyword)) && now - c.at < REPLY_WINDOW)
       .filter((c) => (c.username || c.from?.username) !== media.username)
       .map((c) => env.DB
         .prepare("INSERT OR IGNORE INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)")

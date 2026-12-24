@@ -3,6 +3,7 @@
 export const RULES = [
   {
     keyword: "holdpad",
+    everyone: true, // answer every commenter; false = only comments with the keyword
     // Sent as a card with a link button, which is always tappable. If Instagram refuses the card,
     // the same text goes out with the plain link.
     dm: "Hey! Ye raha HoldPad ka link 👇\n\nSetup ke steps usi page par hain.",
@@ -20,6 +21,3 @@ const squash = (s) => (s || "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 /** "HoldPad", "hold pad", "HOLD-PAD!!" and "holdpad bhejo" all match "holdpad". */
 export const mentions = (text, keyword) => squash(text).includes(squash(keyword));
-
-/** Emoji, stickers or GIFs with no words. Instagram returns no text for some of these. */
-export const wordless = (text) => squash(text) === "";
