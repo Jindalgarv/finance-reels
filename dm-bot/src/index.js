@@ -1,0 +1,148 @@
+// Runs every minute: finds new comments with a keyword, sends the link by DM (Instagram's
+// "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
+// that was not sent.
+import { RULES, mentions } from "./rules.js";
+
+const HOST = "https://graph.facebook.com";
+const DAY = 86_400_000;
+const REPLY_WINDOW = 6.9 * DAY; // Instagram allows a private reply for 7 days after the comment
+const MAX_PAGES = 10;           // 50 comments each
+const PER_RUN = 12;             // 720 an hour; Instagram allows 750 private replies an hour
+const MAX_REFUSALS = 3;
+// Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
+const TEMPORARY = new Set([1, 2, 3, 4, 10, 17, 32, 102, 190, 200, 613, 80002, 80006]);
+
+class GraphError extends Error {
+  constructor(status, error = {}) {
+    super(`${status} code ${error.code} sub ${error.error_subcode}: ${error.message || "no message"}`.slice(0, 300));
+    this.temporary = status >= 500 || status === 429 || TEMPORARY.has(error.code) || error.code === undefined;
+  }
+}
+
+async function graph(env, path, body) {
+  const res = await fetch(path.startsWith("https://") ? path : `${HOST}/${path}`, {
+    method: body ? "POST" : "GET",
+    headers: { Authorization: `Bearer ${env.IG_ACCESS_TOKEN}`, "Content-Type": "application/json" },
+    body: body && JSON.stringify(body),
+    signal: AbortSignal.timeout(10_000),
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || data.error) throw new GraphError(res.status, data.error);
+  return data;
+}
+
+async function scanPost(env, media, rule, now) {
+  const row = await env.DB.prepare("SELECT newest FROM scans WHERE media_id = ?").bind(media.id).first();
+  const seenUpTo = (row?.newest ?? 0) - 10 * 60_000; // overlap, for comments that show up late
+  let newest = row?.newest ?? 0;
+  let complete = false;
+  let after = "";
+  for (let page = 0; page < MAX_PAGES && !complete; page++) {
+    // Newest first. Only top-level comments are returned.
+    const res = await graph(env, `${media.id}/comments?fields=id,text,timestamp,username,from&limit=50${after}`);
+    const comments = (res.data || []).map((c) => ({ ...c, at: Date.parse(c.timestamp) }));
+    const inserts = comments
+      .filter((c) => mentions(c.text, rule.keyword) && now - c.at < REPLY_WINDOW)
+      .filter((c) => (c.username || c.from?.username) !== media.username)
+      .map((c) => env.DB
+        .prepare("INSERT OR IGNORE INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)")
+        .bind(c.id, rule.keyword, c.from?.id || c.username || c.id, c.at));
+    if (inserts.length) await env.DB.batch(inserts);
+    newest = Math.max(newest, ...comments.map((c) => c.at));
+    const cursor = res.paging?.next && res.paging.cursors?.after;
+    complete = !cursor || comments.some((c) => c.at < seenUpTo);
+    after = `&after=${encodeURIComponent(cursor)}`;
+  }
+  if (!complete) console.warn(`more than ${MAX_PAGES} pages of new comments on ${media.id}`);
+  else if (newest) {
+    await env.DB.prepare("INSERT INTO scans VALUES (?1, ?2) ON CONFLICT (media_id) DO UPDATE SET newest = ?2")
+      .bind(media.id, newest).run();
+  }
+}
+
+export async function scan(env, now) {
+  const posts = await graph(env, `${env.IG_USER_ID}/media?fields=id,caption,username&limit=10`);
+  for (const media of posts.data || []) {
+    const rule = RULES.find((r) => mentions(media.caption, r.keyword));
+    if (rule) await scanPost(env, media, rule, now);
+  }
+}
+
+const setStatus = (env, id, status, error = null) =>
+  env.DB.prepare("UPDATE comments SET status = ?, last_error = coalesce(?, last_error) WHERE id = ?")
+    .bind(status, error, id).run();
+
+async function handle(env, row) {
+  const rule = RULES.find((r) => r.keyword === row.rule);
+  if (!rule) return setStatus(env, row.id, "done", "rule removed");
+
+  let status = row.status;
+  if (status === "new" && env.DM_VIA !== "suite") {
+    try {
+      await graph(env, `${env.IG_USER_ID}/messages`, {
+        recipient: { comment_id: row.id },
+        message: { text: rule.dm },
+      });
+      status = "dm_ok";
+    } catch (e) {
+      if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;
+      status = "dm_failed";
+      await setStatus(env, row.id, status, e.message);
+    }
+    if (status === "dm_ok") await setStatus(env, row.id, status);
+  }
+
+  const message =
+    status === "dm_failed" ? rule.failedReply
+    : status === "new" ? rule.suiteReply
+    : rule.replies[Number(row.id.slice(-4)) % rule.replies.length || 0];
+  try {
+    await graph(env, `${row.id}/replies`, { message });
+  } catch (e) {
+    // The comment may be deleted or hidden; the DM is what matters.
+    if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;
+    return setStatus(env, row.id, "done", e.message);
+  }
+  return setStatus(env, row.id, "done");
+}
+
+export async function send(env, now) {
+  await env.DB.prepare("UPDATE comments SET status = 'expired' WHERE status = 'new' AND created < ?")
+    .bind(now - REPLY_WINDOW).run();
+  // Claiming moves next_try ahead (2, 4, 8... up to 64 minutes), so overlapping runs never take
+  // the same comment and a failing one cannot block the others.
+  const { results } = await env.DB.prepare(
+    `UPDATE comments SET attempts = attempts + 1, next_try = ?1 + 60000 * (2 << min(attempts, 5))
+     WHERE id IN (SELECT id FROM comments WHERE status IN ('new', 'dm_ok', 'dm_failed') AND next_try <= ?1
+                  ORDER BY attempts, created LIMIT ${PER_RUN})
+     RETURNING id, rule, status, attempts`,
+  ).bind(now).all();
+  let stop = null;
+  for (const row of results) {
+    if (stop) {
+      // Not tried, so hand it back.
+      await env.DB.prepare("UPDATE comments SET attempts = attempts - 1, next_try = 0 WHERE id = ?").bind(row.id).run();
+      continue;
+    }
+    try {
+      await handle(env, row);
+    } catch (e) {
+      await env.DB.prepare("UPDATE comments SET last_error = ? WHERE id = ?").bind(e.message, row.id).run();
+      console.error(`comment ${row.id}: ${e.message}`);
+      if (!(e instanceof GraphError) || e.temporary) stop = e;
+    }
+  }
+}
+
+export default {
+  async scheduled(event, env) {
+    if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
+    const now = Date.now();
+    try {
+      await scan(env, now);
+    } catch (e) {
+      console.error(`scan: ${e.message}`); // comments already collected can still be answered
+    }
+    if (env.LIVE === "true") await send(env, now);
+  },
+};

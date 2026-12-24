@@ -1,0 +1,151 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { DatabaseSync } from "node:sqlite";
+import { beforeEach, test } from "node:test";
+import bot, { scan, send } from "../src/index.js";
+import { mentions } from "../src/rules.js";
+
+const MIN = 60_000;
+const NOW = Date.now();
+let env, db, comments, calls, fail;
+
+function d1(sqlite) {
+  const prepare = (sql) => {
+    const stmt = sqlite.prepare(sql);
+    let args = [];
+    return {
+      bind(...a) { args = a; return this; },
+      first: async () => stmt.get(...args) ?? null,
+      all: async () => ({ results: stmt.all(...args) }),
+      run: async () => stmt.run(...args),
+    };
+  };
+  return { prepare, batch: async (list) => { for (const s of list) await s.run(); } };
+}
+
+const comment = (id, text, username = `user${id}`, at = NOW - MIN) => ({
+  id: String(id), text, username, from: { id: `p-${username}`, username },
+  timestamp: new Date(at).toISOString().replace(/\.\d+Z/, "+0000"),
+});
+const rows = () => db.prepare("SELECT id, status, attempts FROM comments ORDER BY id").all().map((r) => ({ ...r }));
+const sent = (kind) => calls.filter((c) => c.path.endsWith(kind));
+
+beforeEach(() => {
+  db = new DatabaseSync(":memory:");
+  db.exec(readFileSync(new URL("../schema.sql", import.meta.url), "utf8"));
+  env = { DB: d1(db), IG_USER_ID: "1784", IG_ACCESS_TOKEN: "t", LIVE: "true", DM_VIA: "api" };
+  comments = [];
+  calls = [];
+  fail = () => null;
+  globalThis.fetch = async (url, init) => {
+    const u = new URL(url);
+    const path = u.pathname.slice(1);
+    const reply = (status, body) => new Response(JSON.stringify(body), { status });
+    if (init.method === "POST") {
+      const body = JSON.parse(init.body);
+      const error = fail(path, body);
+      if (error) return reply(400, { error });
+      calls.push({ path, body });
+      return reply(200, { id: "x" });
+    }
+    if (path === "1784/media") {
+      return reply(200, { data: [
+        { id: "reel", caption: "Comment karo HOLDPAD", username: "tech" },
+        { id: "other", caption: "Something else", username: "tech" },
+      ] });
+    }
+    assert.equal(path, "reel/comments"); // posts without the keyword are never read
+    const start = Number(u.searchParams.get("after") || 0);
+    const next = start + 50 < comments.length;
+    calls.push({ path, page: start });
+    return reply(200, {
+      data: comments.slice(start, start + 50),
+      paging: { cursors: { after: String(start + 50) }, ...(next && { next: "https://x" }) },
+    });
+  };
+});
+
+test("keyword matching", () => {
+  for (const t of ["holdpad", "HoldPad", "hold pad", "HOLD-PAD!!", "bhai holdpad bhejo 🙏"]) assert.ok(mentions(t, "holdpad"), t);
+  for (const t of ["", undefined, "nice", "hold", "trackpad"]) assert.ok(!mentions(t, "holdpad"), String(t));
+});
+
+test("DMs the link, then replies, once per person", async () => {
+  comments = [comment(3, "holdpad", "asha"), comment(2, "nice video"), comment(1, "Hold pad!", "asha")];
+  await bot.scheduled({}, env);
+  await bot.scheduled({}, env);
+  const posts = calls.filter((c) => c.body);
+  assert.deepEqual(posts.map((c) => c.path), ["1784/messages", "3/replies"]);
+  assert.deepEqual(posts[0].body.recipient, { comment_id: "3" });
+  assert.match(posts[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad/);
+  assert.match(posts[1].body.message, /DM/);
+});
+
+test("ignores the account's own comments and comments past the window", async () => {
+  comments = [comment(1, "comment holdpad", "tech"), comment(2, "holdpad", "old", NOW - 8 * 24 * 60 * MIN)];
+  await scan(env, NOW);
+  assert.deepEqual(rows(), []);
+});
+
+test("sends nothing until LIVE is true", async () => {
+  env.LIVE = "false";
+  comments = [comment(1, "holdpad")];
+  await bot.scheduled({}, env);
+  assert.equal(calls.filter((c) => c.body).length, 0);
+  assert.equal(rows()[0].status, "new");
+});
+
+test("a permission or rate problem stops the run and retries later", async () => {
+  comments = [comment(1, "holdpad"), comment(2, "holdpad")];
+  await scan(env, NOW);
+  fail = () => ({ code: 190, message: "expired" });
+  await send(env, NOW);
+  assert.equal(sent("/replies").length, 0);
+  assert.deepEqual(rows().map((r) => r.attempts).sort(), [0, 1]);
+  fail = () => null;
+  await send(env, NOW + 3 * MIN);
+  assert.equal(sent("/messages").length, 2);
+  assert.ok(rows().every((r) => r.status === "done"));
+});
+
+test("a DM refused for one person ends with the link in the public reply", async () => {
+  comments = [comment(1, "holdpad"), comment(2, "holdpad")];
+  await scan(env, NOW);
+  fail = (path, body) => body.recipient?.comment_id === "1" && { code: 100, message: "cannot message" };
+  for (let i = 0; i < 4; i++) await send(env, NOW + i * 70 * MIN);
+  const reply = sent("1/replies");
+  assert.equal(reply.length, 1);
+  assert.match(reply[0].body.message, /github\.com/);
+  assert.equal(sent("2/replies").length, 1);
+});
+
+test("a failed public reply never sends the DM twice", async () => {
+  comments = [comment(1, "holdpad")];
+  await scan(env, NOW);
+  fail = (path) => path.endsWith("/replies") && { code: 2, message: "try again" };
+  await send(env, NOW);
+  assert.equal(rows()[0].status, "dm_ok");
+  fail = () => null;
+  await send(env, NOW + 70 * MIN);
+  assert.equal(sent("/messages").length, 1);
+  assert.equal(sent("/replies").length, 1);
+});
+
+test("a rush of comments is fully collected and sent under the hourly limit", async () => {
+  comments = Array.from({ length: 130 }, (_, i) => comment(1000 - i, "holdpad", `u${i}`, NOW - i * 1000));
+  await scan(env, NOW);
+  assert.equal(rows().length, 130);
+  for (let i = 0; i < 11; i++) await send(env, NOW + i * MIN);
+  assert.equal(sent("/messages").length, 130);
+  calls = [];
+  await scan(env, NOW + 60 * MIN);
+  assert.ok(sent("/comments").length <= 3);
+});
+
+test("Business Suite mode only writes the public reply", async () => {
+  env.DM_VIA = "suite";
+  comments = [comment(1, "holdpad")];
+  await bot.scheduled({}, env);
+  assert.equal(sent("/messages").length, 0);
+  assert.match(sent("/replies")[0].body.message, /aa raha hai/);
+});
