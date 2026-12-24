@@ -8,29 +8,33 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 100
+    timeout-minutes: 5
     env:
       CF: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/d1/database
       CFT: ${{ secrets.CF_DEPLOY_TOKEN }}
       TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
       IG: "17841470557476620"
     steps:
-      - name: Wait for a DM reply (prints counts, flags and errors only; the log is public)
+      - name: Try each way to read a reply (prints counts, flags and errors only; the log is public)
         run: |
-          g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
+          H=https://graph.facebook.com
+          g() { curl -gs -H "Authorization: Bearer $TOKEN" "$1"; }
+          err='if .error then {code: .error.code, sub: .error.error_subcode, message: .error.message[0:200]}'
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
-          LAST=""
-          for i in $(seq 180); do
-            OUT=""
-            for p in $(curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d '{"sql":"SELECT person FROM comments ORDER BY created DESC LIMIT 5"}' "$CF/$DB/query" | jq -r '.result[0].results[].person'); do
-              echo "::add-mask::$p"
-              OUT="$OUT $(g "$p?fields=is_user_follow_business" | jq -c 'if .error then {code: .error.code, message: .error.message[0:120]} else {follows: .is_user_follow_business} end')"
-              OUT="$OUT $(g "$IG/conversations?platform=instagram&user_id=$p&fields=id" | jq -c 'if .error then {code: .error.code} else {thread: (.data | length)} end')"
+          q() { curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d "{\"sql\":\"$1\"}" "$CF/$DB/query"; }
+          echo "counts $(q 'SELECT status, count(*) n, max(last_error) e FROM comments GROUP BY status' | jq -c '.result[0].results')"
+          echo "token $(g "$H/debug_token?input_token=$TOKEN" | jq -c "$err else (.data | {type, scopes, granular: [.granular_scopes[]? | {scope, targets: (.target_ids | length)}]}) end")"
+          echo "pages $(g "$H/me/accounts?fields=id,instagram_business_account{id}" | jq -c "$err else {pages: (.data | length), with_ig: ([.data[] | select(.instagram_business_account)] | length)} end")"
+          echo "account $(g "$H/$IG?fields=id,username" | jq -c "$err else {ok: true} end")"
+          for v in "" /v26.0 /v25.0 /v22.0; do
+            echo "conversations$v $(g "$H$v/$IG/conversations?platform=instagram&fields=id,updated_time,participants" | jq -c "$err else {threads: (.data | length)} end")"
+            echo "conversations-plain$v $(g "$H$v/$IG/conversations" | jq -c "$err else {threads: (.data | length)} end")"
+            n=0
+            for p in $(q 'SELECT person FROM comments ORDER BY created' | jq -r '.result[0].results[].person'); do
+              n=$((n+1)); echo "::add-mask::$p"
+              echo "person$n$v $(g "$H$v/$p?fields=is_user_follow_business" | jq -c "$err else {follows: .is_user_follow_business} end")"
+              echo "person$n-username$v $(g "$H$v/$p?fields=username" | jq -c "$err else {ok: true} end")"
             done
-            OUT="$OUT $(g "$IG/conversations?platform=instagram&fields=messages.limit(5){from}" | jq -c --arg ig "$IG" 'if .error then {code: .error.code} else {threads: [.data[] | [.messages.data[]? | .from.id != $ig]]} end')"
-            [ "$OUT" != "$LAST" ] && echo "$(date -u +%H:%M:%S) $OUT"
-            LAST="$OUT"
-            case "$OUT" in *'"follows"'*) echo "follow flag readable"; exit 0;; esac
-            sleep 30
           done
-          echo "no readable reply in 90 minutes"
+          echo "subscribed $(g "$H/$IG/subscribed_apps" | jq -c "$err else {apps: (.data | length), fields: [.data[]?.subscribed_fields]} end")"
+          echo "instagram-host $(g "https://graph.instagram.com/v26.0/me?fields=id" | jq -c "$err else {ok: true} end")"
