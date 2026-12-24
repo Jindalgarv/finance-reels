@@ -27,3 +27,11 @@ Judge reels only after 2 full days of data.
   Testing for 24 Dec: investing-basics + story hook (1% fee gap, two friends, bar chart; repeats the compounding format) and
   insurance + curiosity hook (30-day free look; first insurance reel, first curiosity hook). All 7 hook styles are then live or queued.
   Source note: policyholder.gov.in still shows the old 15-day free look; PIB (23 Apr 2026) confirms 30 days.
+- 2026-12-24: 8 reels live, about 110 views each, 1 follower, so still hints only. Judged at 2+ days (avg watch / skip): compounding 10 years early
+  (investing, story, chart) 6.8 s / 76%; 50/30/20 (budgeting, number, chart) 5.5 s / 77.5%; UPI PIN (scams, myth, no chart) 3.2 s / 73.3%. Saves and shares equal (1 each).
+  Early, not judged: credit card minimum due (shock, rupee gap in the title) 6.1 s with the lowest skip (65.4%) and the most saves (2); DICGC question 5.2 s;
+  1% fee gap (story) 3.9 s; belated ITR (tax, mistake) 3.0 s, 89% skip.
+  Pattern holds so far: a rupee gap in the first line plus a chart beats a rule or deadline. When covering a rule, open with the rupee loss, not the rule.
+  Testing for 25 Dec: money-psychology + question hook (sale discount vs 30-day lowest price; timely, rule starts 1 Jan 2027, first in this category) and
+  credit + shock hook (flat vs reducing loan rate, two friends, repeats the rupee-gap format). Both open with a rupee figure.
+  Source note: PIB PRID 2308759 covers the e-commerce rule; RBI KFS circular Id=12663 covers APR.

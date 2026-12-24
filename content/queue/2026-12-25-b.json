@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-25-b",
+  "topic": "Flat rate vs reducing balance loan interest",
+  "category": "credit",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Same 10%, alag interest",
+  "scenes": [
+    {
+      "voiceover": "Do dost, same loan, same das percent rate. Phir bhi ek ne lagbhag chaudah hazaar rupaye zyada interest diya. Kaise?",
+      "voiceover_deva": "दो दोस्त, सेम लोन, सेम दस परसेंट रेट. फिर भी एक ने लगभग चौदह हज़ार रुपये ज़्यादा इंटरेस्ट दिया. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "Same 10% loan, ₹14,000 zyada?"
+      }
+    },
+    {
+      "voiceover": "Amit aur Neha, dono ne ek lakh ka loan liya, teen saal ke liye. Amit ka das percent tha flat rate. Neha ka das percent tha reducing rate.",
+      "voiceover_deva": "अमित और नेहा, दोनों ने एक लाख का लोन लिया, तीन साल के लिए. अमित का दस परसेंट था फ़्लैट रेट. नेहा का दस परसेंट था रिड्यूसिंग रेट.",
+      "onscreen": "Flat rate vs reducing rate",
+      "visual": {
+        "type": "image",
+        "prompt": "two young Indian friends, a man and a woman, comparing loan papers at a tea stall"
+      }
+    },
+    {
+      "voiceover": "Flat matlab, interest hamesha poore ek lakh par. Chahe aap aadha loan chuka do. Reducing matlab, interest sirf us paise par, jo abhi baaki hai.",
+      "voiceover_deva": "फ़्लैट मतलब, इंटरेस्ट हमेशा पूरे एक लाख पर. चाहे आप आधा लोन चुका दो. रिड्यूसिंग मतलब, इंटरेस्ट सिर्फ़ उस पैसे पर, जो अभी बाक़ी है.",
+      "onscreen": "Reducing = sirf baaki paise par",
+      "visual": {
+        "type": "image",
+        "prompt": "two stacks of coins on a table, one tall and unchanged, the other shrinking step by step"
+      }
+    },
+    {
+      "voiceover": "Result dekho. Amit ka interest, tees hazaar. Neha ka, lagbhag solah hazaar. Amit ka das percent flat, asal mein lagbhag athaarah percent reducing ke barabar hai.",
+      "voiceover_deva": "रिज़ल्ट देखो. अमित का इंटरेस्ट, तीस हज़ार. नेहा का, लगभग सोलह हज़ार. अमित का दस परसेंट फ़्लैट, असल में लगभग अठारह परसेंट रिड्यूसिंग के बराबर है.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹1 lakh, 3 saal, 10%: kul interest",
+          "labels": [
+            "Amit (flat)",
+            "Neha (reducing)"
+          ],
+          "values": [
+            30000,
+            16162
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 0
+        }
+      }
+    },
+    {
+      "voiceover": "Toh loan lene se pehle Key Facts Statement dekho. RBI ke rule se, bank ya NBFC ko retail loan mein yeh pehle dena hota hai. Usme APR dhoondo, yaani charges mila kar saal ka asli kharcha.",
+      "voiceover_deva": "तो लोन लेने से पहले की फ़ैक्ट्स स्टेटमेंट देखो. आर बी आई के रूल से, बैंक या एन बी एफ़ सी को रिटेल लोन में यह पहले देना होता है. उसमें ए पी आर ढूंढो, यानी चार्जेस मिला कर साल का असली ख़र्चा.",
+      "onscreen": "Key Facts Statement mein APR dekho",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman carefully reading a loan document with a magnifying glass at a bank desk"
+      }
+    },
+    {
+      "voiceover": "Bas ek sawaal yaad rakho. Yeh rate flat hai ya reducing? Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "बस एक सवाल याद रखो. यह रेट फ़्लैट है या रिड्यूसिंग? ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Poocho: flat ya reducing?",
+      "visual": {
+        "type": "image",
+        "prompt": "confident young Indian man asking a question to a loan officer across a desk, friendly mood"
+      }
+    }
+  ],
+  "caption": "Example: ₹1 lakh, 3 saal, 10%. Flat mein interest ₹30,000, reducing mein lagbhag ₹16,162 (fees alag). Do loan compare karne ho toh APR se karo. Loan lene se pehle ke liye save karo!",
+  "hashtags": [
+    "#loan",
+    "#personalloan",
+    "#emi",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Flat rate: total interest = loan amount x flat rate x years, charged on the full principal for the whole tenure; reducing balance charges interest only on the remaining balance",
+      "source": "https://www.idfcfirst.bank.in/finfirst-blogs/personal-loan/what-is-flat-interest-rate",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "A flat rate loan's effective rate is higher than the quoted rate",
+      "source": "https://www.kotak.bank.in/en/stories-in-focus/loans/personal-loan/flat-rate-vs-reducing-balance-method-learn-how-bank-loans-work.html",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "Computed in Python: ₹1,00,000, 36 months, 10%: flat interest ₹30,000 (EMI ₹3,611); reducing interest ₹16,162 (EMI ₹3,227); gap ₹13,838; 10% flat equals about 17.9% reducing",
+      "source": "https://www.idfcfirst.bank.in/finfirst-blogs/personal-loan/what-is-flat-interest-rate",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "Banks and NBFCs must give a Key Facts Statement to prospective borrowers of retail and MSME term loans before the loan contract is executed; it includes the APR computation sheet",
+      "source": "https://www.rbi.org.in/Scripts/FS_Notification.aspx?Id=12663",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "APR is the annual cost of credit to the borrower, including the interest rate and all other charges (definition also in the RBI Commercial Banks Responsible Business Conduct Directions, 2025, updated 1 October 2026)",
+      "source": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13140",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-24"
+}

@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-25-a",
+  "topic": "Fake-looking sale discounts and the 30-day prior price rule from 1 January 2027",
+  "category": "money-psychology",
+  "hook_style": "question",
+  "language": "hinglish",
+  "title": "50% off, sach mein?",
+  "scenes": [
+    {
+      "voiceover": "Sale mein pachaas percent off dekha, aur turant khareed liya. Par bachat asli mein kitni hui? Shayad sirf do sau rupaye.",
+      "voiceover_deva": "सेल में पचास परसेंट ऑफ़ देखा, और तुरंत ख़रीद लिया. पर बचत असली में कितनी हुई? शायद सिर्फ़ दो सौ रुपये.",
+      "visual": {
+        "type": "title",
+        "text": "50% off, bachat sirf ₹200?"
+      }
+    },
+    {
+      "voiceover": "Socho Neha ko headphones pasand aaye. Purana price kata hua, chaar hazaar. Sale price, do hazaar. Dimaag bola, wah, aadha price!",
+      "voiceover_deva": "सोचो नेहा को हेडफ़ोन पसंद आए. पुराना प्राइस कटा हुआ, चार हज़ार. सेल प्राइस, दो हज़ार. दिमाग़ बोला, वाह, आधा प्राइस!",
+      "onscreen": "Kata hua price: ₹4,000",
+      "visual": {
+        "type": "image",
+        "prompt": "excited young Indian woman looking at headphones on her phone screen while sitting on a sofa, evening light"
+      }
+    },
+    {
+      "voiceover": "Par pichhle mahine wahi headphones baais sau mein mil rahe the. Matlab asli bachat do hazaar nahi, sirf do sau. Lagbhag nau percent.",
+      "voiceover_deva": "पर पिछले महीने वही हेडफ़ोन बाईस सौ में मिल रहे थे. मतलब असली बचत दो हज़ार नहीं, सिर्फ़ दो सौ. लगभग नौ परसेंट.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Example: headphones ka price",
+          "labels": [
+            "Kata hua price",
+            "Pichhle mahine",
+            "Sale price"
+          ],
+          "values": [
+            4000,
+            2200,
+            2000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Isse anchoring kehte hain. Pehla bada number dikha, toh doosra number apne aap sasta lagta hai.",
+      "voiceover_deva": "इसे एंकरिंग कहते हैं. पहला बड़ा नंबर दिखा, तो दूसरा नंबर अपने आप सस्ता लगता है.",
+      "onscreen": "Bada number = dimaag ka trap",
+      "visual": {
+        "type": "image",
+        "prompt": "a giant price tag casting a shadow over a tiny price tag in a colourful Indian shop, no text"
+      }
+    },
+    {
+      "voiceover": "Achhi khabar. Ek January do hazaar sattaais se online shopping ka naya rule aa raha hai. Discount dikhaya, toh pichhle tees din ka sabse kam price bhi dikhana hoga.",
+      "voiceover_deva": "अच्छी ख़बर. एक जनवरी दो हज़ार सत्ताईस से ऑनलाइन शॉपिंग का नया रूल आ रहा है. डिस्काउंट दिखाया, तो पिछले तीस दिन का सबसे कम प्राइस भी दिखाना होगा.",
+      "onscreen": "1 Jan 2027: 30 din ka lowest price",
+      "visual": {
+        "type": "image",
+        "prompt": "a wall calendar beside a laptop and a delivery box on a wooden desk, bright morning light"
+      }
+    },
+    {
+      "voiceover": "Toh percent off mat dekho. Do sawaal poocho. Tees din pehle price kya tha? Aur sale na hoti, toh kya main yeh khareedta? Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो परसेंट ऑफ़ मत देखो. दो सवाल पूछो. तीस दिन पहले प्राइस क्या था? और सेल ना होती, तो क्या मैं यह ख़रीदता? ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "% off nahi, purana price dekho",
+      "visual": {
+        "type": "image",
+        "prompt": "calm young Indian man closing his laptop and putting his wallet back in his pocket, cosy room"
+      }
+    }
+  ],
+  "caption": "Example: ₹4,000 kata hua price, pichhle mahine ₹2,200, sale mein ₹2,000. Asli bachat ₹200. Agli sale se pehle wishlist ke price ka screenshot le lo. Aapne kabhi sirf discount dekh kar kuch khareeda hai?",
+  "hashtags": [
+    "#moneytips",
+    "#onlineshopping",
+    "#saletrap",
+    "#moneypsychology",
+    "#financeindia",
+    "#smartshopping",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Consumer Protection (E-Commerce) (Amendment) Rules, 2026 come into force on 1 January 2027; when a price reduction is announced, both the reduced price and the prior price must be displayed; prior price = lowest price offered in the 30 days before the announcement",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759&reg=48&lang=2",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "The prior price rule (Rule 4(13)) covers both e-commerce entities and sellers on their platforms",
+      "source": "https://www.azbpartners.com/bank/rethinking-e-commerce-compliance-key-changes-under-the-consumer-protection-e-commerce-amendment-rules-2026/",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "claim": "Hypothetical example computed in Python: ₹4,000 to ₹2,000 = 50% off; ₹2,200 to ₹2,000 = ₹200, about 9.1%",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308759&reg=48&lang=2",
+      "checked_on": "2026-12-24"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-24"
+}
