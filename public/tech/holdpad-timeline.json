@@ -1,0 +1,695 @@
+{
+ "total": 41.043,
+ "scenes": [
+  {
+   "key": "hook",
+   "start": 0.05,
+   "voiceEnd": 3.613,
+   "end": 3.713,
+   "words": [
+    {
+     "text": "Apne",
+     "start": 0.05,
+     "end": 0.284
+    },
+    {
+     "text": "MacBook",
+     "start": 0.305,
+     "end": 0.657
+    },
+    {
+     "text": "ka",
+     "start": 0.687,
+     "end": 0.843
+    },
+    {
+     "text": "trackpad,",
+     "start": 0.857,
+     "end": 1.443
+    },
+    {
+     "text": "aaj",
+     "start": 1.494,
+     "end": 1.689
+    },
+    {
+     "text": "tak",
+     "start": 1.706,
+     "end": 1.902
+    },
+    {
+     "text": "aise",
+     "start": 1.919,
+     "end": 2.153
+    },
+    {
+     "text": "use",
+     "start": 2.174,
+     "end": 2.369
+    },
+    {
+     "text": "nahi",
+     "start": 2.386,
+     "end": 2.62
+    },
+    {
+     "text": "kiya",
+     "start": 2.641,
+     "end": 2.875
+    },
+    {
+     "text": "hoga!",
+     "start": 2.896,
+     "end": 3.326
+    }
+   ]
+  },
+  {
+   "key": "hold",
+   "start": 3.713,
+   "voiceEnd": 7.805,
+   "end": 8.155,
+   "words": [
+    {
+     "text": "Bas",
+     "start": 3.713,
+     "end": 3.897
+    },
+    {
+     "text": "right",
+     "start": 3.913,
+     "end": 4.171
+    },
+    {
+     "text": "Option",
+     "start": 4.193,
+     "end": 4.488
+    },
+    {
+     "text": "key",
+     "start": 4.513,
+     "end": 4.697
+    },
+    {
+     "text": "dabaake",
+     "start": 4.713,
+     "end": 5.045
+    },
+    {
+     "text": "rakho,",
+     "start": 5.074,
+     "end": 5.515
+    },
+    {
+     "text": "aur",
+     "start": 5.554,
+     "end": 5.738
+    },
+    {
+     "text": "trackpad",
+     "start": 5.754,
+     "end": 6.122
+    },
+    {
+     "text": "ban",
+     "start": 6.154,
+     "end": 6.338
+    },
+    {
+     "text": "jaata",
+     "start": 6.354,
+     "end": 6.612
+    },
+    {
+     "text": "hai",
+     "start": 6.634,
+     "end": 6.818
+    },
+    {
+     "text": "control",
+     "start": 6.834,
+     "end": 7.166
+    },
+    {
+     "text": "pad.",
+     "start": 7.194,
+     "end": 7.563
+    }
+   ]
+  },
+  {
+   "key": "volume",
+   "start": 8.155,
+   "voiceEnd": 10.619,
+   "end": 11.719,
+   "words": [
+    {
+     "text": "Right",
+     "start": 8.155,
+     "end": 8.381
+    },
+    {
+     "text": "side",
+     "start": 8.401,
+     "end": 8.595
+    },
+    {
+     "text": "pe",
+     "start": 8.612,
+     "end": 8.741
+    },
+    {
+     "text": "finger",
+     "start": 8.752,
+     "end": 9.011
+    },
+    {
+     "text": "slide",
+     "start": 9.033,
+     "end": 9.26
+    },
+    {
+     "text": "karo,",
+     "start": 9.279,
+     "end": 9.635
+    },
+    {
+     "text": "volume",
+     "start": 9.666,
+     "end": 9.924
+    },
+    {
+     "text": "control.",
+     "start": 9.947,
+     "end": 10.399
+    }
+   ]
+  },
+  {
+   "key": "brightness",
+   "start": 11.719,
+   "voiceEnd": 14.045,
+   "end": 14.845,
+   "words": [
+    {
+     "text": "Left",
+     "start": 11.719,
+     "end": 11.933
+    },
+    {
+     "text": "side",
+     "start": 11.952,
+     "end": 12.166
+    },
+    {
+     "text": "pe",
+     "start": 12.184,
+     "end": 12.327
+    },
+    {
+     "text": "slide",
+     "start": 12.339,
+     "end": 12.589
+    },
+    {
+     "text": "karo,",
+     "start": 12.611,
+     "end": 13.003
+    },
+    {
+     "text": "brightness",
+     "start": 13.037,
+     "end": 13.465
+    },
+    {
+     "text": "control.",
+     "start": 13.502,
+     "end": 14.001
+    }
+   ]
+  },
+  {
+   "key": "media",
+   "start": 14.845,
+   "voiceEnd": 17.415,
+   "end": 17.915,
+   "words": [
+    {
+     "text": "Upar",
+     "start": 14.845,
+     "end": 15.057
+    },
+    {
+     "text": "tap",
+     "start": 15.075,
+     "end": 15.252
+    },
+    {
+     "text": "karo,",
+     "start": 15.267,
+     "end": 15.655
+    },
+    {
+     "text": "gaana",
+     "start": 15.689,
+     "end": 15.936
+    },
+    {
+     "text": "pause,",
+     "start": 15.958,
+     "end": 16.381
+    },
+    {
+     "text": "play,",
+     "start": 16.418,
+     "end": 16.806
+    },
+    {
+     "text": "ya",
+     "start": 16.84,
+     "end": 16.981
+    },
+    {
+     "text": "next.",
+     "start": 16.993,
+     "end": 17.382
+    }
+   ]
+  },
+  {
+   "key": "circle",
+   "start": 17.915,
+   "voiceEnd": 21.077,
+   "end": 22.077,
+   "words": [
+    {
+     "text": "Aur",
+     "start": 17.915,
+     "end": 18.075
+    },
+    {
+     "text": "ab",
+     "start": 18.089,
+     "end": 18.217
+    },
+    {
+     "text": "sabse",
+     "start": 18.228,
+     "end": 18.451
+    },
+    {
+     "text": "mast",
+     "start": 18.471,
+     "end": 18.663
+    },
+    {
+     "text": "cheez!",
+     "start": 18.679,
+     "end": 19.063
+    },
+    {
+     "text": "Beech",
+     "start": 19.096,
+     "end": 19.32
+    },
+    {
+     "text": "mein",
+     "start": 19.339,
+     "end": 19.531
+    },
+    {
+     "text": "circle",
+     "start": 19.548,
+     "end": 19.804
+    },
+    {
+     "text": "banao,",
+     "start": 19.826,
+     "end": 20.209
+    },
+    {
+     "text": "screenshot",
+     "start": 20.243,
+     "end": 20.626
+    },
+    {
+     "text": "ready.",
+     "start": 20.66,
+     "end": 21.043
+    }
+   ]
+  },
+  {
+   "key": "undo",
+   "start": 22.077,
+   "voiceEnd": 24.229,
+   "end": 24.929,
+   "words": [
+    {
+     "text": "Kuch",
+     "start": 22.077,
+     "end": 22.257
+    },
+    {
+     "text": "galti",
+     "start": 22.273,
+     "end": 22.483
+    },
+    {
+     "text": "se",
+     "start": 22.501,
+     "end": 22.621
+    },
+    {
+     "text": "delete",
+     "start": 22.631,
+     "end": 22.871
+    },
+    {
+     "text": "ho",
+     "start": 22.892,
+     "end": 23.012
+    },
+    {
+     "text": "gaya?",
+     "start": 23.023,
+     "end": 23.353
+    },
+    {
+     "text": "Z",
+     "start": 23.382,
+     "end": 23.472
+    },
+    {
+     "text": "banao,",
+     "start": 23.479,
+     "end": 23.839
+    },
+    {
+     "text": "undo!",
+     "start": 23.871,
+     "end": 24.201
+    }
+   ]
+  },
+  {
+   "key": "custom",
+   "start": 24.929,
+   "voiceEnd": 28.324,
+   "end": 29.224,
+   "words": [
+    {
+     "text": "Apni",
+     "start": 24.929,
+     "end": 25.124
+    },
+    {
+     "text": "khud",
+     "start": 25.141,
+     "end": 25.336
+    },
+    {
+     "text": "ki",
+     "start": 25.353,
+     "end": 25.483
+    },
+    {
+     "text": "shape",
+     "start": 25.495,
+     "end": 25.722
+    },
+    {
+     "text": "bhi",
+     "start": 25.742,
+     "end": 25.905
+    },
+    {
+     "text": "sikha",
+     "start": 25.919,
+     "end": 26.147
+    },
+    {
+     "text": "sakte",
+     "start": 26.166,
+     "end": 26.394
+    },
+    {
+     "text": "ho.",
+     "start": 26.414,
+     "end": 26.707
+    },
+    {
+     "text": "N",
+     "start": 26.732,
+     "end": 26.83
+    },
+    {
+     "text": "banao,",
+     "start": 26.838,
+     "end": 27.229
+    },
+    {
+     "text": "aur",
+     "start": 27.262,
+     "end": 27.425
+    },
+    {
+     "text": "Notes",
+     "start": 27.439,
+     "end": 27.667
+    },
+    {
+     "text": "khul",
+     "start": 27.687,
+     "end": 27.882
+    },
+    {
+     "text": "jaaye.",
+     "start": 27.899,
+     "end": 28.289
+    }
+   ]
+  },
+  {
+   "key": "release",
+   "start": 29.224,
+   "voiceEnd": 31.455,
+   "end": 31.805,
+   "words": [
+    {
+     "text": "Key",
+     "start": 29.224,
+     "end": 29.418
+    },
+    {
+     "text": "chhodo,",
+     "start": 29.435,
+     "end": 29.938
+    },
+    {
+     "text": "aur",
+     "start": 29.982,
+     "end": 30.176
+    },
+    {
+     "text": "trackpad",
+     "start": 30.192,
+     "end": 30.58
+    },
+    {
+     "text": "wapas",
+     "start": 30.613,
+     "end": 30.885
+    },
+    {
+     "text": "normal.",
+     "start": 30.908,
+     "end": 31.412
+    }
+   ]
+  },
+  {
+   "key": "about",
+   "start": 31.805,
+   "voiceEnd": 35.141,
+   "end": 35.591,
+   "words": [
+    {
+     "text": "Iska",
+     "start": 31.805,
+     "end": 31.999
+    },
+    {
+     "text": "naam",
+     "start": 32.016,
+     "end": 32.209
+    },
+    {
+     "text": "hai",
+     "start": 32.226,
+     "end": 32.388
+    },
+    {
+     "text": "HoldPad.",
+     "start": 32.402,
+     "end": 32.854
+    },
+    {
+     "text": "Maine",
+     "start": 32.893,
+     "end": 33.12
+    },
+    {
+     "text": "khud",
+     "start": 33.139,
+     "end": 33.333
+    },
+    {
+     "text": "banaya",
+     "start": 33.35,
+     "end": 33.608
+    },
+    {
+     "text": "hai,",
+     "start": 33.631,
+     "end": 33.954
+    },
+    {
+     "text": "aur",
+     "start": 33.982,
+     "end": 34.143
+    },
+    {
+     "text": "ye",
+     "start": 34.158,
+     "end": 34.287
+    },
+    {
+     "text": "bilkul",
+     "start": 34.298,
+     "end": 34.556
+    },
+    {
+     "text": "free",
+     "start": 34.579,
+     "end": 34.773
+    },
+    {
+     "text": "hai.",
+     "start": 34.79,
+     "end": 35.113
+    }
+   ]
+  },
+  {
+   "key": "cta",
+   "start": 35.591,
+   "voiceEnd": 39.143,
+   "end": 41.043,
+   "words": [
+    {
+     "text": "Agar",
+     "start": 35.591,
+     "end": 35.781
+    },
+    {
+     "text": "use",
+     "start": 35.798,
+     "end": 35.957
+    },
+    {
+     "text": "karna",
+     "start": 35.97,
+     "end": 36.192
+    },
+    {
+     "text": "hai,",
+     "start": 36.212,
+     "end": 36.529
+    },
+    {
+     "text": "toh",
+     "start": 36.557,
+     "end": 36.715
+    },
+    {
+     "text": "comment",
+     "start": 36.729,
+     "end": 37.015
+    },
+    {
+     "text": "karo",
+     "start": 37.039,
+     "end": 37.23
+    },
+    {
+     "text": "HoldPad,",
+     "start": 37.246,
+     "end": 37.69
+    },
+    {
+     "text": "aur",
+     "start": 37.729,
+     "end": 37.888
+    },
+    {
+     "text": "link",
+     "start": 37.901,
+     "end": 38.092
+    },
+    {
+     "text": "seedha",
+     "start": 38.108,
+     "end": 38.362
+    },
+    {
+     "text": "aapke",
+     "start": 38.384,
+     "end": 38.606
+    },
+    {
+     "text": "DM",
+     "start": 38.626,
+     "end": 38.753
+    },
+    {
+     "text": "mein!",
+     "start": 38.764,
+     "end": 39.113
+    }
+   ]
+  }
+ ],
+ "cues": {
+  "flash": 1.919,
+  "press": 4.193,
+  "padOn": 4.443,
+  "volLand": 8.652,
+  "volPeak": 10.919,
+  "volEnd": 11.619,
+  "briLand": 11.969,
+  "briLow": 12.711,
+  "briEnd": 14.395,
+  "pause": 16.058,
+  "play": 16.568,
+  "next": 17.143,
+  "circleStart": 19.096,
+  "circleEnd": 20.176,
+  "select": 20.476,
+  "shutter": 21.177,
+  "delete": 22.631,
+  "zStart": 23.282,
+  "zEnd": 23.879,
+  "restore": 23.999,
+  "nStart": 26.632,
+  "nEnd": 27.238,
+  "notes": 27.438,
+  "release": 29.585,
+  "about": 31.705,
+  "cta": 35.591,
+  "typeStart": 36.729,
+  "typeEnd": 37.629,
+  "send": 37.829,
+  "dm": 37.901
+ }
+}
