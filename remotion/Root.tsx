@@ -4,6 +4,8 @@ import {Reel} from './Reel';
 import {ReelProps} from './types';
 import {FPS, PAD_SEC} from './constants';
 import {HoldPad, HoldPadProps} from './HoldPad';
+import {HoldPadV2, V2Props} from './HoldPadV2';
+import holdpadV2 from '../public/tech/holdpad-v2.json';
 import holdpad from '../public/tech/holdpad-timeline.json';
 
 const sample: ReelProps = {
@@ -66,6 +68,15 @@ export const RemotionRoot: React.FC = () => (
     fps={60}
     durationInFrames={Math.floor(holdpad.total * 60)}
     defaultProps={holdpad as HoldPadProps}
+  />
+  <Composition
+    id="HoldPadV2"
+    component={HoldPadV2}
+    width={1080}
+    height={1920}
+    fps={30}
+    durationInFrames={Math.floor(holdpadV2.total * 30)}
+    defaultProps={holdpadV2 as unknown as V2Props}
   />
   <Composition
     id="Reel"
