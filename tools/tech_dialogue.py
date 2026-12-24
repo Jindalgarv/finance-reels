@@ -6,8 +6,10 @@ import json
 import os
 import sys
 import time
+import wave
 from pathlib import Path
 
+import numpy as np
 import requests
 from faster_whisper import WhisperModel
 
@@ -42,10 +44,13 @@ for n, pair in enumerate(sys.argv[3:]):
     if data[:4] == b"RIFF":
         wav.write_bytes(data)
     else:
-        import wave
         with wave.open(str(wav), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(24000); w.writeframes(data)
-    segs, _ = whisper.transcribe(str(wav), language="hi", word_timestamps=True, vad_filter=False,
+    with wave.open(str(wav)) as w:
+        rate = w.getframerate()
+        pcm = np.frombuffer(w.readframes(w.getnframes()), np.int16).reshape(-1, w.getnchannels())[:, 0] / 32768
+    audio = np.interp(np.arange(0, len(pcm) / rate, 1 / 16000), np.arange(len(pcm)) / rate, pcm).astype(np.float32)
+    segs, _ = whisper.transcribe(audio, language="hi", word_timestamps=True, vad_filter=False,
                                  initial_prompt=" ".join(l["deva"] for l in script["lines"])[:400])
     report[name] = {"model": model, "words": [[w.word.strip(), round(w.start, 2), round(w.end, 2)] for s in segs for w in s.words]}
 (out / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=1))

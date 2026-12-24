@@ -22,7 +22,8 @@ jobs:
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python tools/tech_dialogue.py "$(sed -n 1p triggers/tech-dialogue)" content/tech/voice-v2 $(sed -n 2p triggers/tech-dialogue)
-      - run: |
+      - if: always()
+        run: |
           git add content/tech/voice-v2
           git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Tech reel dialogue"
           git push -q
