@@ -1,7 +1,7 @@
-// Runs every minute: finds new comments with a keyword, sends the link by DM (Instagram's
+// Runs every minute: finds new comments with a keyword or only emoji, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
 // that was not sent.
-import { RULES, mentions } from "./rules.js";
+import { RULES, mentions, wordless } from "./rules.js";
 
 const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
@@ -42,7 +42,7 @@ async function scanPost(env, media, rule, now) {
     const res = await graph(env, `${media.id}/comments?fields=id,text,timestamp,username,from&limit=50${after}`);
     const comments = (res.data || []).map((c) => ({ ...c, at: Date.parse(c.timestamp) }));
     const inserts = comments
-      .filter((c) => mentions(c.text, rule.keyword) && now - c.at < REPLY_WINDOW)
+      .filter((c) => (mentions(c.text, rule.keyword) || wordless(c.text)) && now - c.at < REPLY_WINDOW)
       .filter((c) => (c.username || c.from?.username) !== media.username)
       .map((c) => env.DB
         .prepare("INSERT OR IGNORE INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)")
@@ -88,8 +88,8 @@ async function sendLink(env, commentId, rule) {
     });
   } catch (e) {
     if (!(e instanceof GraphError) || e.temporary) throw e;
-    console.warn(`link button refused: ${e.message}`);
     await post({ text: `${rule.dm}\n\n${rule.link}` });
+    return `sent as plain link, button refused: ${e.message}`;
   }
 }
 
@@ -98,16 +98,17 @@ async function handle(env, row) {
   if (!rule) return setStatus(env, row.id, "done", "rule removed");
 
   let status = row.status;
+  let note;
   if (status === "new" && env.DM_VIA !== "suite") {
     try {
-      await sendLink(env, row.id, rule);
+      note = await sendLink(env, row.id, rule);
       status = "dm_ok";
     } catch (e) {
       if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;
       status = "dm_failed";
       await setStatus(env, row.id, status, e.message);
     }
-    if (status === "dm_ok") await setStatus(env, row.id, status);
+    if (status === "dm_ok") await setStatus(env, row.id, status, note ?? null);
   }
 
   const message =

@@ -16,6 +16,6 @@ jobs:
         run: |
           g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
           M=18037307927683778
-          g "$M?fields=comments_count" | jq -c '{comments_count, error: .error.message}' | sed 's/^/total /'
-          g "$M/comments?fields=id,text,timestamp,username,from,media,like_count,hidden&limit=50" | jq -c '.error.message // (.data[] | {timestamp, own: (.username == "techin60sec.in"), keys: keys, length: ((.text // "") | length), has_letters: ((.text // "") | test("\\p{L}")), codepoints: (if ((.text // "") | test("\\p{L}")) then null else ((.text // "") | explode) end), keyword: ((.text // "") | ascii_downcase | gsub("[^a-z]"; "") | contains("holdpad"))})' | sed 's/^/comment /'
-          g "$M/comments?fields=id&limit=50&metadata=1" | jq -c '[.data[0].metadata.fields[]?.name]' | sed 's/^/fields /'
+          sleep 170 # let the new version deploy and run
+          g "$M?fields=comments_count" | jq -c '.comments_count' | sed 's/^/total /'
+          g "$M/comments?fields=id,text,username,replies{username}&limit=50" | jq -c '.error.message // ([.data[] | {wordless: ((.text // "") | test("[\\p{L}\\p{N}]") | not), keyword: ((.text // "") | ascii_downcase | gsub("[^a-z]"; "") | contains("holdpad")), replies: (.replies.data // [] | length), answered: ([.replies.data[]? | select(.username == "techin60sec.in")] | length > 0)}] | {top_level: length, replies: (map(.replies) | add), wordless: (map(select(.wordless)) | length), wordless_answered: (map(select(.wordless and .answered)) | length), keyword: (map(select(.keyword)) | length), keyword_answered: (map(select(.keyword and .answered)) | length)})' | sed 's/^/comment /'

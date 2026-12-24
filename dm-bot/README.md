@@ -1,6 +1,7 @@
 # Comment to DM bot
 
-When someone comments the keyword (for example "holdpad") on a post whose caption contains it, this
+When someone comments the keyword (for example "holdpad") or only emoji or a
+sticker, on a post whose caption contains the keyword, this
 Cloudflare Worker sends them the link by DM and replies to the comment. It checks once a minute and
 fits Cloudflare's free plan. Keywords and messages: `src/rules.js`. Switches: `wrangler.toml`.
 

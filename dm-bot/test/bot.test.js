@@ -83,6 +83,13 @@ test("DMs the link, then replies, once per person", async () => {
   assert.match(posts[1].body.message, /DM/);
 });
 
+test("answers emoji and sticker comments, but not other words", async () => {
+  comments = [comment(1, "🙌"), comment(2, ""), comment(3, undefined), comment(4, "❤️🔥 !!"), comment(5, "nice 🙌"), comment(6, "बढ़िया")];
+  await bot.scheduled({}, env);
+  assert.deepEqual(rows().map((r) => r.id), ["1", "2", "3", "4"]);
+  assert.equal(sent("/messages").length, 4);
+});
+
 test("ignores the account's own comments and comments past the window", async () => {
   comments = [comment(1, "comment holdpad", "tech"), comment(2, "holdpad", "old", NOW - 8 * 24 * 60 * MIN)];
   await scan(env, NOW);
@@ -127,6 +134,7 @@ test("falls back to a plain link when Instagram refuses the button", async () =>
   await bot.scheduled({}, env);
   assert.match(sent("/messages")[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad$/);
   assert.equal(rows()[0].status, "done");
+  assert.match(db.prepare("SELECT last_error FROM comments").get().last_error, /plain link/);
 });
 
 test("a failed public reply never sends the DM twice", async () => {

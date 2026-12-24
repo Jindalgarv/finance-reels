@@ -20,3 +20,6 @@ const squash = (s) => (s || "").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
 
 /** "HoldPad", "hold pad", "HOLD-PAD!!" and "holdpad bhejo" all match "holdpad". */
 export const mentions = (text, keyword) => squash(text).includes(squash(keyword));
+
+/** Emoji, stickers or GIFs with no words. Instagram returns no text for some of these. */
+export const wordless = (text) => squash(text) === "";
