@@ -1,0 +1,23 @@
+{
+  "id": "tech-holdpad",
+  "topic": "HoldPad: hold a key and the Mac trackpad becomes a control pad",
+  "language": "hinglish",
+  "title": "Trackpad ka secret mode",
+  "source": "https://github.com/jindalgarv/holdpad",
+  "scenes": [
+    {"key": "hook", "voiceover": "Apne MacBook ka trackpad, aaj tak aise use nahi kiya hoga!", "voiceover_deva": "अपने MacBook का trackpad, आज तक ऐसे use नहीं किया होगा!"},
+    {"key": "hold", "voiceover": "Bas right Option key dabaake rakho, aur trackpad ban jaata hai control pad.", "voiceover_deva": "बस right Option key दबाके रखो, और trackpad बन जाता है control pad."},
+    {"key": "volume", "voiceover": "Right edge pe finger slide karo, volume control.", "voiceover_deva": "Right edge पे finger slide करो, volume control."},
+    {"key": "brightness", "voiceover": "Left edge pe slide karo, brightness control.", "voiceover_deva": "Left edge पे slide करो, brightness control."},
+    {"key": "media", "voiceover": "Upar tap karo, gaana pause, play, ya next.", "voiceover_deva": "ऊपर tap करो, गाना pause, play, या next."},
+    {"key": "circle", "voiceover": "Aur ab sabse mast cheez! Beech mein circle banao, screenshot ready.", "voiceover_deva": "और अब सबसे मस्त चीज़! बीच में circle बनाओ, screenshot ready."},
+    {"key": "undo", "voiceover": "Kuch galti se delete ho gaya? Z banao, undo!", "voiceover_deva": "कुछ गलती से delete हो गया? Z बनाओ, undo!"},
+    {"key": "custom", "voiceover": "Apni khud ki shape bhi sikha sakte ho. N banao, aur Notes khul jaaye.", "voiceover_deva": "अपनी खुद की shape भी सिखा सकते हो। N बनाओ, और Notes खुल जाए।"},
+    {"key": "release", "voiceover": "Key chhodo, aur trackpad wapas normal.", "voiceover_deva": "Key छोड़ो, और trackpad वापस normal."},
+    {"key": "about", "voiceover": "Iska naam hai HoldPad. Maine khud banaya hai, aur ye bilkul free hai.", "voiceover_deva": "इसका नाम है HoldPad. मैंने खुद बनाया है, और ये बिल्कुल free है।"},
+    {"key": "cta", "voiceover": "Agar use karna hai, toh comment karo HoldPad, aur link seedha aapke DM mein!", "voiceover_deva": "अगर use करना है, तो comment करो HoldPad, और link सीधा आपके DM में!"}
+  ],
+  "caption": "Apne trackpad ko aise aaj tak use nahi kiya hoga 👀 Right Option hold karo: edges se volume aur brightness, upar tap se music, aur circle banao toh screenshot.\n\nFree aur open source. Mac only (macOS 14+), aur install Terminal se hota hai, steps link mein hain.\n\nUse karna hai? Comment karo HOLDPAD, link seedha aapke DM mein 📩",
+  "hashtags": ["#macbook", "#mactips", "#macapps", "#trackpad", "#opensource", "#productivity", "#techreels", "#hinglish"],
+  "ai_disclosure": "AI voice. Animated demo of the app, not a screen recording."
+}

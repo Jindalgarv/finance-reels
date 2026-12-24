@@ -1,0 +1,29 @@
+name: Tech reel voice
+
+on:
+  push:
+    branches: ["claude/project-thread-xi50z7"]
+    paths: ["triggers/tech-voice"]
+
+permissions:
+  contents: write
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -r pipeline/requirements.txt
+      - env:
+          SARVAM_API_KEY: ${{ secrets.SARVAM_API_KEY }}
+        run: python tools/tech_voice.py "$(cat triggers/tech-voice)" content/tech/voice
+      - run: |
+          git add content/tech/voice
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Tech reel voice"
+          git push -q
