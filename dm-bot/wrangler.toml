@@ -1,0 +1,22 @@
+name = "reels-dm-bot"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+workers_dev = false
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+# Instagram user id of the account to answer on. Empty = the bot does nothing.
+IG_USER_ID = "17841470557476620" # @techin60sec.in
+# "false": collect matching comments but send nothing. "true": reply and DM for real.
+LIVE = "true"
+# "api": this bot sends the DM. "suite": Meta Business Suite's own automation sends it,
+# and this bot only writes the public reply.
+DM_VIA = "api"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "reels-dm-bot"
+# Filled in by the deploy workflow.
+database_id = "DATABASE_ID"
