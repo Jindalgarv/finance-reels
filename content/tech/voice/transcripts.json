@@ -1,6 +1,6 @@
 {
  "00-hook.wav": {
-  "request_id": "20261224_90af224d-2a89-40d2-b7a9-183186e649ed",
+  "request_id": "20261224_5a2a56b7-96f4-4c5e-8d11-a9f29f14a10d",
   "transcript": "अपने मैकबुक का ट्रैकपैड आज तक ऐसे यूज़ नहीं किया होगा।",
   "timestamps": {
    "words": [
@@ -10,49 +10,97 @@
     0.0
    ],
    "end_time_seconds": [
-    3.24
+    3.56
    ]
   },
   "language_code": "hi-IN"
  },
  "01-hold.wav": {
-  "request_id": "20261224_7a51220a-fe68-4a9a-bb89-a934bcbfd88b",
-  "transcript": "बस राइट ऑप्शन की दबा के रखो और ट्रैकपैड बन जाता है कंट्रोल पैड।",
+  "language_code": "hi-IN",
+  "request_id": "20261224_3ef5a21f-a65a-4498-b314-1025a5638a03",
   "timestamps": {
-   "words": [
-    "बस राइट ऑप्शन की दबा के रखो और ट्रैकपैड बन जाता है कंट्रोल पैड।"
+   "end_time_seconds": [
+    4.09
    ],
    "start_time_seconds": [
-    0.0
+    0
    ],
-   "end_time_seconds": [
-    3.86
+   "words": [
+    "बस राइट ऑप्शन की दबा के रखो और ट्रैक पैड बन जाता है कंट्रोल पैड।"
    ]
   },
-  "language_code": "hi-IN"
+  "transcript": "बस राइट ऑप्शन की दबा के रखो और ट्रैक पैड बन जाता है कंट्रोल पैड।"
  },
  "02-volume.wav": {
-  "request_id": "20261224_36c36bae-cf85-4c0d-84be-20f9db6bbc58",
-  "transcript": "राइट डैश पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।",
+  "request_id": "20261224_77b0adf7-cb1a-4211-907c-0ffb3717f5f7",
+  "transcript": "राइट साइड पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।",
   "timestamps": {
    "words": [
-    "राइट डैश पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।"
+    "राइट साइड पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।"
    ],
    "start_time_seconds": [
     0.0
    ],
    "end_time_seconds": [
-    2.16
+    2.46
    ]
   },
   "language_code": "hi-IN"
  },
  "03-brightness.wav": {
-  "request_id": "20261224_1f28358b-7fc8-4480-9d17-89fe767c2fa1",
-  "transcript": "लेफ्ट टच पे स्लाइड करो, ब्राइटनेस कंट्रोल।",
+  "request_id": "20261224_8c3d2c66-c6b2-4f88-a635-d67872bc35ad",
+  "transcript": "लेफ्ट साइड पे स्लाइड करो, ब्राइटनेस कंट्रोल।",
   "timestamps": {
    "words": [
-    "लेफ्ट टच पे स्लाइड करो, ब्राइटनेस कंट्रोल।"
+    "लेफ्ट साइड पे स्लाइड करो, ब्राइटनेस कंट्रोल।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    2.33
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "04-media.wav": {
+  "request_id": "20261224_e5467131-5c60-419c-bb55-b4d21d648087",
+  "transcript": "वो टैप करो गाना पॉज प्ले या नेक्स्ट।",
+  "timestamps": {
+   "words": [
+    "वो टैप करो गाना पॉज प्ले या नेक्स्ट।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    2.57
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "05-circle.wav": {
+  "request_id": "20261224_ff5f318c-661c-4e7d-9b78-5cc6ae78fa83",
+  "transcript": "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।",
+  "timestamps": {
+   "words": [
+    "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.16
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "06-undo.wav": {
+  "request_id": "20261224_fd480e44-e42c-4196-92f0-b3d53f927597",
+  "transcript": "कुछ गलती से डिलीट हो गया? ज़ेब बनाओ, उन दो।",
+  "timestamps": {
+   "words": [
+    "कुछ गलती से डिलीट हो गया? ज़ेब बनाओ, उन दो।"
    ],
    "start_time_seconds": [
     0.0
@@ -63,28 +111,12 @@
   },
   "language_code": "hi-IN"
  },
- "04-media.wav": {
-  "request_id": "20261224_25089eef-6c0e-4879-a80f-dee8dea2c7a3",
-  "transcript": "ऊपर टैप करो, गाना पॉज, प्ले या नेक्स्ट।",
+ "07-custom.wav": {
+  "request_id": "20261224_6f853ea1-b1c2-4ca9-b3ab-0c565067a373",
+  "transcript": "अपनी खुद की शेप भी सिखा सकते हो, एन बनाओ और नोट्स खुल जाएँ।",
   "timestamps": {
    "words": [
-    "ऊपर टैप करो, गाना पॉज, प्ले या नेक्स्ट।"
-   ],
-   "start_time_seconds": [
-    0.0
-   ],
-   "end_time_seconds": [
-    3.08
-   ]
-  },
-  "language_code": "hi-IN"
- },
- "05-circle.wav": {
-  "request_id": "20261224_5f98736c-6395-41f5-a2b0-dbbb01d76e8e",
-  "transcript": "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।",
-  "timestamps": {
-   "words": [
-    "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।"
+    "अपनी खुद की शेप भी सिखा सकते हो, एन बनाओ और नोट्स खुल जाएँ।"
    ],
    "start_time_seconds": [
     0.0
@@ -95,72 +127,40 @@
   },
   "language_code": "hi-IN"
  },
- "06-undo.wav": {
-  "language_code": "hi-IN",
-  "request_id": "20261224_d440fbb9-11e0-47aa-9fa3-2aec436d5a8f",
-  "timestamps": {
-   "end_time_seconds": [
-    2.62
-   ],
-   "start_time_seconds": [
-    0
-   ],
-   "words": [
-    "कुछ गलती से डिलीट हो गया, ज़े बनाओ, उन दो।"
-   ]
-  },
-  "transcript": "कुछ गलती से डिलीट हो गया, ज़े बनाओ, उन दो।"
- },
- "07-custom.wav": {
-  "language_code": "hi-IN",
-  "request_id": "20261224_04521e44-017c-47b3-b666-59f7a273823b",
-  "timestamps": {
-   "end_time_seconds": [
-    3.65
-   ],
-   "start_time_seconds": [
-    0
-   ],
-   "words": [
-    "अपनी खुद की शेप भी सिखा सकते हो, कैन बनाओ और नोट्स खुल जाएँ।"
-   ]
-  },
-  "transcript": "अपनी खुद की शेप भी सिखा सकते हो, कैन बनाओ और नोट्स खुल जाएँ।"
- },
  "08-release.wav": {
-  "request_id": "20261224_8bf4be0a-b301-417c-981e-50a74f98e56d",
-  "transcript": "की छोड़ो और ट्रैकपैड वापस नॉर्मल।",
+  "request_id": "20261224_3a504c65-97f3-4d19-a04f-24d7f7c6ccb9",
+  "transcript": "की छोड़ो और ट्रैकपैड वापस नॉर्मल।",
   "timestamps": {
    "words": [
-    "की छोड़ो और ट्रैकपैड वापस नॉर्मल।"
+    "की छोड़ो और ट्रैकपैड वापस नॉर्मल।"
    ],
    "start_time_seconds": [
     0.0
    ],
    "end_time_seconds": [
-    2.49
+    2.23
    ]
   },
   "language_code": "hi-IN"
  },
  "09-about.wav": {
-  "request_id": "20261224_16cbfc5c-4c11-4ade-b59d-8722c2a1f66b",
-  "transcript": "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और यह बिल्कुल फ्री है।",
+  "language_code": "hi-IN",
+  "request_id": "20261224_8dede77b-cbcf-469b-985e-eaf7be69625d",
   "timestamps": {
-   "words": [
-    "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और यह बिल्कुल फ्री है।"
+   "end_time_seconds": [
+    3.34
    ],
    "start_time_seconds": [
-    0.0
+    0
    ],
-   "end_time_seconds": [
-    3.47
+   "words": [
+    "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और ये बिल्कुल फ्री है।"
    ]
   },
-  "language_code": "hi-IN"
+  "transcript": "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और ये बिल्कुल फ्री है।"
  },
  "10-cta.wav": {
-  "request_id": "20261224_f578af4b-567d-4768-96f7-f1a5a90c19af",
+  "request_id": "20261224_62d0aaf7-1fa8-46d7-93b9-9d57152983b7",
   "transcript": "अगर यूज़ करना है तो कमेंट करो होल्ड पैड और लिंक सीधा आपके डीएम में।",
   "timestamps": {
    "words": [
@@ -170,7 +170,7 @@
     0.0
    ],
    "end_time_seconds": [
-    3.94
+    3.55
    ]
   },
   "language_code": "hi-IN"
