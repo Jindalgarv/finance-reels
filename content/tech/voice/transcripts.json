@@ -1,0 +1,178 @@
+{
+ "00-hook.wav": {
+  "request_id": "20261224_90af224d-2a89-40d2-b7a9-183186e649ed",
+  "transcript": "अपने मैकबुक का ट्रैकपैड आज तक ऐसे यूज़ नहीं किया होगा।",
+  "timestamps": {
+   "words": [
+    "अपने मैकबुक का ट्रैकपैड आज तक ऐसे यूज़ नहीं किया होगा।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.24
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "01-hold.wav": {
+  "request_id": "20261224_7a51220a-fe68-4a9a-bb89-a934bcbfd88b",
+  "transcript": "बस राइट ऑप्शन की दबा के रखो और ट्रैकपैड बन जाता है कंट्रोल पैड।",
+  "timestamps": {
+   "words": [
+    "बस राइट ऑप्शन की दबा के रखो और ट्रैकपैड बन जाता है कंट्रोल पैड।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.86
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "02-volume.wav": {
+  "request_id": "20261224_36c36bae-cf85-4c0d-84be-20f9db6bbc58",
+  "transcript": "राइट डैश पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।",
+  "timestamps": {
+   "words": [
+    "राइट डैश पे फिंगर स्लाइड करो, वॉल्यूम कंट्रोल।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    2.16
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "03-brightness.wav": {
+  "request_id": "20261224_1f28358b-7fc8-4480-9d17-89fe767c2fa1",
+  "transcript": "लेफ्ट टच पे स्लाइड करो, ब्राइटनेस कंट्रोल।",
+  "timestamps": {
+   "words": [
+    "लेफ्ट टच पे स्लाइड करो, ब्राइटनेस कंट्रोल।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    2.15
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "04-media.wav": {
+  "request_id": "20261224_25089eef-6c0e-4879-a80f-dee8dea2c7a3",
+  "transcript": "ऊपर टैप करो, गाना पॉज, प्ले या नेक्स्ट।",
+  "timestamps": {
+   "words": [
+    "ऊपर टैप करो, गाना पॉज, प्ले या नेक्स्ट।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.08
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "05-circle.wav": {
+  "request_id": "20261224_5f98736c-6395-41f5-a2b0-dbbb01d76e8e",
+  "transcript": "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।",
+  "timestamps": {
+   "words": [
+    "और अब सबसे मस्त चीज़, बीच में सर्कल बनाओ, स्क्रीनशॉट रेडी।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.39
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "06-undo.wav": {
+  "language_code": "hi-IN",
+  "request_id": "20261224_d440fbb9-11e0-47aa-9fa3-2aec436d5a8f",
+  "timestamps": {
+   "end_time_seconds": [
+    2.62
+   ],
+   "start_time_seconds": [
+    0
+   ],
+   "words": [
+    "कुछ गलती से डिलीट हो गया, ज़े बनाओ, उन दो।"
+   ]
+  },
+  "transcript": "कुछ गलती से डिलीट हो गया, ज़े बनाओ, उन दो।"
+ },
+ "07-custom.wav": {
+  "language_code": "hi-IN",
+  "request_id": "20261224_04521e44-017c-47b3-b666-59f7a273823b",
+  "timestamps": {
+   "end_time_seconds": [
+    3.65
+   ],
+   "start_time_seconds": [
+    0
+   ],
+   "words": [
+    "अपनी खुद की शेप भी सिखा सकते हो, कैन बनाओ और नोट्स खुल जाएँ।"
+   ]
+  },
+  "transcript": "अपनी खुद की शेप भी सिखा सकते हो, कैन बनाओ और नोट्स खुल जाएँ।"
+ },
+ "08-release.wav": {
+  "request_id": "20261224_8bf4be0a-b301-417c-981e-50a74f98e56d",
+  "transcript": "की छोड़ो और ट्रैकपैड वापस नॉर्मल।",
+  "timestamps": {
+   "words": [
+    "की छोड़ो और ट्रैकपैड वापस नॉर्मल।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    2.49
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "09-about.wav": {
+  "request_id": "20261224_16cbfc5c-4c11-4ade-b59d-8722c2a1f66b",
+  "transcript": "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और यह बिल्कुल फ्री है।",
+  "timestamps": {
+   "words": [
+    "इसका नाम है होल्ड पैड, मैंने खुद बनाया है और यह बिल्कुल फ्री है।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.47
+   ]
+  },
+  "language_code": "hi-IN"
+ },
+ "10-cta.wav": {
+  "request_id": "20261224_f578af4b-567d-4768-96f7-f1a5a90c19af",
+  "transcript": "अगर यूज़ करना है तो कमेंट करो होल्ड पैड और लिंक सीधा आपके डीएम में।",
+  "timestamps": {
+   "words": [
+    "अगर यूज़ करना है तो कमेंट करो होल्ड पैड और लिंक सीधा आपके डीएम में।"
+   ],
+   "start_time_seconds": [
+    0.0
+   ],
+   "end_time_seconds": [
+    3.94
+   ]
+  },
+  "language_code": "hi-IN"
+ }
+}
