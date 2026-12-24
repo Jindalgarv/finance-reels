@@ -3,7 +3,7 @@ name: Comment to DM bot
 on:
   workflow_dispatch:
   push:
-    branches: [main, claude/project-thread-77z4w7]
+    branches: [main]
     paths: ["dm-bot/**", "triggers/dm-bot"]
 
 concurrency:
