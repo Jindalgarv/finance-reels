@@ -5,9 +5,7 @@ export const RULES = [
     keyword: "holdpad",
     // Sent as a card with a link button, which is always tappable. If Instagram refuses the card,
     // the same text goes out with the plain link.
-    dm:
-      "HoldPad ka setup ready hai 🙌\n\n" +
-      "Aise aur tech tricks ke liye pehle @techin60sec.in ko follow kar lo, phir niche se HoldPad kholo 👇",
+    dm: "Hey! Ye raha HoldPad ka link 👇\n\nSetup ke steps usi page par hain.",
     button: "HoldPad kholo",
     link: "https://github.com/Jindalgarv/holdpad",
     replies: ["Setup sent ✅ DM check karo"],
