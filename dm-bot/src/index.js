@@ -72,6 +72,27 @@ const setStatus = (env, id, status, error = null) =>
   env.DB.prepare("UPDATE comments SET status = ?, last_error = coalesce(?, last_error) WHERE id = ?")
     .bind(status, error, id).run();
 
+async function sendLink(env, commentId, rule) {
+  const post = (message) =>
+    graph(env, `${env.IG_USER_ID}/messages`, { recipient: { comment_id: commentId }, message });
+  try {
+    await post({
+      attachment: {
+        type: "template",
+        payload: {
+          template_type: "button",
+          text: rule.dm,
+          buttons: [{ type: "web_url", url: rule.link, title: rule.button }],
+        },
+      },
+    });
+  } catch (e) {
+    if (!(e instanceof GraphError) || e.temporary) throw e;
+    console.warn(`link button refused: ${e.message}`);
+    await post({ text: `${rule.dm}\n\n${rule.link}` });
+  }
+}
+
 async function handle(env, row) {
   const rule = RULES.find((r) => r.keyword === row.rule);
   if (!rule) return setStatus(env, row.id, "done", "rule removed");
@@ -79,10 +100,7 @@ async function handle(env, row) {
   let status = row.status;
   if (status === "new" && env.DM_VIA !== "suite") {
     try {
-      await graph(env, `${env.IG_USER_ID}/messages`, {
-        recipient: { comment_id: row.id },
-        message: { text: rule.dm },
-      });
+      await sendLink(env, row.id, rule);
       status = "dm_ok";
     } catch (e) {
       if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;

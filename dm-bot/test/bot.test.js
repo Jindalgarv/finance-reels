@@ -77,7 +77,9 @@ test("DMs the link, then replies, once per person", async () => {
   const posts = calls.filter((c) => c.body);
   assert.deepEqual(posts.map((c) => c.path), ["1784/messages", "3/replies"]);
   assert.deepEqual(posts[0].body.recipient, { comment_id: "3" });
-  assert.match(posts[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad/);
+  const card = posts[0].body.message.attachment.payload;
+  assert.equal(card.buttons[0].url, "https://github.com/Jindalgarv/holdpad");
+  assert.ok(card.text.length <= 640);
   assert.match(posts[1].body.message, /DM/);
 });
 
@@ -117,6 +119,14 @@ test("a DM refused for one person ends with the link in the public reply", async
   assert.equal(reply.length, 1);
   assert.match(reply[0].body.message, /github\.com/);
   assert.equal(sent("2/replies").length, 1);
+});
+
+test("falls back to a plain link when Instagram refuses the button", async () => {
+  comments = [comment(1, "holdpad")];
+  fail = (path, body) => body.message?.attachment && { code: 100, message: "unsupported" };
+  await bot.scheduled({}, env);
+  assert.match(sent("/messages")[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad$/);
+  assert.equal(rows()[0].status, "done");
 });
 
 test("a failed public reply never sends the DM twice", async () => {
