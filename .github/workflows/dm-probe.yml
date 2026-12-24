@@ -1,0 +1,36 @@
+name: DM probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      CF: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/d1/database
+      CFT: ${{ secrets.CF_DEPLOY_TOKEN }}
+      TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+      IG: "17841470557476620"
+    steps:
+      - name: Wait for a DM reply (prints counts, flags and errors only; the log is public)
+        run: |
+          g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
+          DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
+          LAST=""
+          for i in $(seq 180); do
+            OUT=""
+            for p in $(curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d '{"sql":"SELECT person FROM comments ORDER BY created DESC LIMIT 5"}' "$CF/$DB/query" | jq -r '.result[0].results[].person'); do
+              echo "::add-mask::$p"
+              OUT="$OUT $(g "$p?fields=is_user_follow_business" | jq -c 'if .error then {code: .error.code, message: .error.message[0:120]} else {follows: .is_user_follow_business} end')"
+              OUT="$OUT $(g "$IG/conversations?platform=instagram&user_id=$p&fields=id" | jq -c 'if .error then {code: .error.code} else {thread: (.data | length)} end')"
+            done
+            OUT="$OUT $(g "$IG/conversations?platform=instagram&fields=messages.limit(5){from}" | jq -c --arg ig "$IG" 'if .error then {code: .error.code} else {threads: [.data[] | [.messages.data[]? | .from.id != $ig]]} end')"
+            [ "$OUT" != "$LAST" ] && echo "$(date -u +%H:%M:%S) $OUT"
+            LAST="$OUT"
+            case "$OUT" in *'"follows"'*) echo "follow flag readable"; exit 0;; esac
+            sleep 30
+          done
+          echo "no readable reply in 90 minutes"
