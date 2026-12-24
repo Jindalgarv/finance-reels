@@ -13,9 +13,22 @@ jobs:
       - name: Shape of each comment (never its words; the log is public)
         env:
           TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+          CF: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/d1/database
+          CFT: ${{ secrets.CF_DEPLOY_TOKEN }}
         run: |
           g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
           M=18037307927683778
-          sleep 170 # let the new version deploy and run
+          sql() { curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d "{\"sql\":\"$1\"}" "$CF/$DB/query"; }
+          DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
+          sleep 45 # let the new version deploy
+          sql "DELETE FROM scans" | jq -c '.success' | sed 's/^/rescan /' # so the bot reads every page again
+          sleep 130
           g "$M?fields=comments_count" | jq -c '.comments_count' | sed 's/^/total /'
-          g "$M/comments?fields=id,text,username,replies{username}&limit=50" | jq -c '.error.message // ([.data[] | {wordless: ((.text // "") | test("[\\p{L}\\p{N}]") | not), keyword: ((.text // "") | ascii_downcase | gsub("[^a-z]"; "") | contains("holdpad")), replies: (.replies.data // [] | length), answered: ([.replies.data[]? | select(.username == "techin60sec.in")] | length > 0)}] | {top_level: length, replies: (map(.replies) | add), answered: (map(select(.answered)) | length), wordless: (map(select(.wordless)) | length), wordless_answered: (map(select(.wordless and .answered)) | length), keyword: (map(select(.keyword)) | length), keyword_answered: (map(select(.keyword and .answered)) | length)})' | sed 's/^/comment /'
+          URL="$M/comments?fields=id,username,from,replies{username}&limit=50"; AFTER=""; : > all
+          for page in $(seq 20); do
+            g "$URL$AFTER" > page.json; jq -c '.data[]?' page.json >> all
+            echo "page $page $(jq -c '.error.message // (.data | length)' page.json)"
+            C=$(jq -r 'if .paging.next then .paging.cursors.after else "" end' page.json); [ -z "$C" ] && break; AFTER="&after=$C"
+          done
+          jq -sc 'map(select(.username != "techin60sec.in")) | {comments: length, people: (map(.from.id // .username) | unique | length), people_answered: (map(select([.replies.data[]? | select(.username == "techin60sec.in")] | length > 0) | (.from.id // .username)) | unique | length)}' all | sed 's/^/visible /'
+          sql "SELECT status, count(*) n, max(attempts) attempts, max(last_error) e FROM comments GROUP BY status" | jq -c '.result[0].results' | sed 's/^/records /'

@@ -10,7 +10,7 @@ const MAX_PAGES = 10;           // 50 comments each
 const PER_RUN = 12;             // 720 an hour; Instagram allows 750 private replies an hour
 const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
-const TEMPORARY = new Set([1, 2, 3, 4, 10, 17, 32, 102, 190, 200, 613, 80002, 80006]);
+const TEMPORARY = new Set([1, 2, 3, 4, 10, 17, 32, 102, 190, 200, 368, 613, 80002, 80006]);
 
 class GraphError extends Error {
   constructor(status, error = {}) {

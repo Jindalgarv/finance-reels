@@ -9,7 +9,12 @@ export const RULES = [
     dm: "Hey! Ye raha HoldPad ka link 👇\n\nSetup ke steps usi page par hain.",
     button: "HoldPad kholo",
     link: "https://github.com/Jindalgarv/holdpad",
-    replies: ["Setup sent ✅ DM check karo"],
+    replies: [
+      "Setup sent ✅ DM check karo",
+      "Setup bhej diya ✅ DM check karo",
+      "DM check karo, setup sent 📩",
+      "Sent ✅ Apna DM check karo",
+    ],
     // Used when Meta Business Suite sends the DM, which can take a while.
     suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
     // Used when Instagram refuses the DM for this person.
