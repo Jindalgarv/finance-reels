@@ -1,5 +1,6 @@
-gemini gemini-3.1-flash-tts-preview: 1990 tokens
-gemini gemini-3.1-flash-tts-preview: 860 tokens
+gemini gemini-3.1-flash-tts-preview: 1733 tokens
+gemini gemini-3.1-flash-tts-preview: 582 tokens
+gemini gemini-3.1-flash-tts-preview: 278 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep12.mp4
-posted {'story': 'dobara', 'episode': 12, 'title': 'M R Holdings', 'voice': 'gemini', 'duration': 80.6, 'posted_at_ist': '2026-12-25T09:17+05:30', 'media_id': '18038938889862697', 'permalink': 'https://www.instagram.com/reel/DhW2B6KxpUj/', 'timestamp': '2026-12-25T03:47:08+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep13.mp4
+posted {'story': 'dobara', 'episode': 13, 'title': 'Pagal dulhan', 'voice': 'gemini', 'duration': 74.4, 'posted_at_ist': '2026-12-25T15:18+05:30', 'media_id': '18117973172227067', 'permalink': 'https://www.instagram.com/reel/DhXfZobzRll/', 'timestamp': '2026-12-25T09:48:23+0000'}
