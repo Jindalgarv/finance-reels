@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-26-b",
+  "topic": "Step-up SIP: adding ₹500 a month every year",
+  "category": "investing-basics",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "Har saal ₹500 zyada, ₹23 lakh ka farak",
+  "scenes": [
+    {
+      "voiceover": "Do dost, dono ne paanch hazaar ki SIP shuru ki. Bees saal baad, ek ke paas lagbhag teiis lakh zyada the. Kaise?",
+      "voiceover_deva": "दो दोस्त, दोनों ने पाँच हज़ार की एस आई पी शुरू की. बीस साल बाद, एक के पास लगभग तेईस लाख ज़्यादा थे. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "Same SIP, ₹23 lakh ka farak?"
+      }
+    },
+    {
+      "voiceover": "Karan ne bees saal tak, har mahine wahi paanch hazaar daale. Salary badhti gayi, par SIP wahin ki wahin rahi.",
+      "voiceover_deva": "करण ने बीस साल तक, हर महीने वही पाँच हज़ार डाले. सैलरी बढ़ती गई, पर एस आई पी वहीं की वहीं रही.",
+      "onscreen": "Karan: hamesha ₹5,000",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian office worker relaxing at his desk with coffee, a single small jar of coins beside him"
+      }
+    },
+    {
+      "voiceover": "Meera ne ek chhota sa change kiya. Har saal SIP mein sirf paanch sau rupaye badha diye. Pehle saal paanch hazaar, doosre saal saadhe paanch hazaar, phir chhe hazaar. Ise kehte hain step-up SIP.",
+      "voiceover_deva": "मीरा ने एक छोटा सा चेंज किया. हर साल एस आई पी में सिर्फ़ पाँच सौ रुपये बढ़ा दिए. पहले साल पाँच हज़ार, दूसरे साल साढ़े पाँच हज़ार, फिर छह हज़ार. इसे कहते हैं स्टेप-अप एस आई पी.",
+      "onscreen": "Meera: har saal +₹500",
+      "visual": {
+        "type": "image",
+        "prompt": "smiling young Indian woman placing coins on a row of coin stacks that rise like stairs"
+      }
+    },
+    {
+      "voiceover": "Maan lo paisa das percent saalana se badhta hai. Karan ke paas lagbhag chhattees lakh. Aur Meera ke paas lagbhag saath lakh.",
+      "voiceover_deva": "मान लो पैसा दस परसेंट सालाना से बढ़ता है. करण के पास लगभग छत्तीस लाख. और मीरा के पास लगभग साठ लाख.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "20 saal baad (agar 10% saalana badhe)",
+          "labels": [
+            "Karan (same SIP)",
+            "Meera (+₹500/saal)"
+          ],
+          "values": [
+            3619934,
+            5975814
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Sach yeh bhi hai, ki Meera ne apni jeb se zyada daala, lagbhag gyaarah lakh. Par thoda thoda karke, toh bojh kam laga. Baaki farak growth ka hai.",
+      "voiceover_deva": "सच यह भी है, कि मीरा ने अपनी जेब से ज़्यादा डाला, लगभग ग्यारह लाख. पर थोड़ा थोड़ा करके, तो बोझ कम लगा. बाक़ी फ़र्क़ ग्रोथ का है.",
+      "onscreen": "₹11.4 lakh zyada daale",
+      "visual": {
+        "type": "image",
+        "prompt": "a small plant growing taller in stages across four clay pots on a sunny balcony"
+      }
+    },
+    {
+      "voiceover": "Returns fixed nahi hote, loss bhi ho sakta hai. Par idea simple hai. Salary badhe, toh savings bhi thodi badhao. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "रिटर्न्स फ़िक्स्ड नहीं होते, लॉस भी हो सकता है. पर आइडिया सिंपल है. सैलरी बढ़े, तो सेविंग्स भी थोड़ी बढ़ाओ. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Salary badhi? Savings bhi badhao",
+      "visual": {
+        "type": "image",
+        "prompt": "happy young Indian woman at home desk with a notebook and a piggy bank, morning light"
+      }
+    }
+  ],
+  "caption": "Example: ₹5,000 ki SIP, 20 saal, agar 10% saalana badhe. Same SIP: lagbhag ₹36.2 lakh. Har saal ₹500 zyada: lagbhag ₹59.8 lakh (₹11.4 lakh zyada invest karke). Returns fixed nahi hote. Aap har saal kitna badha sakte ho?",
+  "hashtags": [
+    "#sip",
+    "#stepupsip",
+    "#compounding",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "A fixed SIP top-up adds a fixed amount to the existing SIP every year; example ₹5,000 a month with a ₹500 top-up becomes ₹5,500, then ₹6,000",
+      "source": "https://mutualfund.adityabirlacapital.com/Investor-Education/our-sections/read/sip-top-up-strategy-fixed-vs-percentage-increase--whats-smarter",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "A step-up SIP automatically increases the amount invested over time (AMFI page describes a set percentage)",
+      "source": "https://www.mutualfundssahihai.com/en/what-step-sip",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "Hypothetical, computed in Python: monthly investment at the start of each month, 10% a year effective, 20 years. Flat ₹5,000: ₹36,19,934 (invested ₹12,00,000). ₹5,000 plus ₹500 a month each year (₹14,500 in year 20): ₹59,75,814 (invested ₹23,40,000). Gap ₹23,55,880; extra invested ₹11,40,000",
+      "source": "https://mutualfund.adityabirlacapital.com/Investor-Education/our-sections/read/sip-top-up-strategy-fixed-vs-percentage-increase--whats-smarter",
+      "checked_on": "2026-12-25"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-25"
+}

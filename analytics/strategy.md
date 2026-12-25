@@ -35,3 +35,10 @@ Judge reels only after 2 full days of data.
   Testing for 25 Dec: money-psychology + question hook (sale discount vs 30-day lowest price; timely, rule starts 1 Jan 2027, first in this category) and
   credit + shock hook (flat vs reducing loan rate, two friends, repeats the rupee-gap format). Both open with a rupee figure.
   Source note: PIB PRID 2308759 covers the e-commerce rule; RBI KFS circular Id=12663 covers APR.
+- 2026-12-25: 10 reels live, 1 follower, still hints only. Judged at 2+ days (avg watch / skip): compounding (story, chart) 6.8 s / 75%; 50/30/20 (number, chart)
+  5.5 s / 78%; DICGC (banking, question, chart) 5.2 s / 76%; UPI PIN (myth, no chart) 3.2 s / 73.5%; belated ITR (tax, mistake) 3.0 s / 90%, the weakest hook. Saves and shares about 1 each.
+  Early, not judged: credit card minimum due 6.1 s / 65%, 2 saves (best skip rate so far). 1% fee gap has slipped to 3.3 s on 26 views, so the two-friends format alone is not enough.
+  Watch views: reels from 24 Dec on have 2 to 26 views against about 110 before. Too early to call, but check on 26 Dec whether reach really fell.
+  Testing for 26 Dec: scams-safety + shock hook (RBI fraud compensation from 1 Jan 2027, timely; opens with the rupee loss, not the rule, to compare with UPI PIN) and
+  investing-basics + story hook (step-up SIP, +₹500 a year; compare with the compounding reel).
+  Source note: RBI Id=13543 is the commercial-bank version (paras 76T, 76U); 85% of net loss, cap ₹25,000, loss up to ₹50,000, once in a lifetime, report in 5 days.

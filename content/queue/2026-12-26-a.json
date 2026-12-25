@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-26-a",
+  "topic": "RBI compensation for small digital fraud losses from 1 January 2027 (5-day reporting)",
+  "category": "scams-safety",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Fraud mein ₹20,000 gaye, ₹17,000 wapas?",
+  "scenes": [
+    {
+      "voiceover": "Online fraud mein bees hazaar rupaye chale gaye. Naye rule mein satrah hazaar tak wapas mil sakte hain. Par ek galti ki, toh shayad kuch nahi.",
+      "voiceover_deva": "ऑनलाइन फ़्रॉड में बीस हज़ार रुपये चले गए. नए रूल में सत्रह हज़ार तक वापस मिल सकते हैं. पर एक ग़लती की, तो शायद कुछ नहीं.",
+      "visual": {
+        "type": "title",
+        "text": "₹20,000 ka fraud, ₹17,000 wapas?"
+      }
+    },
+    {
+      "voiceover": "RBI ka yeh rule ek January do hazaar sattaais se shuru hoga. Socho, kisi ne dhokhe se Pooja ka OTP le liya, aur account se paisa nikaal liya.",
+      "voiceover_deva": "आर बी आई का यह रूल एक जनवरी दो हज़ार सत्ताईस से शुरू होगा. सोचो, किसी ने धोखे से पूजा का ओ टी पी ले लिया, और अकाउंट से पैसा निकाल लिया.",
+      "onscreen": "1 January 2027 se shuru",
+      "visual": {
+        "type": "image",
+        "prompt": "worried young Indian woman sitting on a sofa at home looking at her phone in shock"
+      }
+    },
+    {
+      "voiceover": "Agar fraud pachaas hazaar tak ka hai, toh net loss ka pachaasi percent mil sakta hai. Par maximum pachchees hazaar. Aur poori zindagi mein sirf ek baar.",
+      "voiceover_deva": "अगर फ़्रॉड पचास हज़ार तक का है, तो नेट लॉस का पचासी परसेंट मिल सकता है. पर मैक्सिमम पच्चीस हज़ार. और पूरी ज़िंदगी में सिर्फ़ एक बार.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Kitna loss, kitna compensation",
+          "labels": [
+            "Loss ₹10,000",
+            "Loss ₹20,000",
+            "Loss ₹50,000"
+          ],
+          "values": [
+            8500,
+            17000,
+            25000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Ab woh galti, der karna. Fraud hone ke paanch din ke andar, do jagah batana zaroori hai. Pehla, helpline one nine three zero, ya cyber crime portal. Doosra, aapka bank.",
+      "voiceover_deva": "अब वो ग़लती, देर करना. फ़्रॉड होने के पाँच दिन के अंदर, दो जगह बताना ज़रूरी है. पहला, हेल्पलाइन वन नाइन थ्री ज़ीरो, या साइबर क्राइम पोर्टल. दूसरा, आपका बैंक.",
+      "onscreen": "5 din mein: 1930 + bank",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman making an urgent phone call at a table with a bank passbook and a wall calendar nearby"
+      }
+    },
+    {
+      "voiceover": "Yeh compensation abhi sirf ek saal ke frauds ke liye hai. Aur bank pehle check karega ki case asli hai.",
+      "voiceover_deva": "यह कॉम्पेनसेशन अभी सिर्फ़ एक साल के फ़्रॉड्स के लिए है. और बैंक पहले चेक करेगा कि केस असली है.",
+      "onscreen": "Sirf 1 saal ke frauds ke liye",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian bank officer carefully reviewing a customer complaint file at a desk"
+      }
+    },
+    {
+      "voiceover": "Toh OTP aur PIN kisi ko mat do. Phir bhi fraud ho jaaye, toh sharmao mat, turant report karo. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो ओ टी पी और पिन किसी को मत दो. फिर भी फ़्रॉड हो जाए, तो शरमाओ मत, तुरंत रिपोर्ट करो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Fraud? Turant 1930",
+      "visual": {
+        "type": "image",
+        "prompt": "confident Indian family at home looking at a phone together, relieved mood, a shield shaped lamp on the table"
+      }
+    }
+  ],
+  "caption": "1 January 2027 se: ₹50,000 tak ke fraud par net loss ka 85% ya ₹25,000, jo kam ho, zindagi mein ek baar. Shart: 5 din ke andar 1930 ya cybercrime.gov.in par AUR bank mein report karo. Mummy-papa ko bhejo aur save karo!",
+  "hashtags": [
+    "#cyberfraud",
+    "#onlinefraud",
+    "#1930",
+    "#rbi",
+    "#moneytips",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "RBI Responsible Business Conduct Third Amendment Directions, 2026 (24 June 2026) apply to electronic banking transactions on or after 1 January 2027",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "Para 76T: individual victims with gross loss up to ₹50,000 get 85% of net loss (loss minus recoveries) or ₹25,000, whichever is less, once in a lifetime; covers bona fide customer-negligence frauds, and negligence includes failing to protect PINs and OTPs",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "The victim must report on the National Cyber Crime Reporting Portal or 1930, and to the bank, within five calendar days of the fraud",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "Para 76U: covers frauds occurring up to one year from the effective date",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "Computed in Python, assuming nothing is recovered: loss ₹10,000 gives ₹8,500; ₹20,000 gives ₹17,000; ₹50,000 gives ₹25,000 (cap; 85% would be ₹42,500)",
+      "source": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "claim": "1930 is the helpline for victims of online financial fraud and cybercrime.gov.in is the National Cyber Crime Reporting Portal",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2176146&reg=48&lang=2",
+      "checked_on": "2026-12-25"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-25"
+}
