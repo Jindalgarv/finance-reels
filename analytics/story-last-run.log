@@ -1,4 +1,5 @@
-voice from cache (gemini)
+gemini gemini-3.1-flash-tts-preview: 1826 tokens
+gemini gemini-3.1-flash-tts-preview: 602 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep14.mp4
-posted {'story': 'dobara', 'episode': 14, 'title': 'Raat teen baje', 'voice': 'gemini', 'duration': 87.4, 'posted_at_ist': '2026-12-25T22:22+05:30', 'media_id': '18141085792793286', 'permalink': 'https://www.instagram.com/reel/DhYP2m5hVQl/', 'timestamp': '2026-12-25T16:52:01+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep15.mp4
+posted {'story': 'dobara', 'episode': 15, 'title': 'Plan B', 'voice': 'gemini', 'duration': 72.1, 'posted_at_ist': '2026-12-26T09:18+05:30', 'media_id': '18022971716765312', 'permalink': 'https://www.instagram.com/reel/DhZa-9uhTC_/', 'timestamp': '2026-12-26T03:48:25+0000'}
