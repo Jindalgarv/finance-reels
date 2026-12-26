@@ -1,0 +1,115 @@
+{
+  "id": "2026-12-27-a",
+  "topic": "Longer home loan tenure: smaller EMI but far more interest (20 vs 30 years)",
+  "category": "credit",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Chhoti EMI ka bada kharcha",
+  "scenes": [
+    {
+      "voiceover": "Home loan ki EMI teen hazaar rupaye kam karwayi. Aur interest bees lakh rupaye zyada lag gaya. Kaise?",
+      "voiceover_deva": "होम लोन की ई एम आई तीन हज़ार रुपये कम करवाई. और इंटरेस्ट बीस लाख रुपये ज़्यादा लग गया. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "EMI ₹3,000 kam, ₹20 lakh zyada?"
+      }
+    },
+    {
+      "voiceover": "Socho, tees lakh ka home loan hai. Rate, maan lo saadhe aath percent. Bees saal ke liye loge, toh EMI lagbhag chhabbees hazaar. Tees saal ke liye loge, toh lagbhag teis hazaar.",
+      "voiceover_deva": "सोचो, तीस लाख का होम लोन है. रेट, मान लो साढ़े आठ परसेंट. बीस साल के लिए लोगे, तो ई एम आई लगभग छब्बीस हज़ार. तीस साल के लिए लोगे, तो लगभग तेईस हज़ार.",
+      "onscreen": "20 saal: ₹26,035 | 30 saal: ₹23,067",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian couple comparing two house loan papers at a kitchen table, small model house between them"
+      }
+    },
+    {
+      "voiceover": "Teis hazaar sasta lagta hai na? Ab total interest dekho. Bees saal mein lagbhag saadhe battees lakh. Tees saal mein, tirpan lakh! Yaani loan se bhi kaafi zyada, sirf interest.",
+      "voiceover_deva": "तेईस हज़ार सस्ता लगता है ना? अब टोटल इंटरेस्ट देखो. बीस साल में लगभग साढ़े बत्तीस लाख. तीस साल में, तिरपन लाख! यानी लोन से भी काफ़ी ज़्यादा, सिर्फ़ इंटरेस्ट.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹30 lakh loan par total interest",
+          "labels": [
+            "20 saal",
+            "30 saal"
+          ],
+          "values": [
+            3248327,
+            5304266
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Reason simple hai. Loan jitna lamba, utne zyada mahine interest lagta hai. Aur shuru ke saalon mein EMI ka bada hissa interest mein hi jaata hai.",
+      "voiceover_deva": "रीज़न सिंपल है. लोन जितना लंबा, उतने ज़्यादा महीने इंटरेस्ट लगता है. और शुरू के सालों में ई एम आई का बड़ा हिस्सा इंटरेस्ट में ही जाता है.",
+      "onscreen": "Lamba loan = zyada interest",
+      "visual": {
+        "type": "image",
+        "prompt": "long winding road made of calendar pages leading to a small Indian house, coins falling along the way"
+      }
+    },
+    {
+      "voiceover": "Lamba loan lena pada? Tension mat lo. Isi example mein, har saal ek extra EMI bharo, toh tees saal ka loan lagbhag teis saal mein khatam. Aur interest karib pandrah lakh kam.",
+      "voiceover_deva": "लंबा लोन लेना पड़ा? टेंशन मत लो. इसी एग्ज़ाम्पल में, हर साल एक एक्स्ट्रा ई एम आई भरो, तो तीस साल का लोन लगभग तेईस साल में ख़त्म. और इंटरेस्ट क़रीब पंद्रह लाख कम.",
+      "onscreen": "Saal mein 1 extra EMI = ₹15 lakh kam",
+      "visual": {
+        "type": "image",
+        "prompt": "happy Indian family in front of their home, father crossing out a date on a wall calendar"
+      }
+    },
+    {
+      "voiceover": "Toh loan lete waqt sirf EMI mat pucho. Yeh bhi pucho, total interest kitna lagega? Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "तो लोन लेते वक़्त सिर्फ़ ई एम आई मत पूछो. यह भी पूछो, टोटल इंटरेस्ट कितना लगेगा? ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Total interest kitna lagega?",
+      "visual": {
+        "type": "image",
+        "prompt": "confident Indian woman asking a question to a bank officer across a desk"
+      }
+    }
+  ],
+  "caption": "Example: ₹30 lakh loan, 8.5% rate poore time same maan kar. Asli rate badal sakta hai. Extra EMI tabhi bharo jab emergency fund ready ho, aur bank ko bolo ki tenure kam kare. Aapka loan kitne saal ka hai? Save karo!",
+  "hashtags": [
+    "#homeloan",
+    "#emi",
+    "#homeloantips",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "On rate reset, borrowers can choose higher EMI, longer tenor or both, and can prepay in part or in full at any point during the tenor",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Lenders must give a quarterly statement showing principal and interest recovered, EMI amount, EMIs left and annualised rate",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "No pre-payment charges on floating rate loans to individuals for non-business purposes, for loans sanctioned or renewed on or after 1 January 2026",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12878",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Basis for the 8.5% example: a large bank's regular home loan rates range from 7.50% to 8.80% from 15 October 2026",
+      "source": "https://www.businesstoday.in/personal-finance/story/eblr-vs-rllr-how-sbis-lending-rate-revision-affects-home-loan-borrowers-562597-2026-10-21",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Computed in Python: ₹30 lakh at 8.5% monthly reducing: 20 years EMI ₹26,035, interest ₹3,248,327; 30 years EMI ₹23,067, interest ₹5,304,266. One extra EMI at each year end finishes the 30-year loan in 22.75 years and saves ₹1,519,435 interest",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529&Mode=0",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-26"
+}

@@ -42,3 +42,12 @@ Judge reels only after 2 full days of data.
   Testing for 26 Dec: scams-safety + shock hook (RBI fraud compensation from 1 Jan 2027, timely; opens with the rupee loss, not the rule, to compare with UPI PIN) and
   investing-basics + story hook (step-up SIP, +₹500 a year; compare with the compounding reel).
   Source note: RBI Id=13543 is the commercial-bank version (paras 76T, 76U); 85% of net loss, cap ₹25,000, loss up to ₹50,000, once in a lifetime, report in 5 days.
+- 2026-12-26: 12 reels live, 1 follower, still hints only. Judged at 2+ days (avg watch / skip): compounding (story, chart) 6.8 s / 75%; credit card minimum due
+  (credit, shock, chart) 6.1 s / 65%, 2 saves, the best skip rate and most saves; 50/30/20 5.5 s / 78%; DICGC 5.2 s / 76%; 1% fee gap (story) 3.3 s / 75% on 26 views;
+  UPI PIN 3.2 s / 73.5%; belated ITR 3.0 s / 90%.
+  Early, not judged: RBI fraud compensation 4.5 s / 74% on 61 views; flat vs reducing loan 2.8 s / 82% on 41 views, so credit + shock alone is not a sure formula.
+  Reach dipped for 24-b and 25-a (3 and 6 views) but the next two got 41 and 61 within half a day, so it looks uneven, not blocked.
+  Pattern: the best hooks name a rupee loss from something the viewer already does (minimum due), not a comparison of two strangers. No more "do dost" openings for now.
+  Testing for 27 Dec: credit + shock hook (home loan 20 vs 30 years, small EMI vs ₹20 lakh extra interest) and saving + question hook (idle ₹1 lakh in savings vs FD,
+  auto sweep; first reel in the saving category). Both open on the viewer's own money.
+  Source note: rbi.org.in home page lists current savings and term deposit rates; SBI's FD rate page does not open from here. RBI Id=12529 covers EMI/tenor choice, Id=12878 prepayment charges.

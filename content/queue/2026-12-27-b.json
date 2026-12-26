@@ -1,0 +1,110 @@
+{
+  "id": "2026-12-27-b",
+  "topic": "Idle money in savings account vs FD, and the auto sweep facility",
+  "category": "saving",
+  "hook_style": "question",
+  "language": "hinglish",
+  "title": "Savings account mein soya paisa",
+  "scenes": [
+    {
+      "voiceover": "Aapke savings account mein ek lakh rupaye pade hain? Ho sakta hai aap saal ke chaar hazaar rupaye miss kar rahe ho.",
+      "voiceover_deva": "आपके सेविंग्स अकाउंट में एक लाख रुपये पड़े हैं? हो सकता है आप साल के चार हज़ार रुपये मिस कर रहे हो.",
+      "visual": {
+        "type": "title",
+        "text": "₹1 lakh bank mein? ₹4,000 miss?"
+      }
+    },
+    {
+      "voiceover": "Dekho, bade banks savings account par lagbhag dhai percent interest dete hain. Matlab ek lakh par, saal ka sirf pachchees sau.",
+      "voiceover_deva": "देखो, बड़े बैंक्स सेविंग्स अकाउंट पर लगभग ढाई परसेंट इंटरेस्ट देते हैं. मतलब एक लाख पर, साल का सिर्फ़ पच्चीस सौ.",
+      "onscreen": "Savings account: 2.5% saalana",
+      "visual": {
+        "type": "image",
+        "prompt": "stack of rupee notes sleeping under a tiny blanket inside a bank locker, cozy playful scene"
+      }
+    },
+    {
+      "voiceover": "Wahi paisa ek saal ki FD mein hota, aur rate maan lo saadhe chhe percent, toh chhiyasath sau rupaye se zyada milte. Yaani chaar hazaar se zyada ka farak.",
+      "voiceover_deva": "वही पैसा एक साल की एफ़ डी में होता, और रेट मान लो साढ़े छह परसेंट, तो छियासठ सौ रुपये से ज़्यादा मिलते. यानी चार हज़ार से ज़्यादा का फ़र्क़.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹1 lakh par 1 saal ka interest",
+          "labels": [
+            "Savings 2.5%",
+            "FD 6.5%"
+          ],
+          "values": [
+            2500,
+            6660
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Par ruko, saara paisa FD mein mat daalo. FD beech mein todi, toh interest kam mil sakta hai aur penalty bhi lag sakti hai. Roz ke kharche ka paisa savings mein hi rakho.",
+      "voiceover_deva": "पर रुको, सारा पैसा एफ़ डी में मत डालो. एफ़ डी बीच में तोड़ी, तो इंटरेस्ट कम मिल सकता है और पेनल्टी भी लग सकती है. रोज़ के ख़र्चे का पैसा सेविंग्स में ही रखो.",
+      "onscreen": "Kharche ka paisa savings mein rakho",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man splitting cash into two jars on a table, one small jar near his wallet and one large jar on a shelf"
+      }
+    },
+    {
+      "voiceover": "Ek aur option hai, auto sweep. Isme limit se upar ka paisa apne aap FD ban jaata hai. Aur balance kam pade, toh wapas savings mein aa jaata hai. Limit har bank mein alag hoti hai.",
+      "voiceover_deva": "एक और ऑप्शन है, ऑटो स्वीप. इसमें लिमिट से ऊपर का पैसा अपने आप एफ़ डी बन जाता है. और बैलेंस कम पड़े, तो वापस सेविंग्स में आ जाता है. लिमिट हर बैंक में अलग होती है.",
+      "onscreen": "Auto sweep: extra paisa apne aap FD",
+      "visual": {
+        "type": "image",
+        "prompt": "two connected glass water tanks with coins flowing between them automatically, clean bright illustration"
+      }
+    },
+    {
+      "voiceover": "Aaj hi apna balance dekho, aur bank se auto sweep ke baare mein pucho. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "आज ही अपना बैलेंस देखो, और बैंक से ऑटो स्वीप के बारे में पूछो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Bank se pucho: auto sweep hai?",
+      "visual": {
+        "type": "image",
+        "prompt": "smiling young Indian woman checking her bank balance on a phone with a cup of chai"
+      }
+    }
+  ],
+  "caption": "Example: savings 2.5%, FD 6.5% (har teen mahine compounding), tax se pehle. Har bank ka rate, sweep limit aur penalty alag hoti hai, pehle check karo. Aapka extra paisa kahan pada hai? Save karo!",
+  "hashtags": [
+    "#savings",
+    "#fixeddeposit",
+    "#savingsaccount",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "RBI current rates: savings deposit rate 2.50%; term deposit rate above 1 year 6.00% to 7.15% (major banks)",
+      "source": "https://www.rbi.org.in/",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Basis for the 6.5% example: a large bank pays 6.50% on 1 to under 2 year deposits from 15 December 2026",
+      "source": "https://www.thehansindia.com/business/sbi-revises-fd-interest-rates-from-december-15-introduces-new-777-day-deposit-scheme-1151900",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Auto sweep moves surplus above a threshold to term deposits, and reverse sweep returns money to savings when the balance falls short; a broken amount is paid at the rate for the period run, with penalty; interest compounds quarterly",
+      "source": "https://sbi.bank.in/web/personal-banking/investments-deposits/deposits/mod",
+      "checked_on": "2026-12-26"
+    },
+    {
+      "claim": "Computed in Python: ₹1,00,000 x 2.5% = ₹2,500; ₹1,00,000 at 6.5% compounded quarterly for 1 year = ₹6,660 interest; gap ₹4,160",
+      "source": "https://www.rbi.org.in/",
+      "checked_on": "2026-12-26"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-26"
+}
