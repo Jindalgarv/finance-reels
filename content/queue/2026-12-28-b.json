@@ -1,0 +1,117 @@
+{
+  "id": "2026-12-28-b",
+  "topic": "Health insurance room rent limit and proportionate deduction",
+  "category": "insurance",
+  "hook_style": "mistake",
+  "language": "hinglish",
+  "title": "Hospital room aur claim ki katauti",
+  "scenes": [
+    {
+      "voiceover": "Health insurance hai, phir bhi pachhattar hazaar rupaye jeb se? Sirf ek galti, hospital mein mehenga room.",
+      "voiceover_deva": "हेल्थ इंश्योरेंस है, फिर भी पचहत्तर हज़ार रुपये जेब से? सिर्फ़ एक ग़लती, हॉस्पिटल में महँगा रूम.",
+      "visual": {
+        "type": "title",
+        "text": "Insurance hai, phir bhi ₹75,000?"
+      }
+    },
+    {
+      "voiceover": "Kai policies mein room rent ki limit hoti hai. Jaise paanch lakh ke cover par ek percent, yaani roz ke paanch hazaar rupaye.",
+      "voiceover_deva": "कई पॉलिसीज़ में रूम रेंट की लिमिट होती है. जैसे पाँच लाख के कवर पर एक परसेंट, यानी रोज़ के पाँच हज़ार रुपये.",
+      "onscreen": "₹5 lakh ka 1% = ₹5,000 roz",
+      "visual": {
+        "type": "image",
+        "prompt": "bright private hospital room with a neat bed and window, a big measuring tape stretched across the room"
+      }
+    },
+    {
+      "voiceover": "Ab socho, aapne das hazaar wala room le liya. Limit aadhi hai, toh surgeon aur operation theatre ka kharcha bhi aadha hi milega. Isko proportionate deduction kehte hain.",
+      "voiceover_deva": "अब सोचो, आपने दस हज़ार वाला रूम ले लिया. लिमिट आधी है, तो सर्जन और ऑपरेशन थिएटर का ख़र्चा भी आधा ही मिलेगा. इसको प्रपोर्शनेट डिडक्शन कहते हैं.",
+      "onscreen": "Room double, claim aadha",
+      "visual": {
+        "type": "image",
+        "prompt": "hospital bill paper being cut in half by large scissors, blank paper, clean illustration"
+      }
+    },
+    {
+      "voiceover": "Paanch din ruke, toh room ke pachchees hazaar aapke. Surgeon aur operation theatre ka bill ek lakh tha, toh uske pachaas hazaar bhi aapke. Total, pachhattar hazaar.",
+      "voiceover_deva": "पाँच दिन रुके, तो रूम के पच्चीस हज़ार आपके. सर्जन और ऑपरेशन थिएटर का बिल एक लाख था, तो उसके पचास हज़ार भी आपके. टोटल, पचहत्तर हज़ार.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Aapki jeb se kitna gaya",
+          "labels": [
+            "Room",
+            "Surgeon + OT",
+            "Total"
+          ],
+          "values": [
+            25000,
+            50000,
+            75000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "Achhi baat, dawai, implant aur test par ye katauti nahi lagti. Aur har policy mein ye limit hoti bhi nahi.",
+      "voiceover_deva": "अच्छी बात, दवाई, इम्प्लांट और टेस्ट पर ये कटौती नहीं लगती. और हर पॉलिसी में ये लिमिट होती भी नहीं.",
+      "onscreen": "Dawai aur test par katauti nahi",
+      "visual": {
+        "type": "image",
+        "prompt": "medicines, a test tube and a stethoscope under a small protective umbrella, soft colors"
+      }
+    },
+    {
+      "voiceover": "Aaj hi apni policy mein room rent limit dekho, aur admit hote waqt usi limit ka room maango. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "आज ही अपनी पॉलिसी में रूम रेंट लिमिट देखो, और एडमिट होते वक़्त उसी लिमिट का रूम माँगो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Policy mein room rent limit dekho",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian couple reading an insurance policy document together at a dining table with chai"
+      }
+    }
+  ],
+  "caption": "Example: ₹5 lakh cover, 1% room limit, ₹10,000 ka room, 5 din, ₹1 lakh surgeon + OT bill. Asli rakam policy aur hospital par depend karti hai. Apne ghar walon ko bhejo, aur batao: aapki policy ki room limit kitni hai?",
+  "hashtags": [
+    "#healthinsurance",
+    "#roomrent",
+    "#insurancetips",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Room rent is usually capped as a percentage of sum insured or a fixed amount (₹5 lakh cover with 1% cap = ₹5,000 a day); above it, associated charges such as surgeon, nursing and OT are cut in the ratio of eligible to actual rent; some plans have no room rent limit",
+      "source": "https://www.outlookmoney.com/personal-finance/a-hospital-room-upgrade-could-cost-you-rs-50000-extra-how-room-rent-limits-affect-health-insurance-claims",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "Policy wording: associated medical expenses (surgeon, anaesthetist, OT charges) are reduced in proportion of eligible room rate to actual rate; pharmacy and consumables, implants and devices, and diagnostics are exempt; not applied where the hospital has no room-based differential billing",
+      "source": "https://icai.newindia.co.in/NIAICAI/images/pdf/ICAI-FLEXI-FLOATER-GROUP-MEDICLAIM-POLICY.pdf",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "The standard Arogya Sanjeevani policy has a room rent limit, and claims above it face proportionate deduction",
+      "source": "https://policyholder.gov.in/web/guest/faq-s-on-standard-health-product-arogya-sanjeevani-product",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "The insurance regulator told insurers not to include pharmacy, implants, medical devices and diagnostics in proportionate deductions",
+      "source": "https://www.business-standard.com/article/companies/out-of-pocket-expenses-of-policyholders-to-fall-after-new-irdai-guidelines-120061200007_1.html",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "Computed in Python: (10,000 - 5,000) x 5 days = ₹25,000; ₹1,00,000 x (1 - 5,000/10,000) = ₹50,000; total ₹75,000",
+      "source": "https://www.outlookmoney.com/personal-finance/a-hospital-room-upgrade-could-cost-you-rs-50000-extra-how-room-rent-limits-affect-health-insurance-claims",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-27"
+}

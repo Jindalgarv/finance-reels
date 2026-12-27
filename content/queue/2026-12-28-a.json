@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-28-a",
+  "topic": "Credit card cash withdrawal from an ATM: fee plus interest from day one",
+  "category": "credit",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Credit card se cash nikalna",
+  "scenes": [
+    {
+      "voiceover": "Credit card se ATM par das hazaar rupaye nikale? Ek mahine mein lagbhag ek hazaar rupaye extra lag sakte hain.",
+      "voiceover_deva": "क्रेडिट कार्ड से ए टी एम पर दस हज़ार रुपये निकाले? एक महीने में लगभग एक हज़ार रुपये एक्स्ट्रा लग सकते हैं.",
+      "visual": {
+        "type": "title",
+        "text": "₹10,000 cash, ₹1,000 extra?"
+      }
+    },
+    {
+      "voiceover": "Dekho, card se shopping karo aur poora bill time par bharo, toh interest nahi lagta. Par cash nikaalne par ye free time milta hi nahi.",
+      "voiceover_deva": "देखो, कार्ड से शॉपिंग करो और पूरा बिल टाइम पर भरो, तो इंटरेस्ट नहीं लगता. पर कैश निकालने पर ये फ़्री टाइम मिलता ही नहीं.",
+      "onscreen": "Cash par interest-free time: zero",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man at an ATM machine inserting a plain credit card, a large hourglass with no sand left standing beside him"
+      }
+    },
+    {
+      "voiceover": "Interest usi din se shuru, jis din cash nikala. Aur upar se cash advance fee bhi, jo kai banks mein kam se kam paanch sau rupaye hai.",
+      "voiceover_deva": "इंटरेस्ट उसी दिन से शुरू, जिस दिन कैश निकाला. और ऊपर से कैश एडवांस फ़ी भी, जो कई बैंक्स में कम से कम पाँच सौ रुपये है.",
+      "onscreen": "Pehle din se interest + fee",
+      "visual": {
+        "type": "image",
+        "prompt": "rupee notes coming out of an ATM with a small running taxi meter attached to them, playful illustration"
+      }
+    },
+    {
+      "voiceover": "Maan lo interest saadhe teen percent mahina hai. Toh das hazaar par fee paanch sau, interest saadhe teen sau, aur GST lagbhag dedh sau. Total, ek hazaar teen rupaye.",
+      "voiceover_deva": "मान लो इंटरेस्ट साढ़े तीन परसेंट महीना है. तो दस हज़ार पर फ़ी पाँच सौ, इंटरेस्ट साढ़े तीन सौ, और जी एस टी लगभग डेढ़ सौ. टोटल, एक हज़ार तीन रुपये.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹10,000 cash ka 1 mahine ka kharcha",
+          "labels": [
+            "Fee",
+            "Interest",
+            "GST",
+            "Total"
+          ],
+          "values": [
+            500,
+            350,
+            153,
+            1003
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 3
+        }
+      }
+    },
+    {
+      "voiceover": "Agar kabhi emergency mein nikaalna hi pade, toh bill ka wait mat karo. Jitni jaldi paisa wapas bharoge, utna kam interest lagega.",
+      "voiceover_deva": "अगर कभी इमरजेंसी में निकालना ही पड़े, तो बिल का वेट मत करो. जितनी जल्दी पैसा वापस भरोगे, उतना कम इंटरेस्ट लगेगा.",
+      "onscreen": "Bill ka wait mat karo, jaldi bharo",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman quickly paying a bill on her phone at home, a wall calendar behind her with no writing"
+      }
+    },
+    {
+      "voiceover": "Isliye credit card ko ATM card mat samjho, aur thoda emergency fund alag rakho. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "इसलिए क्रेडिट कार्ड को ए टी एम कार्ड मत समझो, और थोड़ा इमरजेंसी फ़ंड अलग रखो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Credit card ATM card nahi hai",
+      "visual": {
+        "type": "image",
+        "prompt": "glass jar of coins and rupee notes on a shelf next to a plain credit card, warm home light"
+      }
+    }
+  ],
+  "caption": "Example: ₹10,000 cash, fee ₹500, interest 3.5% mahina, 1 mahina, 18% GST. Har card ka fee aur rate alag hota hai, apne card ke MITC mein 'cash advance' dekho. Kya aapko ye pata tha? Save karo!",
+  "hashtags": [
+    "#creditcard",
+    "#cashadvance",
+    "#creditcardtips",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Cash advance: fee 2.5% or ₹500, whichever is higher, at domestic ATMs; free credit period nil; finance charges up to 3.35% a month from the date of withdrawal until paid in full; 18% tax on fees, interest and charges (one large issuer, correct as per March 2026)",
+      "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/English-MITC-2026.pdf",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "A second large issuer: cash advance fee 2.5%, minimum ₹500; interest from date of withdrawal until full payment; its worked example uses 3.49% a month and 18% GST on interest (basis for the 3.5% example rate)",
+      "source": "https://leads.hdfcbank.com/applications/webforms/apply/HDFC_CC_Landingpage/cc_common_MITC.pdf",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "The interest-free period on card spends applies only if the full outstanding amount is paid by the due date; cash advance fees and charges must be disclosed in the MITC",
+      "source": "https://rbi.org.in/scriptS/BS_ViewMasDirections.aspx?id=13155",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "claim": "Computed in Python: ₹10,000 for 1 month: fee max(2.5%, ₹500) = ₹500; interest 3.5% = ₹350; GST 18% of ₹850 = ₹153; total ₹1,003",
+      "source": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-condition-corporate/English-MITC-2026.pdf",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-27"
+}
