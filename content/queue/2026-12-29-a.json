@@ -1,0 +1,124 @@
+{
+  "id": "2026-12-29-a",
+  "topic": "Failed ATM or UPI transaction: refund deadline and ₹100 a day for delay (RBI Directions, 24 December 2026)",
+  "category": "banking",
+  "hook_style": "question",
+  "language": "hinglish",
+  "title": "Paisa kata, cash nahi mila",
+  "scenes": [
+    {
+      "voiceover": "ATM se cash nahi nikla, par account se paisa kat gaya? Refund mein deri hui, toh har din ke sau rupaye aapke.",
+      "voiceover_deva": "ए टी एम से कैश नहीं निकला, पर अकाउंट से पैसा कट गया? रिफ़ंड में देरी हुई, तो हर दिन के सौ रुपये आपके.",
+      "visual": {
+        "type": "title",
+        "text": "Refund late? ₹100 roz aapka"
+      }
+    },
+    {
+      "voiceover": "Ye RBI ka rule hai, aur chaubees December ko naye directions mein phir se aaya hai. ATM wale case mein, bank ko paanch din ke andar paisa wapas karna hota hai.",
+      "voiceover_deva": "ये आर बी आई का रूल है, और चौबीस दिसंबर को नए डायरेक्शन्स में फिर से आया है. ए टी एम वाले केस में, बैंक को पाँच दिन के अंदर पैसा वापस करना होता है.",
+      "onscreen": "ATM: 5 din mein refund",
+      "visual": {
+        "type": "image",
+        "prompt": "worried Indian man standing at an ATM with an empty cash slot, holding his phone, bright modern illustration"
+      }
+    },
+    {
+      "voiceover": "UPI se dost ko bheja, paisa kata par pahuncha nahi? Toh sirf ek din. Dukaan par UPI kiya aur confirmation nahi aaya? Toh paanch din.",
+      "voiceover_deva": "यू पी आई से दोस्त को भेजा, पैसा कटा पर पहुँचा नहीं? तो सिर्फ़ एक दिन. दुकान पर यू पी आई किया और कन्फ़र्मेशन नहीं आया? तो पाँच दिन.",
+      "onscreen": "Dost ko: 1 din, dukaan par: 5 din",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman at a small grocery shop counter looking at her phone, shopkeeper waiting, a coin floating stuck midway between them"
+      }
+    },
+    {
+      "voiceover": "Ab socho, ATM ka refund paanch ki jagah pandrah din mein aaya. Deri hui das din ki. Das din, sau rupaye roz, matlab poore ek hazaar rupaye extra.",
+      "voiceover_deva": "अब सोचो, ए टी एम का रिफ़ंड पाँच की जगह पंद्रह दिन में आया. देरी हुई दस दिन की. दस दिन, सौ रुपये रोज़, मतलब पूरे एक हज़ार रुपये एक्स्ट्रा.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "ATM refund kitne din mein aaya?",
+          "labels": [
+            "5 din",
+            "6 din",
+            "10 din",
+            "15 din"
+          ],
+          "values": [
+            0,
+            100,
+            500,
+            1000
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 3
+        }
+      }
+    },
+    {
+      "voiceover": "Rule ke hisaab se ye paisa apne aap aana chahiye, bina complaint ke. Par aap khud check karo. Transaction ki date aur reference number sambhal kar rakho.",
+      "voiceover_deva": "रूल के हिसाब से ये पैसा अपने आप आना चाहिए, बिना कंप्लेंट के. पर आप ख़ुद चेक करो. ट्रांज़ैक्शन की डेट और रेफ़रेंस नंबर संभाल कर रखो.",
+      "onscreen": "Date + reference number save karo",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian person at a home desk keeping a paper receipt safely in a folder next to a phone, warm light"
+      }
+    },
+    {
+      "voiceover": "Time nikal gaya? Pehle bank mein complaint karo. Phir bhi baat na bane, toh RBI Ombudsman hai. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "टाइम निकल गया? पहले बैंक में कंप्लेंट करो. फिर भी बात न बने, तो आर बी आई ओम्बड्समैन है. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Pehle bank, phir RBI Ombudsman",
+      "visual": {
+        "type": "image",
+        "prompt": "friendly Indian bank help desk officer listening to a customer, calm and hopeful mood"
+      }
+    }
+  ],
+  "caption": "Paisa kata par transaction fail? ATM: 5 din, UPI dost ko: 1 din, UPI dukaan par: 5 din. Uske baad ₹100 roz. Ye rule tab hai jab transaction aapki galti se fail na hua ho. Aapke saath kabhi hua hai? Save karo, kaam aayega!",
+  "hashtags": [
+    "#upi",
+    "#atm",
+    "#rbi",
+    "#banking",
+    "#moneytips",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "RBI (Digital Payments – Customer Protection) Directions, 2026, dated 24 December 2026, effective immediately; replace the 20 September 2019 TAT circular",
+      "source": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13807",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "claim": "ATM, account debited but cash not dispensed: reversal within T+5 days, then ₹100 per day of delay to the account holder",
+      "source": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13807",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "claim": "UPI fund transfer, debited but beneficiary not credited: reversal by T+1 day; UPI merchant payment, confirmation not received: T+5 days; ₹100 per day beyond that. T is the calendar date of the transaction",
+      "source": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13807",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "claim": "Compensation must be paid suo moto, without waiting for a complaint; applies to failures not attributable to the customer; unresolved cases can go to the Reserve Bank – Integrated Ombudsman Scheme, 2026",
+      "source": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13807",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "claim": "The same time limits and ₹100 a day were already in the 2019 circular",
+      "source": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=11693",
+      "checked_on": "2026-12-28"
+    },
+    {
+      "claim": "Computed in Python: ATM refund on day 5, 6, 10, 15 gives (day − 5) × ₹100 = ₹0, ₹100, ₹500, ₹1,000",
+      "source": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13807",
+      "checked_on": "2026-12-28"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-28"
+}
