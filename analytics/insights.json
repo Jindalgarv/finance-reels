@@ -1,5 +1,5 @@
 {
-  "pulled_at": "2026-12-28T23:30+00:00",
+  "pulled_at": "2026-12-29T20:57+00:00",
   "followers": 1,
   "reels": [
     {
@@ -16,7 +16,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-19T20:37+05:30",
-      "age_days": 9.3,
+      "age_days": 10.2,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhInDiuBlE3/",
       "views": 2,
@@ -44,7 +44,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-20T13:19+05:30",
-      "age_days": 8.7,
+      "age_days": 9.5,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhKZ4oahE-Z/",
       "views": 109,
@@ -72,7 +72,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-20T19:25+05:30",
-      "age_days": 8.4,
+      "age_days": 9.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhLDsIYtzJG/",
       "views": 111,
@@ -100,7 +100,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-21T19:54+05:30",
-      "age_days": 7.4,
+      "age_days": 8.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhNrzCLyiNY/",
       "views": 116,
@@ -127,7 +127,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-22T12:53+05:30",
-      "age_days": 6.7,
+      "age_days": 7.6,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhPgaifCZDV/",
       "views": 115,
@@ -155,7 +155,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-22T19:53+05:30",
-      "age_days": 6.4,
+      "age_days": 7.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhQQjuwBEry/",
       "views": 53,
@@ -182,7 +182,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-23T12:50+05:30",
-      "age_days": 5.7,
+      "age_days": 6.6,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhSE8GKvY5j/",
       "views": 115,
@@ -210,7 +210,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-23T19:51+05:30",
-      "age_days": 5.4,
+      "age_days": 6.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhS1D3MxtMk/",
       "views": 27,
@@ -238,7 +238,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-24T12:50+05:30",
-      "age_days": 4.7,
+      "age_days": 5.6,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhUpr7Ssw3P/",
       "views": 4,
@@ -266,7 +266,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-24T19:50+05:30",
-      "age_days": 4.4,
+      "age_days": 5.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhVZx1-hvHv/",
       "views": 7,
@@ -294,7 +294,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-25T12:50+05:30",
-      "age_days": 3.7,
+      "age_days": 4.6,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhXOgB_tQcL/",
       "views": 44,
@@ -322,7 +322,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-25T19:50+05:30",
-      "age_days": 3.4,
+      "age_days": 4.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhX-gzuyL--/",
       "views": 120,
@@ -350,7 +350,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-26T12:49+05:30",
-      "age_days": 2.7,
+      "age_days": 3.6,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhZzMqABItS/",
       "views": 113,
@@ -378,7 +378,7 @@
         "image"
       ],
       "posted_at_ist": "2026-12-26T19:21+05:30",
-      "age_days": 2.4,
+      "age_days": 3.3,
       "early": false,
       "permalink": "https://www.instagram.com/reel/DhagCoPpck2/",
       "views": 47,
@@ -391,6 +391,62 @@
       "ig_reels_avg_watch_time": 3313,
       "ig_reels_video_view_total_time": 152416,
       "reels_skip_rate": 80
+    },
+    {
+      "id": "2026-12-27-b",
+      "topic": "Idle money in savings account vs FD, and the auto sweep facility",
+      "category": "saving",
+      "hook_style": "question",
+      "visual_mix": [
+        "title",
+        "image",
+        "chart",
+        "image",
+        "image",
+        "image"
+      ],
+      "posted_at_ist": "2026-12-29T12:48+05:30",
+      "age_days": 0.6,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/Dhhhalatc_-/",
+      "views": 113,
+      "reach": 103,
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 0,
+      "ig_reels_avg_watch_time": 7950,
+      "ig_reels_video_view_total_time": 818858,
+      "reels_skip_rate": 58.3
+    },
+    {
+      "id": "2026-12-28-a",
+      "topic": "Credit card cash withdrawal from an ATM: fee plus interest from day one",
+      "category": "credit",
+      "hook_style": "shock",
+      "visual_mix": [
+        "title",
+        "image",
+        "image",
+        "chart",
+        "image",
+        "image"
+      ],
+      "posted_at_ist": "2026-12-29T19:48+05:30",
+      "age_days": 0.3,
+      "early": true,
+      "permalink": "https://www.instagram.com/reel/DhiRdg6OnPR/",
+      "views": 72,
+      "reach": 69,
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "saved": 0,
+      "total_interactions": 1,
+      "ig_reels_avg_watch_time": 4220,
+      "ig_reels_video_view_total_time": 286998,
+      "reels_skip_rate": 67.6
     }
   ]
 }
