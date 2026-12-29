@@ -1,5 +1,5 @@
-gemini gemini-3.1-flash-tts-preview: 2085 tokens
-gemini gemini-3.1-flash-tts-preview: 773 tokens
+gemini gemini-3.1-flash-tts-preview: 2013 tokens
+gemini gemini-3.1-flash-tts-preview: 437 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep18.mp4
-posted {'story': 'dobara', 'episode': 18, 'title': 'Dushman se dosti', 'voice': 'gemini', 'duration': 81.2, 'posted_at_ist': '2026-12-29T09:15+05:30', 'media_id': '17962490601335241', 'permalink': 'https://www.instagram.com/reel/DhhJCYWSo5V/', 'timestamp': '2026-12-29T03:45:36+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep19.mp4
+posted {'story': 'dobara', 'episode': 19, 'title': 'Jealous Vikram', 'voice': 'gemini', 'duration': 70.3, 'posted_at_ist': '2026-12-29T15:14+05:30', 'media_id': '18031690856874181', 'permalink': 'https://www.instagram.com/reel/DhhyKfgPXeT/', 'timestamp': '2026-12-29T09:44:45+0000'}
