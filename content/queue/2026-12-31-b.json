@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-31-b",
+  "topic": "No-cost EMI on credit cards: GST on interest and processing fee",
+  "category": "credit",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "No-cost EMI, phir bhi ₹596 extra",
+  "scenes": [
+    {
+      "voiceover": "Tees hazaar ka phone, no-cost EMI par liya. Phir bhi lagbhag chhe sau rupaye extra kat gaye. Yeh paisa gaya kahan?",
+      "voiceover_deva": "तीस हज़ार का फ़ोन, नो-कॉस्ट ई एम आई पर लिया. फिर भी लगभग छह सौ रुपये एक्स्ट्रा कट गए. यह पैसा गया कहाँ?",
+      "visual": {
+        "type": "title",
+        "text": "No-cost EMI, phir ₹596 kyun?"
+      }
+    },
+    {
+      "voiceover": "Asal mein bank interest leta hi hai. Bas dukaan ya brand, aksar utna hi discount de deta hai. Isliye lagta hai, ki interest zero hai.",
+      "voiceover_deva": "असल में बैंक इंटरेस्ट लेता ही है. बस दुकान या ब्रांड, अक्सर उतना ही डिस्काउंट दे देता है. इसलिए लगता है, कि इंटरेस्ट ज़ीरो है.",
+      "onscreen": "Interest = discount se cover",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian man buying a new smartphone at an electronics shop counter, friendly shopkeeper handing over the box"
+      }
+    },
+    {
+      "voiceover": "Par do cheezein aksar cover nahi hoti. Pehli, us interest par atharah percent GST. Doosri, bank ki processing fee, aur us par bhi GST.",
+      "voiceover_deva": "पर दो चीज़ें अक्सर कवर नहीं होतीं. पहली, उस इंटरेस्ट पर अठारह परसेंट जी एस टी. दूसरी, बैंक की प्रोसेसिंग फ़ी, और उस पर भी जी एस टी.",
+      "onscreen": "GST + processing fee",
+      "visual": {
+        "type": "image",
+        "prompt": "close-up of an Indian man at home looking surprised at a paper bill, a credit card and a new phone on the table"
+      }
+    },
+    {
+      "voiceover": "Example dekho. Chhe mahine ki EMI, solah percent interest, do sau ninyaanve ki fee. Interest par GST, do sau taintaalees. Fee, GST ke saath, teen sau tirpan. Total, paanch sau chhiyaanve.",
+      "voiceover_deva": "एग्ज़ाम्पल देखो. छह महीने की ई एम आई, सोलह परसेंट इंटरेस्ट, दो सौ निन्यानवे की फ़ी. इंटरेस्ट पर जी एस टी, दो सौ तैंतालीस. फ़ी, जी एस टी के साथ, तीन सौ तिरपन. टोटल, पाँच सौ छियानवे.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹30,000 phone, 6 mahine: extra kharcha",
+          "labels": [
+            "Interest par GST",
+            "Fee + GST",
+            "Total extra"
+          ],
+          "values": [
+            243,
+            353,
+            596
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "RBI ka rule hai, ki EMI banane se pehle, principal, interest aur discount saaf dikhana zaroori hai. Toh confirm dabane se pehle, yeh teenon aur fee zaroor padho.",
+      "voiceover_deva": "आर बी आई का रूल है, कि ई एम आई बनाने से पहले, प्रिंसिपल, इंटरेस्ट और डिस्काउंट साफ़ दिखाना ज़रूरी है. तो कन्फ़र्म दबाने से पहले, यह तीनों और फ़ी ज़रूर पढ़ो.",
+      "onscreen": "Pehle dekho: interest, discount, fee",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman carefully checking her smartphone with a pen and notebook at a tidy desk, credit card beside her"
+      }
+    },
+    {
+      "voiceover": "Har bank ka charge alag hota hai. Toh poora hisaab dekho, sirf naam nahi. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "हर बैंक का चार्ज अलग होता है. तो पूरा हिसाब देखो, सिर्फ़ नाम नहीं. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Naam nahi, poora hisaab dekho",
+      "visual": {
+        "type": "image",
+        "prompt": "happy young Indian couple at home with a calculator, a new phone and a piggy bank on the table"
+      }
+    }
+  ],
+  "caption": "Example: ₹30,000 ka phone, 6 mahine, 16% interest (discount se cover), ₹299 fee. Phir bhi lagbhag ₹596 extra. Har bank aur offer mein charge alag hota hai. Agli EMI se pehle ke liye save kar lo.",
+  "hashtags": [
+    "#nocostemi",
+    "#creditcard",
+    "#emi",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "In a No Cost EMI the merchant gives a discount or cashback equal to the interest, but the bank still charges interest; processing fee is ₹99 to ₹699 plus GST; 18% GST applies to the interest component of each EMI",
+      "source": "https://www.hdfc.bank.in/easyemi/credit-card",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "claim": "Merchant EMI processing fee ₹299 plus GST and 16% interest at one large bank; GST applies on interest amount and processing fee. Used as the example's inputs; charges differ by bank",
+      "source": "https://www.axis.bank.in/docs/default-source/default-document-library/charges-applicable-on-credit-card-emi-transactions.pdf",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "claim": "Card issuers must show principal, interest and upfront discount before converting a transaction to EMI, and separately in the bill; an EMI with interest must not be camouflaged as zero-interest or no-cost EMI (para 12(3))",
+      "source": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "claim": "Computed in Python: six EMIs of ₹5,000 (total ₹30,000) at 16% a year reducing balance means a ₹28,648 loan and ₹1,352 interest (offset by the discount). GST 18% on interest ₹243.30; ₹299 fee plus 18% GST ₹352.82; total extra ₹596.12",
+      "source": "https://www.axis.bank.in/docs/default-source/default-document-library/charges-applicable-on-credit-card-emi-transactions.pdf",
+      "checked_on": "2026-12-30"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-30"
+}
