@@ -7,7 +7,7 @@ import { RULES, mentions } from "../src/rules.js";
 
 const MIN = 60_000;
 const NOW = Date.now();
-let env, db, comments, calls, fail;
+let env, db, comments, calls, fail, morePosts;
 
 function d1(sqlite) {
   const prepare = (sql) => {
@@ -35,6 +35,7 @@ beforeEach(() => {
   db.exec(readFileSync(new URL("../schema.sql", import.meta.url), "utf8"));
   env = { DB: d1(db), IG_USER_ID: "1784", IG_ACCESS_TOKEN: "t", LIVE: "true", DM_VIA: "api" };
   comments = [];
+  morePosts = [];
   calls = [];
   fail = () => null;
   globalThis.fetch = async (url, init) => {
@@ -52,8 +53,11 @@ beforeEach(() => {
       return reply(200, { data: [
         { id: "reel", caption: "Comment karo HOLDPAD", username: "tech" },
         { id: "other", caption: "Something else", username: "tech" },
+        ...morePosts,
       ] });
     }
+    const extra = morePosts.find((p) => path === `${p.id}/comments`);
+    if (extra) return reply(200, { data: extra.comments });
     assert.equal(path, "reel/comments"); // posts without the keyword are never read
     const start = Number(u.searchParams.get("after") || 0);
     const next = start + 50 < comments.length;
@@ -88,6 +92,15 @@ test("answers every commenter, whatever they wrote", async () => {
   await bot.scheduled({}, env);
   assert.equal(rows().length, 6);
   assert.equal(sent("/messages").length, 6);
+});
+
+test("each post sends its own product's link, also to the same person", async () => {
+  comments = [comment(1, "nice", "asha")];
+  morePosts = [{ id: "reel2", caption: "Comment karo MACTAP 👇", username: "tech", comments: [comment(2, "wow", "asha")] }];
+  await bot.scheduled({}, env);
+  const links = Object.fromEntries(sent("/messages")
+    .map((c) => [c.body.recipient.comment_id, c.body.message.attachment.payload.buttons[0].url]));
+  assert.deepEqual(links, { 1: "https://github.com/Jindalgarv/holdpad", 2: "https://mactap.vercel.app/" });
 });
 
 test("a rule can be limited to the keyword", async (t) => {
