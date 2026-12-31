@@ -1,0 +1,103 @@
+{
+ "id": "tech-mactap",
+ "topic": "MacTap: tap your MacBook's body to copy, paste, undo and play",
+ "language": "hinglish",
+ "source": "https://mactap.vercel.app/",
+ "speakers": {
+  "mac": "the MacBook: a Bollywood drama queen who cries, scolds and brags",
+  "user": "the owner: angry, then amazed, then guilty"
+ },
+ "lines": [
+  {
+   "who": "user",
+   "style": "furious, shouting at a frozen laptop, out of breath",
+   "text": "Chal na yaar! Hang mat ho!",
+   "deva": "चल ना यार! Hang मत हो!"
+  },
+  {
+   "who": "mac",
+   "style": "wailing like a melodramatic Bollywood victim, loud, shocked, voice cracking",
+   "text": "Aaah! Do thappad?! Maine kya kiya?!",
+   "deva": "आह! दो थप्पड़?! मैंने क्या किया?!",
+   "tag": "<gasp> "
+  },
+  {
+   "who": "user",
+   "style": "suddenly quiet, puzzled, slow",
+   "text": "Ek minute. Ye paste kaise ho gaya?",
+   "deva": "एक मिनट। ये paste कैसे हो गया?"
+  },
+  {
+   "who": "mac",
+   "style": "sulking and tearful, complaining like a hurt child",
+   "text": "Tune do baar maara, maine paste kar diya!",
+   "deva": "तूने दो बार मारा, मैंने paste कर दिया!"
+  },
+  {
+   "who": "user",
+   "style": "amazed, greedy excitement rising",
+   "text": "Matlab laptop thappad se chalta hai?",
+   "deva": "मतलब laptop थप्पड़ से चलता है?"
+  },
+  {
+   "who": "mac",
+   "style": "panicking and scolding very fast, then calm and precise like a proud teacher",
+   "text": "Thappad nahi, pagle! Halka sa tap! Left side, ek tap, copy! Do tap, paste!",
+   "deva": "थप्पड़ नहीं, पगले! हल्का सा tap! Left side, एक tap, copy! दो tap, paste!"
+  },
+  {
+   "who": "user",
+   "style": "curious, whispering",
+   "text": "Aur right side?",
+   "deva": "और right side?"
+  },
+  {
+   "who": "mac",
+   "style": "showing off like a game show host, bursting with energy on the last words",
+   "text": "Ek tap, undo! Do tap, gaana chalu!",
+   "deva": "एक tap, undo! दो tap, गाना चालू!"
+  },
+  {
+   "who": "user",
+   "style": "thrilled, laughing, dancing",
+   "text": "Bhai! Itna talent? Pehle kyun nahi bataya?",
+   "deva": "भाई! इतना talent? पहले क्यों नहीं बताया?"
+  },
+  {
+   "who": "mac",
+   "style": "heartbroken, slow, sobbing, like the saddest scene of a film",
+   "text": "Tune kabhi pyaar se haath hi nahi lagaya!",
+   "deva": "तूने कभी प्यार से हाथ ही नहीं लगाया!"
+  },
+  {
+   "who": "user",
+   "style": "guilty, soft, embarrassed",
+   "text": "Achha sorry. Kitne paise lagenge?",
+   "deva": "अच्छा sorry। कितने पैसे लगेंगे?"
+  },
+  {
+   "who": "mac",
+   "style": "instantly cheerful, crying forgotten, swagger",
+   "text": "Zero! App ka naam MacTap. Kaunsa tap kya karega, wo bhi tu decide kar!",
+   "deva": "Zero! App का नाम MacTap। कौनसा tap क्या करेगा, वो भी तू decide कर!"
+  },
+  {
+   "who": "user",
+   "style": "hopeful, sheepish",
+   "text": "Aur mera purana M1 Air?",
+   "deva": "और मेरा पुराना M1 Air?"
+  },
+  {
+   "who": "mac",
+   "style": "completely deadpan, dry, unimpressed",
+   "text": "Usko tap karega na? Sirf tabla bajega!",
+   "deva": "उसको tap करेगा ना? सिर्फ तबला बजेगा!"
+  },
+  {
+   "who": "mac",
+   "style": "talking straight to the audience, warm, energetic, inviting",
+   "text": "Tumhe bhi chahiye? Comment karo MacTap, link seedha tumhare DM mein!",
+   "deva": "तुम्हें भी चाहिए? Comment करो MacTap, link सीधा तुम्हारे DM में!"
+  }
+ ]
+}
