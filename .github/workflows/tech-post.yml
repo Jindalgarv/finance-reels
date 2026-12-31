@@ -1,0 +1,40 @@
+name: Post tech reel
+
+on:
+  push:
+    # work branches only, so that merging never posts anything
+    branches: ["claude/**"]
+    paths: ["triggers/tech-post"]
+
+concurrency:
+  group: tech-post
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r pipeline/requirements.txt
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+          IG_USER_ID: "17841470557476620" # @techin60sec.in
+          GITHUB_TOKEN: ${{ github.token }}
+          MEDIA_MODE: github
+          MEDIA_BRANCH: media-tech
+        run: |
+          set -o pipefail
+          python tools/tech_post.py "$(cat triggers/tech-post)" 2>&1 | python pipeline/redact.py
+      - if: always()
+        run: |
+          git add analytics/tech-posts.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git -c user.name=reels-bot -c user.email=reels-bot@users.noreply.github.com commit -qm "Tech reel posted"
+          git push -q
