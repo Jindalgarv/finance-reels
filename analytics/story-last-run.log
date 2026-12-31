@@ -1,5 +1,17 @@
-gemini gemini-3.1-flash-tts-preview: 2091 tokens
-gemini gemini-3.1-flash-tts-preview: 531 tokens
+gemini gemini-3.1-flash-tts-preview: 2639 tokens
+gemini gemini-2.5-flash-preview-tts: 376 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep26.mp4
-posted {'story': 'dobara', 'episode': 26, 'title': 'Aadha sach', 'voice': 'gemini', 'duration': 75.5, 'posted_at_ist': '2026-12-31T15:17+05:30', 'media_id': '18140064127743397', 'permalink': 'https://www.instagram.com/reel/Dhm8CeshQf7/', 'timestamp': '2026-12-31T09:47:18+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep27.mp4
+Traceback (most recent call last):
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 224, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 209, in main
+    result = publish_reel(mp4, cap, video_url=host_publicly(mp4))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 70, in publish_reel
+    s = _check(requests.get(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
+    raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
+RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AqXLYLmTKJJCIgMJB34i5xb'}}
