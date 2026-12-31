@@ -13,4 +13,4 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
     raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
-RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A5jVpJE-lvTqBXDIjumF5lj'}}
+RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A6LG4AvBuTlplPm-Vv8O_yO'}}
