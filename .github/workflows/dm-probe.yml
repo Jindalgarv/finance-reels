@@ -1,0 +1,23 @@
+name: DM probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Is the MacTap reel visible to the bot (counts and flags only; the log is public)
+        env:
+          TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+        run: |
+          g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
+          IG=17841470557476620; M=17937320088435087
+          g "$M?fields=id,media_type,media_product_type,is_shared_to_feed,timestamp,comments_count,permalink,username" | jq -c . | sed 's/^/reel /'
+          g "$M/comments?fields=id&limit=50" | jq -c '.error // {comments: (.data | length)}' | sed 's/^/comments /'
+          g "$IG/media?fields=id,timestamp&limit=10" | jq -c '.error // .data' | sed 's/^/media /'
+          g "$IG/media?fields=id,caption,username&limit=10" | jq -c '.error // [.data[] | {id, mactap: ((.caption // "") | ascii_downcase | contains("mactap"))}]' | sed 's/^/media-as-bot /'
+          g "$IG?fields=media_count,username" | jq -c '.error // {media_count}' | sed 's/^/account /'
