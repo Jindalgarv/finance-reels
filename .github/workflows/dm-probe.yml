@@ -1,0 +1,25 @@
+name: DM probe (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: The first MacTap comment (counts, ids and flags only; the log is public)
+        env:
+          TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+          CF: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/d1/database
+          CFT: ${{ secrets.CF_DEPLOY_TOKEN }}
+        run: |
+          g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
+          M=18111928790343836
+          DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
+          curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d "{\"sql\":\"SELECT id, datetime(created/1000,'unixepoch') created, status, attempts, datetime(next_try/1000,'unixepoch') next_try, last_error FROM comments WHERE rule='mactap'\"}" "$CF/$DB/query" | jq -c '.result[0].results[]' | sed 's/^/row /'
+          g "$M?fields=comments_count,permalink" | jq -c . | sed 's/^/reel /'
+          g "$M/comments?fields=id,timestamp,username,hidden,replies{id,username}&limit=50" | jq -c '.error // (.data[] | {id, timestamp, hidden, own: (.username == "techin60sec.in"), replies: [.replies.data[]? | {own: (.username == "techin60sec.in")}]})' | sed 's/^/comment /'
+          g "18117699341153072?fields=id,timestamp,hidden" | jq -c . | sed 's/^/that-comment /'
