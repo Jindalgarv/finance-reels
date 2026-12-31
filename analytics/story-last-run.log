@@ -1,5 +1,4 @@
-gemini gemini-3.1-flash-tts-preview: 2639 tokens
-gemini gemini-2.5-flash-preview-tts: 376 tokens
+voice from cache (gemini)
 voice engine: gemini
 public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep27.mp4
 Traceback (most recent call last):
@@ -14,4 +13,4 @@ Traceback (most recent call last):
         ^^^^^^^^^^^^^^^^^^^^
   File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
     raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
-RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AqXLYLmTKJJCIgMJB34i5xb'}}
+RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A5jVpJE-lvTqBXDIjumF5lj'}}
