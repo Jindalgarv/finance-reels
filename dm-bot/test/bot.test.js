@@ -170,6 +170,37 @@ test("a failed public reply never sends the DM twice", async () => {
   assert.equal(sent("/replies").length, 1);
 });
 
+const deleted = { code: 100, error_subcode: 33, message: "does not exist" };
+
+test("a comment deleted after the DM: the new comment gets the reply, not a second DM", async () => {
+  comments = [comment(1, "mac", "asha", NOW - 2 * MIN)];
+  await scan(env, NOW);
+  fail = (path) => path === "1/replies" && deleted;
+  await send(env, NOW);
+  assert.equal(rows()[0].status, "gone_dm_ok");
+  comments = [comment(2, "mac", "asha", NOW - MIN)];
+  await scan(env, NOW);
+  await send(env, NOW);
+  assert.equal(sent("/messages").length, 1);
+  assert.equal(sent("2/replies").length, 1);
+  assert.deepEqual(rows(), [{ id: "2", status: "done", attempts: 1 }]);
+});
+
+test("a comment deleted before the DM: the new comment gets both", async () => {
+  comments = [comment(1, "mac", "asha", NOW - 2 * MIN)];
+  await scan(env, NOW);
+  fail = (path, body) => (path === "1/replies" || body.recipient?.comment_id === "1") && deleted;
+  for (let i = 0; i < 3; i++) await send(env, NOW + i * 70 * MIN);
+  assert.equal(rows()[0].status, "gone");
+  await scan(env, NOW); // the same or an older comment never revives it
+  assert.equal(rows()[0].status, "gone");
+  comments = [comment(2, "mac", "asha", NOW - MIN)];
+  await scan(env, NOW);
+  await send(env, NOW);
+  assert.deepEqual(sent("/messages").map((c) => c.body.recipient.comment_id), ["2"]);
+  assert.equal(sent("2/replies").length, 1);
+});
+
 test("a rush of comments is fully collected and sent under the hourly limit", async () => {
   comments = Array.from({ length: 130 }, (_, i) => comment(1000 - i, "holdpad", `u${i}`, NOW - i * 1000));
   await scan(env, NOW);

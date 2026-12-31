@@ -12,9 +12,19 @@ const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
 const TEMPORARY = new Set([1, 2, 3, 4, 10, 17, 32, 102, 190, 200, 368, 613, 80002, 80006]);
 
+// One row per person and rule. If their comment was deleted before it was answered, a newer comment
+// takes its place; the DM is not repeated if it had already gone out.
+const ADD_COMMENT = `INSERT INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)
+  ON CONFLICT (id) DO NOTHING
+  ON CONFLICT (rule, person) DO UPDATE SET
+    id = excluded.id, created = excluded.created, attempts = 0, next_try = 0,
+    status = CASE status WHEN 'gone' THEN 'new' ELSE 'dm_ok' END
+  WHERE status IN ('gone', 'gone_dm_ok') AND excluded.created > created`;
+
 class GraphError extends Error {
   constructor(status, error = {}) {
     super(`${status} code ${error.code} sub ${error.error_subcode}: ${error.message || "no message"}`.slice(0, 300));
+    this.gone = error.code === 100 && error.error_subcode === 33; // the comment was deleted
     this.temporary = status >= 500 || status === 429 || TEMPORARY.has(error.code) || error.code === undefined;
   }
 }
@@ -45,7 +55,7 @@ async function scanPost(env, media, rule, now) {
       .filter((c) => (rule.everyone || mentions(c.text, rule.keyword)) && now - c.at < REPLY_WINDOW)
       .filter((c) => (c.username || c.from?.username) !== media.username)
       .map((c) => env.DB
-        .prepare("INSERT OR IGNORE INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)")
+        .prepare(ADD_COMMENT)
         .bind(c.id, rule.keyword, c.from?.id || c.username || c.id, c.at));
     if (inserts.length) await env.DB.batch(inserts);
     newest = Math.max(newest, ...comments.map((c) => c.at));
@@ -118,7 +128,8 @@ async function handle(env, row) {
   try {
     await graph(env, `${row.id}/replies`, { message });
   } catch (e) {
-    // The comment may be deleted or hidden; the DM is what matters.
+    if (e.gone) return setStatus(env, row.id, status === "dm_ok" ? "gone_dm_ok" : "gone", e.message);
+    // The comment may be hidden; the DM is what matters.
     if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;
     return setStatus(env, row.id, "done", e.message);
   }

@@ -19,7 +19,9 @@ jobs:
           g() { curl -gs -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$1"; }
           M=18111928790343836
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
-          curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d "{\"sql\":\"SELECT id, datetime(created/1000,'unixepoch') created, status, attempts, datetime(next_try/1000,'unixepoch') next_try, last_error FROM comments WHERE rule='mactap'\"}" "$CF/$DB/query" | jq -c '.result[0].results[]' | sed 's/^/row /'
-          g "$M?fields=comments_count,permalink" | jq -c . | sed 's/^/reel /'
-          g "$M/comments?fields=id,timestamp,username,hidden,replies{id,username}&limit=50" | jq -c '.error // (.data[] | {id, timestamp, hidden, own: (.username == "techin60sec.in"), replies: [.replies.data[]? | {own: (.username == "techin60sec.in")}]})' | sed 's/^/comment /'
-          g "18117699341153072?fields=id,timestamp,hidden" | jq -c . | sed 's/^/that-comment /'
+          sql() { curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d "{\"sql\":\"$1\"}" "$CF/$DB/query"; }
+          sleep 50 # let the new version deploy
+          sql "UPDATE comments SET status='gone' WHERE id='18117699341153072'" | jq -c '.success' | sed 's/^/reset /'
+          sleep 125
+          sql "SELECT id, status, attempts, last_error FROM comments WHERE rule='mactap'" | jq -c '.result[0].results[]' | sed 's/^/row /'
+          g "$M/comments?fields=id,timestamp,username,replies{id,username}&limit=50" | jq -c '.error // (.data[] | {id, timestamp, own: (.username == "techin60sec.in"), answered: ([.replies.data[]? | select(.username == "techin60sec.in")] | length)})' | sed 's/^/comment /'
