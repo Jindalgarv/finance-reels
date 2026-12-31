@@ -1,0 +1,110 @@
+{
+  "id": "2027-01-01-b",
+  "topic": "Unclaimed bank deposits after 10 years and how to search them on RBI's UDGAM portal",
+  "category": "money-basics",
+  "hook_style": "curiosity",
+  "language": "hinglish",
+  "title": "Purane bank account ka bhoola paisa",
+  "scenes": [
+    {
+      "voiceover": "Ghar mein koi purani passbook padi hai? Ho sakta hai, usmein aapke parivaar ka bhoola hua paisa ho.",
+      "voiceover_deva": "घर में कोई पुरानी पासबुक पड़ी है? हो सकता है, उसमें आपके परिवार का भूला हुआ पैसा हो.",
+      "visual": {
+        "type": "title",
+        "text": "Purani passbook mein bhoola paisa?"
+      }
+    },
+    {
+      "voiceover": "Socho, papa ne saalon pehle ek account khola, phir naukri badli, aur sab bhool gaye. Dus saal tak koi use na kare, toh yeh paisa unclaimed ban jaata hai.",
+      "voiceover_deva": "सोचो, पापा ने सालों पहले एक अकाउंट खोला, फिर नौकरी बदली, और सब भूल गए. दस साल तक कोई यूज़ ना करे, तो यह पैसा अनक्लेम्ड बन जाता है.",
+      "onscreen": "10 saal koi use nahi = unclaimed",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian father and adult daughter finding an old bank passbook in a dusty steel trunk at home"
+      }
+    },
+    {
+      "voiceover": "Phir bank ise RBI ke ek alag fund mein bhej deta hai. Par tension mat lo, paisa dooba nahi. Aap ya aapke legal heirs, ise kabhi bhi claim kar sakte ho.",
+      "voiceover_deva": "फिर बैंक इसे आर बी आई के एक अलग फ़ंड में भेज देता है. पर टेंशन मत लो, पैसा डूबा नहीं. आप या आपके लीगल एयर्स, इसे कभी भी क्लेम कर सकते हो.",
+      "onscreen": "Claim ki koi last date nahi",
+      "visual": {
+        "type": "image",
+        "prompt": "large secure bank vault with neat stacks of rupee notes and an old passbook resting in front, warm light"
+      }
+    },
+    {
+      "voiceover": "Aur log le bhi rahe hain. RBI ke mutabik, pehle har mahine average ek sau assi crore wapas hote the. October do hazaar pachchees se, saat sau saath crore.",
+      "voiceover_deva": "और लोग ले भी रहे हैं. आर बी आई के मुताबिक, पहले हर महीने एवरेज एक सौ अस्सी करोड़ वापस होते थे. अक्टूबर दो हज़ार पच्चीस से, सात सौ साठ करोड़.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Har mahine wapas mila paisa (₹ crore)",
+          "labels": [
+            "Apr-Sep 2025",
+            "Oct 2025 se"
+          ],
+          "values": [
+            180,
+            760
+          ],
+          "unit": " cr",
+          "unitPosition": "suffix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Dhoondhne ke liye RBI ka UDGAM portal hai. Mobile number se register karo, naam aur bank daalo, saath mein PAN ya date of birth. Kuch mile, toh claim usi bank mein hoga.",
+      "voiceover_deva": "ढूँढने के लिए आर बी आई का उद्गम पोर्टल है. मोबाइल नंबर से रजिस्टर करो, नाम और बैंक डालो, साथ में पैन या डेट ऑफ़ बर्थ. कुछ मिले, तो क्लेम उसी बैंक में होगा.",
+      "onscreen": "RBI portal: UDGAM",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman and her elderly father searching together on a laptop at the dining table, old passbook beside them"
+      }
+    },
+    {
+      "voiceover": "Aaj hi ghar par poochho, koi purana account hai kya? Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "आज ही घर पर पूछो, कोई पुराना अकाउंट है क्या? ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Ghar par aaj hi poochho",
+      "visual": {
+        "type": "image",
+        "prompt": "smiling three generation Indian family chatting in the living room, grandfather holding an old passbook"
+      }
+    }
+  ],
+  "caption": "Sirf sarkari bankon ka hi ₹60,518 crore unclaimed paisa RBI ke fund mein tha (January 2026). UDGAM par sirf search hota hai, claim bank mein hota hai. Yeh reel apne mummy papa ko bhejo.",
+  "hashtags": [
+    "#udgam",
+    "#unclaimeddeposits",
+    "#rbi",
+    "#banking",
+    "#moneytips",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Balances in deposit accounts not operated for 10 years or more are unclaimed and move to RBI's DEA Fund; depositor or legal heirs can still claim through the bank; no time limit is prescribed for a claim",
+      "source": "https://rbi.org.in/scripts/FAQView.aspx?Id=165",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "UDGAM is RBI's search portal: register with name and mobile number; search by account holder name, bank and one of PAN, driving licence, voter ID, passport or date of birth; deposits can be claimed only from the respective bank",
+      "source": "https://rbi.org.in/scripts/FAQView.aspx?Id=166",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "RBI: average monthly payout of unclaimed deposits was ₹760 crore from October 2025 onward against ₹180 crore in April to September 2025 (reported 8 April 2026)",
+      "source": "https://www.business-standard.com/finance/news/avg-unclaimed-deposit-payouts-rise-rs-760-crore-month-rbi-126040800914_1.html",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "Public sector banks' unclaimed deposits transferred to the DEA Fund: ₹60,518 crore as on 31 January 2026",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2244475&reg=3&lang=1",
+      "checked_on": "2026-12-31"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-31"
+}

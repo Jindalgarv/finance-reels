@@ -1,0 +1,105 @@
+{
+  "id": "2026-12-31-a",
+  "topic": "Cost of stopping a SIP for one year (₹5,000 a month)",
+  "category": "investing-basics",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "Ek saal SIP roki, ₹3 lakh kam",
+  "scenes": [
+    {
+      "voiceover": "Neha ne sirf ek saal SIP roki. Saath hazaar rupaye bache. Par baad mein, teen lakh se zyada kam mile. Kaise?",
+      "voiceover_deva": "नेहा ने सिर्फ़ एक साल एस आई पी रोकी. साठ हज़ार रुपये बचे. पर बाद में, तीन लाख से ज़्यादा कम मिले. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "1 saal SIP roki, ₹3 lakh kam?"
+      }
+    },
+    {
+      "voiceover": "Neha har mahine paanch hazaar ki SIP karti thi. Plan bees saal ka tha. Teesre saal usne socha, ek saal break le leti hoon, kya farak padega.",
+      "voiceover_deva": "नेहा हर महीने पाँच हज़ार की एस आई पी करती थी. प्लान बीस साल का था. तीसरे साल उसने सोचा, एक साल ब्रेक ले लेती हूँ, क्या फ़र्क़ पड़ेगा.",
+      "onscreen": "SIP: ₹5,000 har mahine",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman on a sofa looking at her phone thoughtfully, shopping bags beside her, warm evening light"
+      }
+    },
+    {
+      "voiceover": "Ab maan lo paisa das percent saalana se badhta hai. Us ek saal ke saath hazaar, plan ke end tak, lagbhag teen lakh unnees hazaar ban jaate.",
+      "voiceover_deva": "अब मान लो पैसा दस परसेंट सालाना से बढ़ता है. उस एक साल के साठ हज़ार, प्लान के एंड तक, लगभग तीन लाख उन्नीस हज़ार बन जाते.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Us 1 saal ka paisa (agar 10% saalana)",
+          "labels": [
+            "Jo nahi daala",
+            "20 saal baad banta"
+          ],
+          "values": [
+            60000,
+            319456
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 1
+        }
+      }
+    },
+    {
+      "voiceover": "Matlab nuksaan sirf saath hazaar ka nahi tha. Us paise ko badhne ke liye, satrah saal aur milne wale the. Wahi time chala gaya.",
+      "voiceover_deva": "मतलब नुक़सान सिर्फ़ साठ हज़ार का नहीं था. उस पैसे को बढ़ने के लिए, सत्रह साल और मिलने वाले थे. वही टाइम चला गया.",
+      "onscreen": "Asli nuksaan: time",
+      "visual": {
+        "type": "image",
+        "prompt": "a small sapling in a pot beside a large leafy tree in a sunny Indian garden, an old wall clock leaning on the tree"
+      }
+    },
+    {
+      "voiceover": "Kabhi paisa sach mein tight ho, toh rokna galat nahi hai. Par pehle socho, kya chhoti SIP chal sakti hai? Do hazaar bhi zero se behtar hai.",
+      "voiceover_deva": "कभी पैसा सच में टाइट हो, तो रोकना ग़लत नहीं है. पर पहले सोचो, क्या छोटी एस आई पी चल सकती है? दो हज़ार भी ज़ीरो से बेहतर है.",
+      "onscreen": "Band karne se pehle: chhoti SIP?",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman at a kitchen table putting a few coins into a small clay piggy bank, notebook and tea beside her"
+      }
+    },
+    {
+      "voiceover": "Yaad rakho, returns fixed nahi hote, loss bhi ho sakta hai. Par shuru ke saal sabse keemti hote hain. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "याद रखो, रिटर्न्स फ़िक्स्ड नहीं होते, लॉस भी हो सकता है. पर शुरू के साल सबसे क़ीमती होते हैं. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Shuru ke saal sabse keemti",
+      "visual": {
+        "type": "image",
+        "prompt": "smiling young Indian woman on a balcony at sunrise with a notebook and a growing plant"
+      }
+    }
+  ],
+  "caption": "Example: ₹5,000 ki SIP, 20 saal, agar 10% saalana badhe. Bina ruke: lagbhag ₹36.2 lakh. Teesre saal 12 mahine roki: lagbhag ₹33 lakh. Returns fixed nahi hote. Kya aapne kabhi SIP roki hai?",
+  "hashtags": [
+    "#sip",
+    "#mutualfunds",
+    "#compounding",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "Hypothetical, computed in Python: ₹5,000 at the start of each month, 10% a year effective, 20 years: ₹36,19,934. Skipping the 12 instalments of year 3 (₹60,000): ₹33,00,478. Gap ₹3,19,456, which is what those 12 instalments would have grown to over the remaining 17 to 18 years",
+      "source": "https://mf.nipponindiaim.com/mutual-fund-articles/should-you-pause-sip",
+      "checked_on": "2026-12-30"
+    },
+    {
+      "claim": "Pausing a SIP means temporarily stopping contributions without redeeming existing investments; the main cost is missed compounding (fund house's own example: a six-month pause in year five of a 15-year SIP lowers the corpus)",
+      "source": "https://mf.nipponindiaim.com/mutual-fund-articles/should-you-pause-sip",
+      "checked_on": "2026-12-30"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-30",
+  "posted": {
+    "media_id": "18103259495133775",
+    "permalink": "https://www.instagram.com/reel/DhmrV0KsDZy/",
+    "timestamp": "2026-12-31T07:21:00+0000"
+  }
+}

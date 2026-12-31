@@ -3,25 +3,25 @@
 Started 2026-12-19. Hinglish since 19 Dec; Sarvam voice since 20 Dec. Judge reels only after 2 full days.
 About 120 views per reel at best and 1 follower, so everything here is a hint, not proof.
 
-## Scoreboard (29 Dec, reels 2+ days old, avg watch / skip)
+## Scoreboard (31 Dec, reels 2+ days old, avg watch / skip)
 - Compounding, start 10 years early (investing, story, chart): 6.8 s / 75%, 1 save, 1 share
-- Step-up SIP, ₹500 more a month each year (investing, story, chart): 6.5 s / 68%, 113 views, no saves or shares
-- RBI fraud compensation (scams, shock, chart): 6.4 s / 66%, 1 share, most views (120)
+- Step-up SIP, ₹500 more a month each year (investing, story, chart): 6.5 s / 69%, 114 views, no saves or shares
+- RBI fraud compensation (scams, shock, chart): 6.3 s / 66%, 1 share, most views (121)
 - Credit card minimum due (credit, shock, chart): 6.1 s / 65%, 2 saves. Best skip rate, most saves
 - 50/30/20 (budgeting, number, chart): 5.5 s / 78%, 1 save, 1 share
 - DICGC ₹5 lakh (banking, question, chart): 5.2 s / 76%, 1 share
 - 1% fund fee (investing, story, chart): 3.7 s / 72% on 27 views
-- Home loan 20 vs 30 years (credit, shock, chart): 3.3 s / 80% on 47 views
+- Home loan 20 vs 30 years (credit, shock, chart): 3.3 s / 80% on 48 views
 - UPI PIN (scams, myth, no chart): 3.2 s / 73.5%, 1 save, 1 share
 - Belated ITR (tax, mistake, chart): 3.0 s / 90%, 1 save, 1 share. Weakest hook
-- Flat vs reducing loan (credit, shock, chart): 2.8 s / 81% on 44 views
-- Too few views to judge: Rule of 72 (2), insurance free look (4), sale discounts (7)
+- Flat vs reducing loan (credit, shock, chart): 2.7 s / 81% on 45 views
+- Too few views to judge: Rule of 72 (2), insurance free look (4), sale discounts (8)
 
-Nothing is early now: the pause means every posted reel is over 2 days old.
+Early, do not judge: savings vs FD (27-b, 7.9 s / 59% on 114 views after 1.5 days, still the best on both), card cash withdrawal (28-a, 5.1 s / 63% on 91 views after 1.3 days, 2 likes), room rent (28-b, 8 views) and failed ATM refund (29-a, 6.5 s / 69% on 14 views).
 
 ## What seems to work
 - A rupee loss or gain from something the viewer already does, said in the first line, plus one chart.
-- Small everyday amounts (minimum due, SIP, fraud loss) lead. Loan comparisons are weak: flat vs reducing (2.8 s / 81%) and home loan tenure (3.3 s / 80%) both failed, on under 50 views each. No more loan-rate or tenure reels for now.
+- Small everyday amounts (minimum due, SIP, fraud loss) lead. Loan comparisons are weak: flat vs reducing (2.7 s / 81%) and home loan tenure (3.3 s / 80%) both failed, on under 50 views each. No more loan-rate or tenure reels for now.
 - "Money you are owed" (fraud compensation) did as well as "money you lose" (minimum due).
 - Rules and deadlines as the opener lose people. Open with the rupee loss, then the rule.
 - "Do dost" (two strangers) openings are mixed: avoid for now.
@@ -31,13 +31,16 @@ Nothing is early now: the pause means every posted reel is over 2 days old.
 - Reach is uneven (24-b and 25-a got 3 and 6 views, later reels 110+), not blocked.
 
 ## Tests running
-- Posting was paused from 27 Dec morning to 29 Dec morning. Do not read that gap as a reach drop. Queued files post in order, later than their file dates: 27-b and 28-a are due on 29 Dec, 28-b and 29-a on 30 Dec.
-- No scripts were written on 29 Dec because the queue was already 4 deep. Write 2 on 30 Dec if it is down to 2.
+- Posting was paused from 27 Dec morning to 29 Dec morning. Do not read that gap as a reach drop. 28-b and 29-a posted on 30 Dec; 31-a and 31-b are due on 31 Dec.
 - 27 Dec b: saving + question (idle ₹1 lakh vs FD, auto sweep). First saving reel.
 - 28 Dec a: credit + shock (credit card cash withdrawal, ₹10,000 costs about ₹1,000). Repeats the minimum-due format.
 - 28 Dec b: insurance + mistake (room rent limit, ₹75,000 from pocket). Tests whether a rupee loss rescues the mistake hook and insurance.
 - 29 Dec a: banking + question (failed ATM/UPI refund late, ₹100 a day). Repeats the "money you are owed" angle of the fraud reel. Only one script written, because the queue limit is 4.
-- Next ideas: SIP pause cost (investing + story, the best format) first, then no-cost EMI, nominee missing, gold loan basics, UPI/card everyday habits.
+- 31 Dec a: investing + story (SIP stopped for a year, ₹60,000 skipped, ₹3.2 lakh less). One character, not two friends.
+- 31 Dec b: credit + shock (no-cost EMI, ₹596 extra on a ₹30,000 phone). A card habit with a small rupee loss, not a loan-rate reel.
+- 1 Jan a: banking + shock (minimum balance charge, ₹4,320 a year, zero-balance basic account). Follows the savings vs FD start: a loss from an account everyone has.
+- 1 Jan b: money-basics + curiosity (old passbook, unclaimed deposits, UDGAM). New test: family story plus "money you are owed", no rupee loss in the hook.
+- Next ideas: RD vs savings, nominee missing, gold loan basics, ATM free limit (check RBI's 27 Nov 2026 ATM directions first), UPI/card everyday habits.
 
 ## Source notes
 - Insurance free look: policyholder.gov.in still shows 15 days; PIB (23 Apr 2026) confirms 30 days.
@@ -47,3 +50,6 @@ Nothing is early now: the pause means every posted reel is over 2 days old.
 - Credit cards: RBI Directions 2025, Id=13155 (updated 1 Oct 2026). Cash advance fees: the SBI Card MITC dated March 2026; older copies on the same site show an outdated ₹300 minimum.
 - Room rent deduction: the regulator's 2020 circular was read through Business Standard and a policy wording, not on irdai.gov.in.
 - Failed transactions: RBI Id=13807 (24 Dec 2026) replaced the 2019 circular; same limits (ATM T+5, UPI transfer T+1, UPI merchant T+5, ₹100 a day).
+- No-cost EMI: RBI Id=13155 para 12(3); fees and GST from the HDFC Bank EasyEMI page and the Axis Bank EMI charges PDF.
+- Minimum balance and BSBD: RBI Id=13140 (updated 1 Oct 2026) paras 86, 90, 91, 160. Charge rate from the ICICI Bank service charges page (6% of shortfall, max ₹500).
+- Unclaimed deposits: RBI FAQ Id=165 and 166 (the bank count there is from March 2024). ₹60,518 crore in PIB PRID 2244475 is public sector banks only.

@@ -1,0 +1,114 @@
+{
+  "id": "2027-01-01-a",
+  "topic": "Savings account minimum balance charge and the zero-balance basic account (BSBD)",
+  "category": "banking",
+  "hook_style": "shock",
+  "language": "hinglish",
+  "title": "Kam balance ka ₹4,320 charge",
+  "scenes": [
+    {
+      "voiceover": "Savings account mein balance kam rakha, aur saal mein chaar hazaar teen sau bees rupaye kat gaye. Kaise? Dekho.",
+      "voiceover_deva": "सेविंग्स अकाउंट में बैलेंस कम रखा, और साल में चार हज़ार तीन सौ बीस रुपये कट गए. कैसे? देखो.",
+      "visual": {
+        "type": "title",
+        "text": "Kam balance, ₹4,320 ka charge?"
+      }
+    },
+    {
+      "voiceover": "Kai savings accounts mein minimum average balance rakhna padta hai. Socho, limit das hazaar hai, aur aapka average sirf chaar hazaar raha. Matlab chhe hazaar kam.",
+      "voiceover_deva": "कई सेविंग्स अकाउंट्स में मिनिमम एवरेज बैलेंस रखना पड़ता है. सोचो, लिमिट दस हज़ार है, और आपका एवरेज सिर्फ़ चार हज़ार रहा. मतलब छह हज़ार कम.",
+      "onscreen": "Limit ₹10,000, balance ₹4,000",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian man at a tea stall looking worried at his smartphone, wallet open with only a few notes"
+      }
+    },
+    {
+      "voiceover": "Agar bank is kami par chhe percent charge le, toh mahine ke teen sau saath rupaye. Tax alag. Balance jitna kam, charge utna zyada.",
+      "voiceover_deva": "अगर बैंक इस कमी पर छह परसेंट चार्ज ले, तो महीने के तीन सौ साठ रुपये. टैक्स अलग. बैलेंस जितना कम, चार्ज उतना ज़्यादा.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "Har mahine ka charge (limit ₹10,000)",
+          "labels": [
+            "₹8,000 balance",
+            "₹6,000 balance",
+            "₹4,000 balance",
+            "₹2,000 balance"
+          ],
+          "values": [
+            120,
+            240,
+            360,
+            480
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "Par RBI ka rule hai, ki bank pehle aapko message ya email karega. Phir balance theek karne ke liye, kam se kam ek mahina dega.",
+      "voiceover_deva": "पर आर बी आई का रूल है, कि बैंक पहले आपको मैसेज या ईमेल करेगा. फिर बैलेंस ठीक करने के लिए, कम से कम एक महीना देगा.",
+      "onscreen": "Pehle notice, phir 1 mahina",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman on a sofa at home reading a message on her smartphone, calendar on the wall behind her"
+      }
+    },
+    {
+      "voiceover": "Balance rakhna mushkil hai? Toh bank se basic savings account maango, yaani BSBD. Ismein minimum balance zero. Purana account bhi, likhit request par, saat din mein badal sakta hai.",
+      "voiceover_deva": "बैलेंस रखना मुश्किल है? तो बैंक से बेसिक सेविंग्स अकाउंट माँगो, यानी बी एस बी डी. इसमें मिनिमम बैलेंस ज़ीरो. पुराना अकाउंट भी, लिखित रिक्वेस्ट पर, सात दिन में बदल सकता है.",
+      "onscreen": "BSBD = zero minimum balance",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian bank branch, a smiling customer handing a request form to a helpful bank officer across the counter"
+      }
+    },
+    {
+      "voiceover": "Dhyan do, aisa account poore desh mein ek hi khul sakta hai, aur free withdrawals limited ho sakte hain. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "ध्यान दो, ऐसा अकाउंट पूरे देश में एक ही खुल सकता है, और फ़्री विड्रॉल्स लिमिटेड हो सकते हैं. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Ek insaan, ek BSBD account",
+      "visual": {
+        "type": "image",
+        "prompt": "happy young Indian woman holding a debit card and a passbook outside a bank on a sunny street"
+      }
+    }
+  ],
+  "caption": "Example: limit ₹10,000, average balance ₹4,000, charge 6% = ₹360 mahina, ₹4,320 saal (tax alag). Har bank ka rate alag hota hai. BSBD account mein minimum balance zero hai, aur mahine mein kam se kam 4 free withdrawals milte hain. Aapke account ki limit kitni hai?",
+  "hashtags": [
+    "#savingsaccount",
+    "#minimumbalance",
+    "#banking",
+    "#moneytips",
+    "#financeindia",
+    "#personalfinance",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "One large bank charges 6% of the shortfall in required monthly average balance or ₹500, whichever is lower, taxes extra; metro/urban requirement on this page is ₹10,000. Used as example inputs; other banks and accounts differ",
+      "source": "https://www.icici.bank.in/service-charges/regular-savings-account",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "Computed in Python: shortfall from ₹10,000 at 6% is ₹120, ₹240, ₹360, ₹480 a month for average balances of ₹8,000, ₹6,000, ₹4,000, ₹2,000; ₹360 x 12 = ₹4,320 a year before tax",
+      "source": "https://www.icici.bank.in/service-charges/regular-savings-account",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "Commercial banks must notify the customer by SMS, email or letter and allow at least one month to restore the balance before recovering the charge; the charge must be proportionate to the shortfall (para 160, Directions updated 1 October 2026)",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140",
+      "checked_on": "2026-12-31"
+    },
+    {
+      "claim": "BSBD account: no minimum balance requirement and at least four free withdrawals a month (para 86); existing savings account converted within seven days of a written request (para 90); only one BSBD account across all banks (para 91)",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13140",
+      "checked_on": "2026-12-31"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2026-12-31"
+}
