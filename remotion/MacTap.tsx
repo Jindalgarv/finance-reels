@@ -23,6 +23,9 @@ const hit = (t: number, a: number, d = 9) => (t < a ? 0 : Math.exp(-d * (t - a))
 const mix = (a: number, b: number, k: number) => a + (b - a) * k;
 const v3 = (a: Vec, b: Vec, k: number) => a.map((x, i) => mix(x, b[i], k)) as Vec;
 
+/** Time away from a touch that lasts a moment, so that the hand is seen resting on the metal. */
+const away = (t: number, a: number, hold = 0.075) => (t < a ? a - t : Math.max(0, t - a - hold));
+
 type Face = {
   lookX: number; lookY: number; open: number; blink: number;
   brow: number; // -1 angry .. 1 raised
@@ -56,7 +59,7 @@ const story = (t: number, d: MacTapProps) => {
   else if (t >= c.music && t < c.sad - 0.05) { mood = 'sun'; f.happy = 1; f.smile = 1; f.open = Math.max(m, 0.35 + 0.35 * beat); f.blush = 1; }
   else if (line === 9) { mood = 'blue'; f.worry = 1; f.brow = 0.2; f.smile = -1; f.tears = 1; f.lookY = 0.5; f.lookX = -0.2; f.blink = 0.25; }
   else if (line === 10) { mood = 'blue'; f.worry = 1; f.brow = 0.5; f.smile = -0.7; f.tears = 0.6; f.lookY = -0.3; f.lookX = 0.2; f.blink = 0.1; }
-  else if (line === 11) { mood = 'sun'; f.brow = 0.8; f.smile = 1; f.happy = t < c.zero + 0.5 ? 1 : 0; f.blush = 1; f.lookY = t > c.cards ? 0.9 : 0; }
+  else if (line === 11 || line === 12) { mood = 'sun'; f.brow = 0.8; f.smile = 1; f.happy = t < c.zero + 0.5 ? 1 : 0; f.blush = 1; f.lookY = t > c.cards ? 0.9 : 0; }
   else if (line === 13) { mood = 'grey'; f.flat = 1; f.blink = 0.5; f.brow = -0.1; f.smile = 0; f.lookX = 0; f.lookY = 0; f.open = m * 0.4; }
   else if (t >= c.cta - 0.1) {
     mood = 'sun'; f.brow = 0.6; f.smile = 1; f.blush = 0.6; if (t > c.typeA && t < c.end) f.lookY = 0.9;
@@ -69,14 +72,14 @@ const story = (t: number, d: MacTapProps) => {
   const LP: Vec = [-1.32, 0.17, 0.88], RP: Vec = [1.32, 0.17, 0.88];
   const RL: Vec = [-0.52, -0.55, 0.1], RR: Vec = [-0.52, 0.5, -0.1];
   let hand: MacWorldState['hand'] = {pos: [-4, 3, 4], rot: RL, open: false, show: false};
-  const tapH = (taps: number[], top: number, w = 0.13) => top * Math.min(1, ...taps.map((x) => Math.pow(clamp(Math.abs(t - x) / w), 0.8)));
+  const tapH = (taps: number[], top: number, w = 0.13) => top * Math.min(1, ...taps.map((x) => Math.pow(clamp(away(t, x) / w), 0.8)));
   const put = (a: number, b: number, at: Vec, rot: Vec, open: boolean, h: number) => {
     if (t < a - 0.25 || t > b + 0.25) return;
     const k = within(t, a - 0.25, b, 0.25), side = Math.sign(at[0]) || -1;
     hand = {pos: [at[0] + side * 1.6 * (1 - k), at[1] + h + 1.7 * (1 - k), at[2] + 1.5 * (1 - k)], rot, open, show: true};
   };
   if (t < c.face + 0.3) {
-    const lift = 1.35 * Math.min(1, Math.pow(clamp(Math.abs(t - c.slap1) / 0.16), 0.7), Math.pow(clamp(Math.abs(t - c.slap2) / 0.16), 0.7));
+    const lift = 1.35 * Math.min(1, Math.pow(clamp(away(t, c.slap1) / 0.13), 0.7), Math.pow(clamp(away(t, c.slap2) / 0.13), 0.7));
     const go = up(t, c.slap2 + 0.45, 0.4);
     hand = {pos: [LP[0] - 1.8 * go, LP[1] + lift * (1 - 0.35 * go) + 1.2 * go, LP[2] + 1.6 * go], rot: [-0.45 - 0.35 * lift, -0.5, 0.05], open: true, show: go < 0.98};
   }
@@ -138,8 +141,8 @@ const story = (t: number, d: MacTapProps) => {
     [L[3].start - 0.05, [-0.9, 2.0, 5.6], [0.1, 1.05, -1.0], 47, -0.03],
     [L[4].start - 0.03, [0.9, 2.6, 6.8], [-0.35, 1.15, -0.7], 48, 0.03],
     [L[5].start - 0.05, [0, 1.8, 4.7], face, 45, -0.05],
-    [c.demo - 0.15, [-1.0, 3.2, 5.7], [-0.42, 0.85, -0.55], 47, 0.02],
-    [L[6].start + 0.05, [1.0, 3.2, 5.7], [0.42, 0.85, -0.55], 47, -0.02],
+    [c.demo - 0.15, [-1.15, 3.2, 5.9], [-0.6, 0.85, -0.55], 47, 0.02],
+    [L[6].start + 0.05, [1.15, 3.2, 5.9], [0.6, 0.85, -0.55], 47, -0.02],
     [c.music - 0.04, [0, 2.5, 7.4], [0, 1.15, -0.7], 48, 0],
     [c.music + 1.1, [-1.5, 2.1, 6.4], [-0.1, 1.1, -0.8], 48, 0.06],
     [mix(c.music, c.sad, 0.68), [1.3, 2.7, 6.6], [0, 1.1, -0.8], 48, -0.06],
