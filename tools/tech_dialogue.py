@@ -30,6 +30,8 @@ for n, pair in enumerate(sys.argv[3:]):
             "speakerVoiceConfigs": [{"speaker": w, "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}
                                     for w, v in voices.items()]}}}}
     name = pair.replace(":", "-").lower()
+    if name in report:  # the same pair again = another take
+        name += f"-{n + 1}"
     for model in MODELS:
         r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                           headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"]}, json=body, timeout=240)

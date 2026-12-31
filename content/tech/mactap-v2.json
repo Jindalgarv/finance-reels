@@ -1,0 +1,92 @@
+{
+ "id": "tech-mactap-v2",
+ "topic": "MacTap: the empty metal beside your trackpad talks back",
+ "language": "hinglish",
+ "source": "https://mactap.vercel.app/",
+ "speakers": {
+  "palm": "the empty palm rest beside the trackpad: cheeky, loud, proud, a stand-up comic who roasts the owner",
+  "user": "the owner: a sleepy guy who has only ever rested his hands there"
+ },
+ "lines": [
+  {
+   "who": "palm",
+   "style": "shouting to get attention, cheeky and very excited",
+   "text": "Oye! MacBook pe aise tap aaj tak nahi kiya hoga!",
+   "deva": "ओए! MacBook पे ऐसे tap आज तक नहीं किया होगा!"
+  },
+  {
+   "who": "user",
+   "style": "startled and scared, high pitched",
+   "text": "Kaun bola?!",
+   "deva": "कौन बोला?!",
+   "tag": "<gasp> "
+  },
+  {
+   "who": "palm",
+   "style": "sarcastic stand-up comedian roasting a friend, big ups and downs in pitch",
+   "text": "Main! Trackpad ke side wali khaali jagah! Itna mehnga Mac liya, aur mujhpe kya rakhta hai? Haath! Din bhar haath!",
+   "deva": "मैं! Trackpad के side वाली खाली जगह! इतना महंगा Mac लिया, और मुझपे क्या रखता है? हाथ! दिन भर हाथ!"
+  },
+  {
+   "who": "user",
+   "style": "lazy, annoyed, defensive",
+   "text": "Toh aur kya karega tu?",
+   "deva": "तो और क्या करेगा तू?"
+  },
+  {
+   "who": "palm",
+   "style": "low, mischievous and confident, then bursting with excitement on the last words",
+   "text": "Achha? Mujhpe halka sa tap kar. Ab dekh!",
+   "deva": "अच्छा? मुझपे हल्का सा tap कर। अब देख!",
+   "tag": "<chuckle> "
+  },
+  {
+   "who": "palm",
+   "style": "fast, thrilled, like a cricket commentator at a last-ball six",
+   "text": "Ek tap, copy! Do tap, paste! Right side tap maar, undo!",
+   "deva": "एक tap, copy! दो tap, paste! Right side tap मार, undo!"
+  },
+  {
+   "who": "user",
+   "style": "genuinely amazed",
+   "text": "Arre waah!",
+   "deva": "अरे वाह!"
+  },
+  {
+   "who": "palm",
+   "style": "showing off like a magician, teasing then triumphant",
+   "text": "Ruk ruk, asli cheez toh ab aayegi! Do tap, gaana chalu! Teen tap, screenshot!",
+   "deva": "रुक रुक, असली चीज़ तो अब आएगी! दो tap, गाना चालू! तीन tap, screenshot!"
+  },
+  {
+   "who": "user",
+   "style": "mind blown, laughing",
+   "text": "Bhai, ye app hai ya jaadu?",
+   "deva": "भाई, ये app है या जादू?"
+  },
+  {
+   "who": "palm",
+   "style": "very proud, swagger",
+   "text": "App hai, MacTap! Aur bilkul free!",
+   "deva": "App है, MacTap! और बिल्कुल free!"
+  },
+  {
+   "who": "user",
+   "style": "curious, practical",
+   "text": "Mere Mac pe chalega?",
+   "deva": "मेरे Mac पे चलेगा?"
+  },
+  {
+   "who": "palm",
+   "style": "casual, helpful and confident",
+   "text": "M2 ya usse naya hai, toh chalega! Aur har tap ka kaam tu khud set kar!",
+   "deva": "M2 या उससे नया है, तो चलेगा! और हर tap का काम तू खुद set कर!"
+  },
+  {
+   "who": "palm",
+   "style": "talking straight to the audience, warm, energetic, inviting",
+   "text": "Tumhe bhi chahiye? Comment karo MacTap, link seedha tumhare DM mein!",
+   "deva": "तुम्हें भी चाहिए? Comment करो MacTap, link सीधा तुम्हारे DM में!"
+  }
+ ]
+}
