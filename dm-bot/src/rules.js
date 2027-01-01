@@ -7,32 +7,27 @@ export const RULES = [
     everyone: true, // answer every commenter; false = only comments with the keyword
     // Plain text on purpose: Instagram refuses a first DM with a button to people who do not follow
     // the account ("code 2 sub 1545133"), and that uses up the comment's only private reply.
-    dm: "Hey! Pehle @techin60sec.in ko follow kar lo 🙌\n\nYe raha HoldPad ka link 👇\nhttps://github.com/Jindalgarv/holdpad\n\nSetup ke steps usi page par hain.",
-    replies: [
-      "Setup sent ✅ DM check karo",
-      "Setup bhej diya ✅ DM check karo",
-      "DM check karo, setup sent 📩",
-      "Sent ✅ Apna DM check karo",
-    ],
+    dm: "Hey! Please follow @techin60sec.in first 🙌\n\nHere's the HoldPad link 👇\nhttps://github.com/Jindalgarv/holdpad\n\nThe setup steps are on that page.",
+    replies: ["Setup sent ✅ Check your DMs", "Just sent you the setup ✅ Check your DMs", "Check your DMs, setup sent 📩", "Sent ✅ Check your DMs"],
     // Used when Meta Business Suite sends the DM, which can take a while.
-    suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
+    suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
     // Used when Instagram refuses the DM for this person.
     failedReplies: [
-      "DM nahi ja paya 😅 Link yahan hai: github.com/Jindalgarv/holdpad",
-      "Instagram ne DM rok diya 😅 Link: github.com/Jindalgarv/holdpad",
-      "DM nahi gaya, toh link yahin le lo 👇 github.com/Jindalgarv/holdpad",
+      "The DM didn't go through 😅 Here's the link: github.com/Jindalgarv/holdpad",
+      "Instagram blocked the DM 😅 Link: github.com/Jindalgarv/holdpad",
+      "Couldn't DM you, so here's the link 👇 github.com/Jindalgarv/holdpad",
     ],
   },
   {
     keyword: "mactap",
     everyone: true,
-    dm: "Hey! Pehle @techin60sec.in ko follow kar lo 🙌\n\nYe raha MacTap ka link 👇\nhttps://mactap.vercel.app/\n\nM2 ya naya MacBook chahiye, ya M1 Pro/Max (macOS 14.6+). Install ke steps usi page par hain.",
-    replies: ["Link sent ✅ DM check karo", "Link bhej diya ✅ DM check karo", "DM check karo, link sent 📩", "Sent ✅ Apna DM check karo"],
-    suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
+    dm: "Hey! Please follow @techin60sec.in first 🙌\n\nHere's the MacTap link 👇\nhttps://mactap.vercel.app/\n\nYou need an M2 or newer MacBook, or an M1 Pro/Max (macOS 14.6+). The install steps are on that page.",
+    replies: ["Link sent ✅ Check your DMs", "Just sent you the link ✅ Check your DMs", "Check your DMs, link sent 📩", "Sent ✅ Check your DMs"],
+    suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
     failedReplies: [
-      "DM nahi ja paya 😅 Link yahan hai: mactap.vercel.app",
-      "Instagram ne DM rok diya 😅 Link: mactap.vercel.app",
-      "DM nahi gaya, toh link yahin le lo 👇 mactap.vercel.app",
+      "The DM didn't go through 😅 Here's the link: mactap.vercel.app",
+      "Instagram blocked the DM 😅 Link: mactap.vercel.app",
+      "Couldn't DM you, so here's the link 👇 mactap.vercel.app",
     ],
   },
 ];

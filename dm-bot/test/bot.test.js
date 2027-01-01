@@ -277,5 +277,5 @@ test("Business Suite mode only writes the public reply", async () => {
   comments = [comment(1, "holdpad")];
   await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(sent("/messages").length, 0);
-  assert.match(sent("/replies")[0].body.message, /aa raha hai/);
+  assert.match(sent("/replies")[0].body.message, /on its way/);
 });
