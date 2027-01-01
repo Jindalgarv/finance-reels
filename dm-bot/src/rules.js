@@ -6,7 +6,7 @@ export const RULES = [
     everyone: true, // answer every commenter; false = only comments with the keyword
     // Plain text on purpose: Instagram refuses a first DM with a button to people who do not follow
     // the account ("code 2 sub 1545133"), and that uses up the comment's only private reply.
-    dm: "Hey! Ye raha HoldPad ka link 👇\nhttps://github.com/Jindalgarv/holdpad\n\nSetup ke steps usi page par hain.",
+    dm: "Hey! Pehle @techin60sec.in ko follow kar lo 🙌\n\nYe raha HoldPad ka link 👇\nhttps://github.com/Jindalgarv/holdpad\n\nSetup ke steps usi page par hain.",
     replies: [
       "Setup sent ✅ DM check karo",
       "Setup bhej diya ✅ DM check karo",
@@ -25,7 +25,7 @@ export const RULES = [
   {
     keyword: "mactap",
     everyone: true,
-    dm: "Hey! Ye raha MacTap ka link 👇\nhttps://mactap.vercel.app/\n\nM2 ya naya MacBook chahiye, ya M1 Pro/Max (macOS 14.6+). Install ke steps usi page par hain.",
+    dm: "Hey! Pehle @techin60sec.in ko follow kar lo 🙌\n\nYe raha MacTap ka link 👇\nhttps://mactap.vercel.app/\n\nM2 ya naya MacBook chahiye, ya M1 Pro/Max (macOS 14.6+). Install ke steps usi page par hain.",
     replies: ["Link sent ✅ DM check karo", "Link bhej diya ✅ DM check karo", "DM check karo, link sent 📩", "Sent ✅ Apna DM check karo"],
     suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
     failedReplies: [
