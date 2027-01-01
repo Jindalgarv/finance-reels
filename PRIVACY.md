@@ -15,7 +15,7 @@ direct messages for the Instagram account
 ## What the app stores
 
 For each comment it answers, the app stores the comment's ID, the commenter's
-Instagram ID, the time, which post offer it was about, and whether the reply and
+Instagram ID (or username), the time, which post offer it was about, and whether the reply and
 message were sent. This is so that nobody is messaged twice for the same offer.
 It does not store the comment's text, and it does not ask for passwords, phone
 numbers, email addresses or payment details.
