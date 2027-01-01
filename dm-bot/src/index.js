@@ -176,11 +176,12 @@ export async function send(env, now) {
       .bind(rule.keyword, Date.parse(rule.until)).run();
   }
   // Claiming moves next_try ahead (2, 4, 8... up to 64 minutes), so overlapping runs never take
-  // the same comment and a failing one cannot block the others.
+  // the same comment and a failing one cannot block the others. Oldest first, as a DM is only
+  // possible for 7 days.
   const { results } = await env.DB.prepare(
     `UPDATE comments SET attempts = attempts + 1, next_try = ?1 + 60000 * (2 << min(attempts, 5))
      WHERE id IN (SELECT id FROM comments WHERE status IN ('new', 'dm_ok', 'dm_failed') AND next_try <= ?1
-                  ORDER BY attempts, created LIMIT ${PER_RUN})
+                  ORDER BY created LIMIT ${PER_RUN})
      RETURNING id, rule, status, attempts`,
   ).bind(now).all();
   let stop = null; // a limit or access problem affects everyone; anything else only this comment
