@@ -66,12 +66,16 @@ export function usedPercent(headers) {
 }
 
 async function graph(env, path, body) {
+  const started = Date.now();
   const res = await fetch(path.startsWith("https://") ? path : `${HOST}/${path}`, {
     method: body ? "POST" : "GET",
     headers: { Authorization: `Bearer ${env.IG_ACCESS_TOKEN}`, "Content-Type": "application/json" },
     body: body && JSON.stringify(body),
     signal: AbortSignal.timeout(10_000),
   });
+  // Instagram's tightest limit is its own processing time, so note how long each kind of request takes.
+  const kind = `ms ${path.split(/[/?]/)[1]}`;
+  (env.slowest ??= {})[kind] = Math.max(env.slowest[kind] || 0, Date.now() - started);
   for (const [name, percent] of Object.entries(usedPercent(res.headers))) {
     (env.used ??= {})[name] = Math.max(env.used[name] || 0, percent);
   }
@@ -193,7 +197,7 @@ const remember = (env, key, value) =>
 
 export default {
   async scheduled(event, bindings) {
-    const env = { ...bindings, used: {} };
+    const env = { ...bindings, used: {}, slowest: {} };
     if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
     const now = event.scheduledTime ?? Date.now();
     const paused = await env.DB.prepare("SELECT value FROM state WHERE key = 'paused_until'").first();
@@ -209,6 +213,7 @@ export default {
     const highest = Math.max(0, ...Object.values(env.used));
     await remember(env, "usage", highest);
     for (const [name, percent] of Object.entries(env.used)) await remember(env, `usage ${name}`, percent);
+    for (const [kind, ms] of Object.entries(env.slowest)) await remember(env, kind, ms);
     if (limited || highest > MAX_USAGE) {
       await remember(env, "paused_until", now + PAUSE);
     }
