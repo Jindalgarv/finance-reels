@@ -2,12 +2,12 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, test } from "node:test";
-import bot, { scan, send } from "../src/index.js";
+import bot, { isQuiet, scan, send } from "../src/index.js";
 import { RULES, mentions } from "../src/rules.js";
 
 const MIN = 60_000;
-const NOW = Date.now();
-let env, db, comments, calls, fail, morePosts, reads;
+const NOW = Date.UTC(2027, 0, 5, 1, 0); // no planned post nearby
+let usage, env, db, comments, calls, fail, morePosts, reads;
 
 function d1(sqlite) {
   const prepare = (sql) => {
@@ -39,6 +39,7 @@ beforeEach(() => {
   calls = [];
   fail = () => null;
   reads = 0;
+  usage = undefined;
   const page = (start) => ({
     data: comments.slice(start, start + 50),
     paging: {
@@ -50,7 +51,7 @@ beforeEach(() => {
     if (init.method !== "POST") reads++;
     const u = new URL(url);
     const path = u.pathname.slice(1);
-    const reply = (status, body) => new Response(JSON.stringify(body), { status });
+    const reply = (status, body) => new Response(JSON.stringify(body), { status, headers: usage && { "x-app-usage": JSON.stringify({ call_count: usage }) } });
     if (init.method === "POST") {
       const body = JSON.parse(init.body);
       const error = fail(path, body);
@@ -78,8 +79,8 @@ test("keyword matching", () => {
 
 test("DMs the link, then replies, once per person", async () => {
   comments = [comment(3, "holdpad", "asha"), comment(1, "Hold pad!", "asha")];
-  await bot.scheduled({}, env);
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   const posts = calls.filter((c) => c.body);
   assert.deepEqual(posts.map((c) => c.path), ["1784/messages", "3/replies"]);
   assert.deepEqual(posts[0].body.recipient, { comment_id: "3" });
@@ -89,8 +90,7 @@ test("DMs the link, then replies, once per person", async () => {
 
 test("answers every commenter, whatever they wrote", async () => {
   comments = [comment(1, "🙌"), comment(2, ""), comment(3, undefined), comment(4, "nice video"), comment(5, "बढ़िया"), comment(6, "holdpad")];
-  await bot.scheduled({}, env);
-  await bot.scheduled({}, env);
+  for (let i = 0; i < 3; i++) await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(rows().length, 6);
   assert.equal(sent("/messages").length, 6);
 });
@@ -98,7 +98,7 @@ test("answers every commenter, whatever they wrote", async () => {
 test("each post sends its own product's link, also to the same person", async () => {
   comments = [comment(1, "nice", "asha")];
   morePosts = [{ id: "reel2", caption: "Comment karo MACTAP 👇", username: "tech", comments: [comment(2, "wow", "asha")] }];
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   const links = Object.fromEntries(sent("/messages")
     .map((c) => [c.body.recipient.comment_id, c.body.message.text.match(/https:\S+/)[0]]));
   assert.deepEqual(links, { 1: "https://github.com/Jindalgarv/holdpad", 2: "https://mactap.vercel.app/" });
@@ -121,7 +121,7 @@ test("ignores the account's own comments and comments past the window", async ()
 test("sends nothing until LIVE is true", async () => {
   env.LIVE = "false";
   comments = [comment(1, "holdpad")];
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(calls.filter((c) => c.body).length, 0);
   assert.equal(rows()[0].status, "new");
 });
@@ -153,7 +153,7 @@ test("a DM refused for one person ends with the link in the public reply", async
 test("a refused DM is not retried: the link goes in the public reply at once", async () => {
   comments = [comment(1, "holdpad")];
   fail = (path, body) => body.recipient && { code: 2, error_subcode: 1545133, message: "Service temporarily unavailable" };
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.match(sent("1/replies")[0].body.message, /github\.com/);
   assert.equal(rows()[0].status, "done");
 });
@@ -207,8 +207,8 @@ test("a rush of comments is fully collected and answered a few at a time", async
   assert.equal(rows().length, 130);
   assert.equal(reads, 3);
   await send(env, NOW);
-  assert.equal(calls.length, 6); // 3 people, 2 requests each
-  for (let i = 1; i < 44; i++) await send(env, NOW + i * 5 * MIN);
+  assert.equal(calls.length, 4); // 2 people, 2 requests each
+  for (let i = 1; i < 65; i++) await send(env, NOW + i * 5 * MIN);
   assert.equal(sent("/messages").length, 130);
   reads = 0;
   await scan(env, NOW + 60 * MIN);
@@ -216,35 +216,52 @@ test("a rush of comments is fully collected and answered a few at a time", async
 });
 
 test("a quiet check costs one request", async () => {
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(reads, 1);
 });
 
 test("goes silent for an hour when the request limit is reached", async () => {
   comments = [comment(1, "holdpad"), comment(2, "holdpad")];
   fail = () => ({ code: 4, message: "Application request limit reached" });
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   reads = 0;
   fail = () => null;
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(reads, 0);
   assert.equal(calls.length, 0);
   db.exec("UPDATE state SET value = 1; UPDATE comments SET next_try = 0");
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(sent("/messages").length, 2);
+});
+
+test("makes no requests in the hour before a planned post", async () => {
+  const at = (h, m) => Date.UTC(2027, 0, 5, h, m);
+  // 12:47 PM IST is 7:17 UTC
+  assert.deepEqual([at(6, 16), at(6, 17), at(7, 17), at(7, 31), at(7, 32)].map(isQuiet), [false, true, true, true, false]);
+  await bot.scheduled({ scheduledTime: at(7, 0) }, env);
+  assert.equal(reads, 0);
+});
+
+test("pauses when Instagram reports the limit is over half used", async () => {
+  usage = 60;
+  await bot.scheduled({ scheduledTime: NOW }, env);
+  await bot.scheduled({ scheduledTime: NOW + 30 * MIN }, env);
+  assert.equal(reads, 1);
+  await bot.scheduled({ scheduledTime: NOW + 61 * MIN }, env);
+  assert.equal(reads, 2);
 });
 
 test("a passing server error on one comment does not hold up the others", async () => {
   comments = [comment(1, "holdpad"), comment(2, "holdpad")];
   fail = (path, body) => body.recipient?.comment_id === "1" && { code: 2, message: "unavailable" };
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.deepEqual(rows().map((r) => r.status), ["new", "done"]);
 });
 
 test("Business Suite mode only writes the public reply", async () => {
   env.DM_VIA = "suite";
   comments = [comment(1, "holdpad")];
-  await bot.scheduled({}, env);
+  await bot.scheduled({ scheduledTime: NOW }, env);
   assert.equal(sent("/messages").length, 0);
   assert.match(sent("/replies")[0].body.message, /aa raha hai/);
 });

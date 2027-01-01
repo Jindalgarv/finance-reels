@@ -1,6 +1,8 @@
-// Instagram's request limit (about 200 an hour) is shared with the finance and story accounts, whose
-// posts fail when it runs out. This bot therefore stays near 90 requests an hour: one per check,
-// every 5 minutes, plus two per person for 3 people. If the limit is hit it goes silent for an hour.
+// Instagram's request limit is shared with the finance and story accounts, whose posts fail when it
+// runs out. On 2027-01-01 about 85 requests an hour from this bot were enough to reach it. So the bot
+// - makes at most 60 an hour: one per check, every 5 minutes, plus two per person for 2 people,
+// - makes none in the hour before a planned post, which leaves that post the whole limit,
+// - goes silent for an hour if the limit is hit anyway, or if Instagram reports it is over half used.
 //
 // Each run: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
@@ -11,8 +13,18 @@ const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
 const REPLY_WINDOW = 6.9 * DAY; // Instagram allows a private reply for 7 days after the comment
 const MAX_PAGES = 5;            // 50 comments each; only the first when nothing was missed
-const PER_RUN = 3;
+const PER_RUN = 2;
 const PAUSE = 3_600_000;
+const MAX_USAGE = 50; // percent
+// Planned posts, in minutes after midnight UTC: 9:10, 12:47, 15:10, 19:47 and 21:10 IST, the same as
+// the waits in .github/workflows/day-timer.yml.
+const POSTS = [220, 437, 580, 857, 940];
+
+/** True from an hour before each planned post until 15 minutes after it. */
+export const isQuiet = (now) => {
+  const minute = Math.floor((now % DAY) / 60_000);
+  return POSTS.some((post) => minute >= post - 60 && minute < post + 15);
+};
 const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
 const LIMIT = new Set([4, 17, 32, 368, 613, 80002, 80006]);
@@ -48,6 +60,9 @@ async function graph(env, path, body) {
     body: body && JSON.stringify(body),
     signal: AbortSignal.timeout(10_000),
   });
+  // {"call_count": 28, "total_time": 25, "total_cputime": 25}, in percent
+  const usage = Object.values(JSON.parse(res.headers.get("x-app-usage") || "{}"));
+  env.usage = Math.max(env.usage || 0, ...usage.filter(Number.isFinite));
   const data = await res.json().catch(() => ({}));
   if (!res.ok || data.error) throw new GraphError(res.status, data.error);
   return data;
@@ -161,12 +176,16 @@ export async function send(env, now) {
   return stop;
 }
 
+const remember = (env, key, value) =>
+  env.DB.prepare("INSERT INTO state VALUES (?1, ?2) ON CONFLICT (key) DO UPDATE SET value = ?2").bind(key, value).run();
+
 export default {
-  async scheduled(event, env) {
+  async scheduled(event, bindings) {
+    const env = { ...bindings, usage: 0 };
     if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
-    const now = Date.now();
+    const now = event.scheduledTime ?? Date.now();
     const paused = await env.DB.prepare("SELECT value FROM state WHERE key = 'paused_until'").first();
-    if (paused?.value > now) return;
+    if (paused?.value > now || isQuiet(now)) return;
     let limited = false;
     try {
       await scan(env, now);
@@ -175,9 +194,9 @@ export default {
       limited = e.limit;
     }
     if (env.LIVE === "true" && !limited) limited = (await send(env, now))?.limit;
-    if (limited) {
-      await env.DB.prepare("INSERT INTO state VALUES ('paused_until', ?1) ON CONFLICT (key) DO UPDATE SET value = ?1")
-        .bind(now + PAUSE).run();
+    await remember(env, "usage", env.usage);
+    if (limited || env.usage > MAX_USAGE) {
+      await remember(env, "paused_until", now + PAUSE);
     }
   },
 };

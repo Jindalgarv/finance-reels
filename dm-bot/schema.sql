@@ -16,6 +16,7 @@ CREATE TABLE IF NOT EXISTS scans (
   newest INTEGER NOT NULL            -- ms, newest comment covered by the last complete scan
 );
 CREATE TABLE IF NOT EXISTS state (
-  key TEXT PRIMARY KEY,              -- paused_until: ms, no requests before then
+  key TEXT PRIMARY KEY,              -- paused_until: ms, no requests before then;
+                                     -- usage: percent of the request limit, last run
   value INTEGER NOT NULL
 );

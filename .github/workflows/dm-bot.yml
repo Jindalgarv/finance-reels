@@ -68,4 +68,4 @@ jobs:
           done
       - name: Show counts
         if: steps.key.outputs.ready
-        run: npx wrangler d1 execute reels-dm-bot --remote --json --command "SELECT rule, status, count(*) AS n, max(attempts) AS attempts, max(last_error) AS last_error FROM comments GROUP BY rule, status; SELECT media_id, datetime(newest / 1000, 'unixepoch') AS newest_comment_seen FROM scans"
+        run: npx wrangler d1 execute reels-dm-bot --remote --json --command "SELECT rule, status, count(*) AS n, max(attempts) AS attempts, max(last_error) AS last_error FROM comments GROUP BY rule, status; SELECT media_id, datetime(newest / 1000, 'unixepoch') AS newest_comment_seen FROM scans; SELECT key, value, CASE WHEN value > 1000 THEN datetime(value / 1000, 'unixepoch') END AS time FROM state"
