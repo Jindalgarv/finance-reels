@@ -1,0 +1,40 @@
+name: Check the follow lookup (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          T: ${{ secrets.TECH_DM_ACCESS_TOKEN }}
+        run: |
+          # Public log: only counts, flags and error text. Long digits are masked.
+          cat > /tmp/p.mjs <<'J'
+          const ID = "17841470557476620", H = "https://graph.facebook.com/";
+          const clean = (s) => String(s).replace(/\d{6,}/g, "#");
+          const get = async (p) => {
+            const r = await fetch(H + p, { headers: { Authorization: `Bearer ${process.env.T}` } });
+            return { d: await r.json(), usage: r.headers.get("x-business-use-case-usage") || r.headers.get("x-app-usage") };
+          };
+          const e = (d) => d.error && clean(`${d.error.code}/${d.error.error_subcode} ${d.error.message}`);
+          const m = await get(`${ID}/media?fields=comments.limit(50){from}&limit=10`);
+          console.log("usage", clean(m.usage));
+          const ids = [...new Set((m.d.data || []).flatMap((x) => x.comments?.data || []).map((c) => c.from?.id).filter((x) => x && x !== ID))].slice(-30);
+          const tally = {};
+          await Promise.all(ids.map(async (id) => {
+            const { d } = await get(`${id}?fields=is_user_follow_business`);
+            const k = e(d) || `follows=${d.is_user_follow_business}`;
+            tally[k] = (tally[k] || 0) + 1;
+          }));
+          console.log("lookup", JSON.stringify(tally));
+          for (const p of [`v25.0/${ids[0]}?fields=is_user_follow_business`, `${ID}/conversations?platform=instagram&fields=id,updated_time`, `${ID}/conversations?platform=instagram&folder=other&fields=id`, `${ID}/subscribed_apps`, "me/accounts?fields=id", "me/assigned_instagram_accounts?fields=id", "me/assigned_pages?fields=id"]) {
+            const { d } = await get(p);
+            console.log(clean(p), e(d) || `ok, ${d.data?.length ?? "object"} items`);
+          }
+          J
+          node /tmp/p.mjs
