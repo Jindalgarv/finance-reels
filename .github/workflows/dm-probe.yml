@@ -18,14 +18,9 @@ jobs:
           CF: https://api.cloudflare.com/client/v4/accounts/${{ secrets.CF_ACCOUNT_ID }}/d1/database
           CFT: ${{ secrets.CF_DEPLOY_TOKEN }}
         run: |
-          u() { curl -gs -D h -o b -H "Authorization: Bearer $2" "https://graph.facebook.com/$1"; echo "$3 $(date -u +%T) $(head -1 h | tr -d '\r') $(grep -iE '^x-(app|business-use-case|ad-account|page)-usage' h | tr -d '\r' | sed -E 's/"[0-9]{10,}"/"id"/g' | tr '\n' ' ') $(jq -c '.error.code // "ok"' b) $(jq -r '.error.message // ""' b)"; }
-          for i in 1 2 3; do
-            u "17841470557476620?fields=id" "$TECH" usage-tech
-            u "$MAIN_ID?fields=id" "$MAIN" usage-finance
-            [ $i -lt 3 ] && sleep 60
-          done
-          u "17841470557476620/media?fields=id,comments.limit(50){id}&limit=10" "$TECH" usage-nested
-          u "18037307927683778/comments?fields=id&limit=50" "$TECH" usage-comments
-          for t in TECH MAIN; do echo "usage-app-$t $(curl -gs -H "Authorization: Bearer ${!t}" "https://graph.facebook.com/app?fields=id" | jq -r '.id // "none"' | sha256sum | cut -c1-8)"; done
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
-          curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d '{"sql":"SELECT rule, status, count(*) n, max(attempts) a, max(last_error) e, datetime(max(created)/1000,'"'"'unixepoch'"'"') newest FROM comments GROUP BY rule, status"}' "$CF/$DB/query" | jq -c '.result[0].results[]' | sed 's/^/usage-rows /'
+          sql() { jq -n --arg sql "$1" '{$sql}' | curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d @- "$CF/$DB/query" | jq -c '.result[0].results[]' | sed "s/^/$2 /"; }
+          sql "SELECT strftime('%m-%d %H:%M', (next_try - 60000 * (2 << min(attempts - 1, 5))) / 1800000 * 1800, 'unixepoch') last_try, status, count(*) n, sum(attempts) tries FROM comments WHERE attempts > 0 AND next_try > 1798675200000 GROUP BY 1, 2 ORDER BY 1" try
+          sql "SELECT strftime('%m-%d %H', created / 1000, 'unixepoch') hour, count(*) n FROM comments WHERE created > 1798675200000 GROUP BY 1" arrived
+          sql "SELECT attempts, last_error IS NULL clean, count(*) n FROM comments WHERE status = 'new' GROUP BY 1, 2" waiting
+          sql "SELECT status, substr(last_error, 1, 60) e, count(*) n FROM comments GROUP BY 1, 2" errors
