@@ -1,0 +1,45 @@
+name: Check the new tech app token (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          NEW: ${{ secrets.TECH_DM_ACCESS_TOKEN }}
+          OLD: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+        run: |
+          # Public log: only counts, flags, scopes and error text.
+          cat > /tmp/p.mjs <<'J'
+          import { createHash } from "node:crypto";
+          const ID = "17841470557476620", H = "https://graph.facebook.com/";
+          const { NEW, OLD } = process.env;
+          if (!NEW) { console.log("TECH_DM_ACCESS_TOKEN is empty"); process.exit(1); }
+          const get = async (t, p) => {
+            const r = await fetch(H + p, { headers: { Authorization: `Bearer ${t}` } });
+            const d = await r.json();
+            return { usage: r.headers.get("x-app-usage"), biz: !!r.headers.get("x-business-use-case-usage"), err: d.error && `${d.error.code}/${d.error.error_subcode} ${d.error.message}`, d };
+          };
+          const apps = {};
+          for (const [n, t] of [["new", NEW], ["old", OLD]]) {
+            const { d, err } = await get(t, `debug_token?input_token=${encodeURIComponent(t)}`);
+            const i = d.data || {};
+            apps[n] = i.app_id;
+            console.log(n, JSON.stringify({ err, valid: i.is_valid, type: i.type, expires: i.expires_at, data_expires: i.data_access_expires_at, scopes: i.scopes, app: createHash("sha256").update(String(i.app_id)).digest("hex").slice(0, 8) }));
+          }
+          console.log("same app:", apps.new === apps.old);
+          const q = `${ID}/media?fields=id,comments_count,comments.limit(50){id,text,timestamp,username,from}&limit=10`;
+          const a = await get(NEW, q), b = await get(OLD, q);
+          const list = (x) => (x.d.data || []).flatMap((m) => m.comments?.data || []);
+          const ca = list(a), cb = new Map(list(b).map((c) => [c.id, c]));
+          const both = ca.filter((c) => cb.has(c.id));
+          console.log(JSON.stringify({ newErr: a.err, oldErr: b.err, newUsage: a.usage, oldUsage: b.usage, newBiz: a.biz, newPosts: a.d.data?.length, newComments: ca.length, oldComments: cb.size, withFrom: ca.filter((c) => c.from?.id).length, withUsername: ca.filter((c) => c.username).length, both: both.length, samePersonId: both.filter((c) => c.from?.id === cb.get(c.id).from?.id).length }));
+          const m = await get(NEW, `${ID}/conversations?platform=instagram&fields=id`);
+          console.log("conversations", JSON.stringify({ err: m.err, items: m.d.data?.length, usage: m.usage }));
+          J
+          node /tmp/p.mjs
