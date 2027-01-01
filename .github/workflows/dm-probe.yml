@@ -20,7 +20,6 @@ jobs:
         run: |
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
           sql() { jq -n --arg sql "$1" '{$sql}' | curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d @- "$CF/$DB/query" | jq -c '.result[0].results[]' | sed "s/^/$2 /"; }
-          sleep 640
           echo "at $(date -u +%T)"
           sql "SELECT rule, status, count(*) n FROM comments GROUP BY 1, 2" now
           sql "SELECT key, datetime(value / 1000, 'unixepoch') until FROM state" now
