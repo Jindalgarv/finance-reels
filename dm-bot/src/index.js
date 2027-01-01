@@ -1,8 +1,8 @@
-// Instagram's request limit is shared with the finance and story accounts, whose posts fail when it
-// runs out. On 2027-01-01 about 85 requests an hour from this bot were enough to reach it. So the bot
-// - makes at most 60 an hour: one per check, every 5 minutes, plus two per person for 2 people,
-// - makes none in the hour before a planned post, which leaves that post the whole limit,
-// - goes silent for an hour if the limit is hit anyway, or if Instagram reports it is over half used.
+// The bot has its own Meta app (secret TECH_DM_ACCESS_TOKEN), so its requests do not use up the limit
+// that posting reels depends on. Never give it TECH_IG_ACCESS_TOKEN or IG_ACCESS_TOKEN: those share one
+// app, and on 2026-12-31 this bot used up its limit and the evening posts failed.
+// It makes about 160 requests an hour: one per check, every 5 minutes, plus two per person for 6 people.
+// It goes silent for an hour if a limit is hit, or if Instagram reports one is nearly used up.
 //
 // Each run: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
@@ -13,18 +13,9 @@ const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
 const REPLY_WINDOW = 6.9 * DAY; // Instagram allows a private reply for 7 days after the comment
 const MAX_PAGES = 5;            // 50 comments each; only the first when nothing was missed
-const PER_RUN = 2;
+const PER_RUN = 6;
 const PAUSE = 3_600_000;
-const MAX_USAGE = 50; // percent
-// Planned posts, in minutes after midnight UTC: 9:10, 12:47, 15:10, 19:47 and 21:10 IST, the same as
-// the waits in .github/workflows/day-timer.yml.
-const POSTS = [220, 437, 580, 857, 940];
-
-/** True from an hour before each planned post until 15 minutes after it. */
-export const isQuiet = (now) => {
-  const minute = Math.floor((now % DAY) / 60_000);
-  return POSTS.some((post) => minute >= post - 60 && minute < post + 15);
-};
+const MAX_USAGE = 75; // percent
 const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
 const LIMIT = new Set([4, 17, 32, 368, 613, 80002, 80006]);
@@ -53,6 +44,19 @@ class GraphError extends Error {
   }
 }
 
+/**
+ * Highest share of any request limit used, in percent. Instagram reports it in one of two headers:
+ * x-app-usage: {"call_count": 28, "total_time": 25, "total_cputime": 25}
+ * x-business-use-case-usage: {"<account id>": [{"type": "instagram", "call_count": 28, ...}]}
+ */
+export function usedPercent(headers) {
+  const read = (name) => {
+    try { return JSON.parse(headers.get(name) || "{}"); } catch { return {}; }
+  };
+  const limits = [read("x-app-usage"), ...Object.values(read("x-business-use-case-usage")).flat()];
+  return Math.max(0, ...limits.flatMap((l) => [l?.call_count, l?.total_time, l?.total_cputime]).filter(Number.isFinite));
+}
+
 async function graph(env, path, body) {
   const res = await fetch(path.startsWith("https://") ? path : `${HOST}/${path}`, {
     method: body ? "POST" : "GET",
@@ -60,9 +64,7 @@ async function graph(env, path, body) {
     body: body && JSON.stringify(body),
     signal: AbortSignal.timeout(10_000),
   });
-  // {"call_count": 28, "total_time": 25, "total_cputime": 25}, in percent
-  const usage = Object.values(JSON.parse(res.headers.get("x-app-usage") || "{}"));
-  env.usage = Math.max(env.usage || 0, ...usage.filter(Number.isFinite));
+  env.usage = Math.max(env.usage || 0, usedPercent(res.headers));
   const data = await res.json().catch(() => ({}));
   if (!res.ok || data.error) throw new GraphError(res.status, data.error);
   return data;
@@ -185,7 +187,7 @@ export default {
     if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
     const now = event.scheduledTime ?? Date.now();
     const paused = await env.DB.prepare("SELECT value FROM state WHERE key = 'paused_until'").first();
-    if (paused?.value > now || isQuiet(now)) return;
+    if (paused?.value > now) return;
     let limited = false;
     try {
       await scan(env, now);

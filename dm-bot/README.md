@@ -2,14 +2,15 @@
 
 When someone comments on a post whose caption contains a keyword (for example "holdpad"), this
 Cloudflare Worker sends them the link by DM and replies to the comment. It checks every 5 minutes,
-answers up to 24 people an hour, and pauses before planned posts so the other accounts keep their share of the request limit, and
-fits Cloudflare's free plan. With `everyone: false` a rule answers only
+answers up to 72 people an hour, and fits Cloudflare's free plan. With `everyone: false` a rule answers only
 comments that contain the keyword. Keywords and messages: `src/rules.js`. Switches: `wrangler.toml`.
 
 It checks on a timer instead of using Meta's comment notifications because those need Advanced Access.
 
 Repository secrets:
-- `TECH_IG_ACCESS_TOKEN`: token with `instagram_basic`, `instagram_manage_comments`, `instagram_manage_messages`
+- `TECH_DM_ACCESS_TOKEN`: token of the bot's own Meta app, `tech-reels-dm`, with `instagram_basic`,
+  `instagram_manage_comments`, `instagram_manage_messages`. Do not use a token of the app that posts the
+  reels: they would share one request limit, and posts fail when the bot uses it up.
 - `CF_DEPLOY_TOKEN`: Cloudflare token with Workers Scripts: Edit and D1: Edit (`CF_ACCOUNT_ID` already exists)
 
 It is on for @techin60sec.in. `.github/workflows/dm-bot.yml` deploys it when `dm-bot/` changes on main.

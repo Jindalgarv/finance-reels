@@ -2,11 +2,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { beforeEach, test } from "node:test";
-import bot, { isQuiet, scan, send } from "../src/index.js";
+import bot, { scan, send, usedPercent } from "../src/index.js";
 import { RULES, mentions } from "../src/rules.js";
 
 const MIN = 60_000;
-const NOW = Date.UTC(2027, 0, 5, 1, 0); // no planned post nearby
+const NOW = Date.UTC(2027, 0, 5, 1, 0);
 let usage, env, db, comments, calls, fail, morePosts, reads;
 
 function d1(sqlite) {
@@ -207,8 +207,8 @@ test("a rush of comments is fully collected and answered a few at a time", async
   assert.equal(rows().length, 130);
   assert.equal(reads, 3);
   await send(env, NOW);
-  assert.equal(calls.length, 4); // 2 people, 2 requests each
-  for (let i = 1; i < 65; i++) await send(env, NOW + i * 5 * MIN);
+  assert.equal(calls.length, 12); // 6 people, 2 requests each
+  for (let i = 1; i < 22; i++) await send(env, NOW + i * 5 * MIN);
   assert.equal(sent("/messages").length, 130);
   reads = 0;
   await scan(env, NOW + 60 * MIN);
@@ -234,16 +234,17 @@ test("goes silent for an hour when the request limit is reached", async () => {
   assert.equal(sent("/messages").length, 2);
 });
 
-test("makes no requests in the hour before a planned post", async () => {
-  const at = (h, m) => Date.UTC(2027, 0, 5, h, m);
-  // 12:47 PM IST is 7:17 UTC
-  assert.deepEqual([at(6, 16), at(6, 17), at(7, 17), at(7, 31), at(7, 32)].map(isQuiet), [false, true, true, true, false]);
-  await bot.scheduled({ scheduledTime: at(7, 0) }, env);
-  assert.equal(reads, 0);
+test("reads the used share of the limit from either header", () => {
+  const used = (h) => usedPercent(new Headers(h));
+  assert.equal(used({}), 0);
+  assert.equal(used({ "x-app-usage": '{"call_count":28,"total_time":31,"total_cputime":25}' }), 31);
+  assert.equal(used({ "x-business-use-case-usage":
+    '{"1784":[{"type":"instagram","call_count":12,"total_cputime":1,"total_time":9,"estimated_time_to_regain_access":90},{"type":"messenger","call_count":44}]}' }), 44);
+  assert.equal(used({ "x-app-usage": "not json" }), 0);
 });
 
-test("pauses when Instagram reports the limit is over half used", async () => {
-  usage = 60;
+test("pauses when Instagram reports the limit is nearly used up", async () => {
+  usage = 80;
   await bot.scheduled({ scheduledTime: NOW }, env);
   await bot.scheduled({ scheduledTime: NOW + 30 * MIN }, env);
   assert.equal(reads, 1);

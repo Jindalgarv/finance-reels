@@ -38,7 +38,7 @@ jobs:
       - name: Deploy
         if: steps.key.outputs.ready
         env:
-          IG_ACCESS_TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+          IG_ACCESS_TOKEN: ${{ secrets.TECH_DM_ACCESS_TOKEN }}
         run: |
           npm install --no-save --silent wrangler@4
           db_id() { npx wrangler d1 list --json | jq -r '.[] | select(.name=="reels-dm-bot") | .uuid'; }
@@ -54,17 +54,18 @@ jobs:
           fi
           npx wrangler deploy
           if [ -n "$IG_ACCESS_TOKEN" ]; then printf %s "$IG_ACCESS_TOKEN" | npx wrangler secret put IG_ACCESS_TOKEN
-          else echo "::notice::TECH_IG_ACCESS_TOKEN is not set yet, so the bot is idle"; fi
+          else echo "::notice::TECH_DM_ACCESS_TOKEN is not set yet, so the bot is idle"; fi
       - name: Check Instagram access
         env:
-          TOKEN: ${{ secrets.TECH_IG_ACCESS_TOKEN }}
+          TOKEN: ${{ secrets.TECH_DM_ACCESS_TOKEN }}
         run: |
           # This log is public, so print only counts and errors, never message contents.
           ID=$(sed -n 's/^IG_USER_ID = "\([0-9]*\)".*/\1/p' wrangler.toml)
           for path in "media?fields=id,comments_count" "conversations?platform=instagram&fields=id"; do
             echo "$path"
-            curl -s -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$ID/$path" \
+            curl -s -D /tmp/headers -H "Authorization: Bearer $TOKEN" "https://graph.facebook.com/$ID/$path" \
               | jq -c 'if .error then {code: .error.code, message: .error.message} else {ok: true, items: (.data | length), comments: ([.data[].comments_count // 0] | add)} end'
+            grep -i '^x-.*-usage:' /tmp/headers || true # percent of the request limits used
           done
       - name: Show counts
         if: steps.key.outputs.ready
