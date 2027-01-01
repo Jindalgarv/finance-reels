@@ -220,8 +220,8 @@ test("a rush of comments is fully collected and answered a few at a time", async
   assert.equal(rows().length, 130);
   assert.equal(reads, 3);
   await send(env, NOW);
-  assert.equal(calls.length, 12); // 6 people, 2 requests each
-  for (let i = 1; i < 22; i++) await send(env, NOW + i * 5 * MIN);
+  assert.equal(calls.length, 6); // 3 people, 2 requests each
+  for (let i = 1; i < 44; i++) await send(env, NOW + i * 5 * MIN);
   assert.equal(sent("/messages").length, 130);
   reads = 0;
   await scan(env, NOW + 60 * MIN);
@@ -257,11 +257,11 @@ test("reads the used share of the limit from either header", () => {
 });
 
 test("pauses when Instagram reports the limit is nearly used up", async () => {
-  usage = 80;
+  usage = 90;
   await bot.scheduled({ scheduledTime: NOW }, env);
-  await bot.scheduled({ scheduledTime: NOW + 30 * MIN }, env);
+  await bot.scheduled({ scheduledTime: NOW + 5 * MIN }, env);
   assert.equal(reads, 1);
-  await bot.scheduled({ scheduledTime: NOW + 61 * MIN }, env);
+  await bot.scheduled({ scheduledTime: NOW + 11 * MIN }, env);
   assert.equal(reads, 2);
 });
 

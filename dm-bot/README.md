@@ -2,7 +2,7 @@
 
 When someone comments on a post whose caption contains a keyword (for example "holdpad"), this
 Cloudflare Worker sends them the link by DM and replies to the comment. It checks every 5 minutes,
-answers up to 72 people an hour, and fits Cloudflare's free plan. With `everyone: false` a rule answers only
+answers up to 36 people an hour, and fits Cloudflare's free plan. With `everyone: false` a rule answers only
 comments that contain the keyword. Keywords and messages: `src/rules.js`. Switches: `wrangler.toml`.
 
 It checks on a timer instead of using Meta's comment notifications because those need Advanced Access.

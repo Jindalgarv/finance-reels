@@ -1,8 +1,10 @@
 // The bot has its own Meta app (secret TECH_DM_ACCESS_TOKEN), so its requests do not use up the limit
 // that posting reels depends on. Never give it TECH_IG_ACCESS_TOKEN or IG_ACCESS_TOKEN: those share one
 // app, and on 2026-12-31 this bot used up its limit and the evening posts failed.
-// It makes about 160 requests an hour: one per check, every 5 minutes, plus two per person for 6 people.
-// It goes silent for an hour if a limit is hit, or if Instagram reports one is nearly used up.
+// The tightest limit is Instagram's processing time per hour, not the number of requests: a DM takes
+// about 4 seconds and a reply 1, and 30 people used 77% of it (2027-01-01). So it answers 3 people every
+// 5 minutes, 36 an hour. It waits 10 minutes when Instagram reports a limit nearly used up, and an hour
+// if a limit is hit.
 //
 // Each run: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
@@ -13,9 +15,10 @@ const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
 const REPLY_WINDOW = 6.9 * DAY; // Instagram allows a private reply for 7 days after the comment
 const MAX_PAGES = 5;            // 50 comments each; only the first when nothing was missed
-const PER_RUN = 6;
+const PER_RUN = 3;
 const PAUSE = 3_600_000;
-const MAX_USAGE = 75; // percent
+const SHORT_PAUSE = 10 * 60_000;
+const MAX_USAGE = 85; // percent
 const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
 const LIMIT = new Set([4, 17, 32, 368, 613, 80002, 80006]);
@@ -221,7 +224,7 @@ export default {
     for (const [name, percent] of Object.entries(env.used)) await remember(env, `usage ${name}`, percent);
     for (const [kind, ms] of Object.entries(env.slowest)) await remember(env, kind, ms);
     if (limited || highest > MAX_USAGE) {
-      await remember(env, "paused_until", now + PAUSE);
+      await remember(env, "paused_until", now + (limited ? PAUSE : SHORT_PAUSE));
     }
   },
 };
