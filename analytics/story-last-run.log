@@ -1,16 +1,4 @@
 voice from cache (gemini)
 voice engine: gemini
 public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep27.mp4
-Traceback (most recent call last):
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 224, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/story_slot.py", line 209, in main
-    result = publish_reel(mp4, cap, video_url=host_publicly(mp4))
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 70, in publish_reel
-    s = _check(requests.get(
-        ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
-    raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
-RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'AMg7XccIOlma6kNEwbZi1rA'}}
+posted {'story': 'dobara', 'episode': 27, 'title': 'Phate panne', 'voice': 'gemini', 'duration': 86.3, 'posted_at_ist': '2027-01-01T09:16+05:30', 'media_id': '18045071396681953', 'permalink': 'https://www.instagram.com/reel/Dho3eU0tJHW/', 'timestamp': '2027-01-01T03:46:06+0000'}
