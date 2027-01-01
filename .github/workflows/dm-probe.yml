@@ -21,6 +21,6 @@ jobs:
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
           sql() { jq -n --arg sql "$1" '{$sql}' | curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d @- "$CF/$DB/query" | jq -c '.result[0].results[]' | sed "s/^/$2 /"; }
           echo "at $(date -u +%T)"
-          sql "SELECT rule, status, count(*) n FROM comments GROUP BY 1, 2" now
-          sql "SELECT key, datetime(value / 1000, 'unixepoch') until FROM state" now
-          sql "SELECT strftime('%H:%M:%S', (next_try - 60000 * (2 << min(attempts - 1, 5))) / 1000, 'unixepoch') tried, status, attempts, substr(last_error, 1, 90) e FROM comments WHERE attempts > 0 ORDER BY (next_try - 60000 * (2 << min(attempts - 1, 5))) DESC LIMIT 24" now
+          T="(next_try - 60000 * (2 << min(attempts - 1, 5)))"
+          sql "SELECT strftime('%H:%M', $T / 900000 * 900, 'unixepoch') quarter, count(*) tried, sum(status = 'done') done, sum(last_error LIKE '%code 4 %') limit_hit FROM comments WHERE attempts > 0 AND $T > 1798761600000 GROUP BY 1" now
+          sql "SELECT strftime('%d %H', created / 1000, 'unixepoch') hour, count(*) n FROM comments WHERE created > 1798761600000 GROUP BY 1" now
