@@ -376,5 +376,24 @@
     "media_id": "18153478999577700",
     "permalink": "https://www.instagram.com/reel/DhpQCnpht6R/",
     "timestamp": "2027-01-01T07:20:46+0000"
+  },
+  {
+    "id": "2027-01-01-a",
+    "topic": "Savings account minimum balance charge and the zero-balance basic account (BSBD)",
+    "category": "banking",
+    "hook_style": "shock",
+    "visual_mix": [
+      "title",
+      "image",
+      "chart",
+      "image",
+      "image",
+      "image"
+    ],
+    "posted_at_ist": "2027-01-01T19:50+05:30",
+    "from": "queue",
+    "media_id": "17881951680581968",
+    "permalink": "https://www.instagram.com/reel/DhqAErxhHuP/",
+    "timestamp": "2027-01-01T14:20:28+0000"
   }
 ]
