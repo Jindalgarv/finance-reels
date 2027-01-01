@@ -8,7 +8,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 30
     steps:
       - name: Request limits (usage numbers only)
         env:
@@ -20,7 +20,11 @@ jobs:
         run: |
           DB=$(curl -s -H "Authorization: Bearer $CFT" "$CF?name=reels-dm-bot" | jq -r '.result[0].uuid')
           sql() { jq -n --arg sql "$1" '{$sql}' | curl -s -X POST -H "Authorization: Bearer $CFT" -H "Content-Type: application/json" -d @- "$CF/$DB/query" | jq -c '.result[0].results[]' | sed "s/^/$2 /"; }
-          sql "SELECT strftime('%m-%d %H:%M', (next_try - 60000 * (2 << min(attempts - 1, 5))) / 1800000 * 1800, 'unixepoch') last_try, status, count(*) n, sum(attempts) tries FROM comments WHERE attempts > 0 AND next_try > 1798675200000 GROUP BY 1, 2 ORDER BY 1" try
-          sql "SELECT strftime('%m-%d %H', created / 1000, 'unixepoch') hour, count(*) n FROM comments WHERE created > 1798675200000 GROUP BY 1" arrived
-          sql "SELECT attempts, last_error IS NULL clean, count(*) n FROM comments WHERE status = 'new' GROUP BY 1, 2" waiting
-          sql "SELECT status, substr(last_error, 1, 60) e, count(*) n FROM comments GROUP BY 1, 2" errors
+          curl -gs -H "Authorization: Bearer $TECH" "https://graph.facebook.com/17841470557476620/media?fields=id,comments.limit(50){id,timestamp}&limit=10" | jq -c '.error // (.data[] | {id, n: (.comments.data | length), newest_first: ((.comments.data | map(.timestamp)) as $t | $t == ($t | sort | reverse)), more: (.comments.paging.next != null)})' | sed 's/^/nested /'
+          for i in 1 2 3 4; do
+            sleep 300
+            echo "at $(date -u +%T)"
+            sql "SELECT status, count(*) n FROM comments GROUP BY 1" now
+            sql "SELECT key, datetime(value / 1000, 'unixepoch') until FROM state" now
+            sql "SELECT strftime('%H:%M:%S', (next_try - 60000 * (2 << min(attempts - 1, 5))) / 1000, 'unixepoch') tried, status, attempts, substr(last_error, 1, 70) e FROM comments WHERE attempts > 0 ORDER BY (next_try - 60000 * (2 << min(attempts - 1, 5))) DESC LIMIT 4" now
+          done

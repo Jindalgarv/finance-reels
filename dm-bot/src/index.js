@@ -1,4 +1,8 @@
-// Runs every minute: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
+// Instagram's request limit (about 200 an hour) is shared with the finance and story accounts, whose
+// posts fail when it runs out. This bot therefore stays near 90 requests an hour: one per check,
+// every 5 minutes, plus two per person for 3 people. If the limit is hit it goes silent for an hour.
+//
+// Each run: finds new comments on posts with a keyword in the caption, sends the link by DM (Instagram's
 // "private reply"), then replies publicly. The DM goes first so the reply never claims a DM
 // that was not sent.
 import { RULES, mentions } from "./rules.js";
@@ -6,11 +10,15 @@ import { RULES, mentions } from "./rules.js";
 const HOST = "https://graph.facebook.com";
 const DAY = 86_400_000;
 const REPLY_WINDOW = 6.9 * DAY; // Instagram allows a private reply for 7 days after the comment
-const MAX_PAGES = 10;           // 50 comments each
-const PER_RUN = 12;             // 720 an hour; Instagram allows 750 private replies an hour
+const MAX_PAGES = 5;            // 50 comments each; only the first when nothing was missed
+const PER_RUN = 3;
+const PAUSE = 3_600_000;
 const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
-const TEMPORARY = new Set([1, 2, 3, 4, 10, 17, 32, 102, 190, 200, 368, 613, 80002, 80006]);
+const LIMIT = new Set([4, 17, 32, 368, 613, 80002, 80006]);
+const ACCESS = new Set([3, 10, 102, 190, 200]);
+// This comment or person cannot get a private reply, in any format.
+const NO_DM = new Set([2534014, 2534023, 2534025]);
 
 // One row per person and rule. If their comment was deleted before it was answered, a newer comment
 // takes its place; the DM is not repeated if it had already gone out.
@@ -25,7 +33,10 @@ class GraphError extends Error {
   constructor(status, error = {}) {
     super(`${status} code ${error.code} sub ${error.error_subcode}: ${error.message || "no message"}`.slice(0, 300));
     this.gone = error.code === 100 && error.error_subcode === 33; // the comment was deleted
-    this.temporary = status >= 500 || status === 429 || TEMPORARY.has(error.code) || error.code === undefined;
+    this.noDm = NO_DM.has(error.error_subcode);
+    this.limit = status === 429 || LIMIT.has(error.code);
+    this.stop = this.limit || ACCESS.has(error.code);
+    this.temporary = this.stop || status >= 500 || error.code === 1 || error.code === 2 || error.code === undefined;
   }
 }
 
@@ -41,15 +52,16 @@ async function graph(env, path, body) {
   return data;
 }
 
+const COMMENT_FIELDS = "id,text,timestamp,username,from";
+
 async function scanPost(env, media, rule, now) {
   const row = await env.DB.prepare("SELECT newest FROM scans WHERE media_id = ?").bind(media.id).first();
   const seenUpTo = (row?.newest ?? 0) - 10 * 60_000; // overlap, for comments that show up late
   let newest = row?.newest ?? 0;
   let complete = false;
-  let after = "";
-  for (let page = 0; page < MAX_PAGES && !complete; page++) {
+  let res = media.comments || {};
+  for (let page = 1; !complete; page++) {
     // Newest first. Only top-level comments are returned.
-    const res = await graph(env, `${media.id}/comments?fields=id,text,timestamp,username,from&limit=50${after}`);
     const comments = (res.data || []).map((c) => ({ ...c, at: Date.parse(c.timestamp) }));
     const inserts = comments
       .filter((c) => (rule.everyone || mentions(c.text, rule.keyword)) && now - c.at < REPLY_WINDOW)
@@ -61,7 +73,8 @@ async function scanPost(env, media, rule, now) {
     newest = Math.max(newest, ...comments.map((c) => c.at));
     const cursor = res.paging?.next && res.paging.cursors?.after;
     complete = !cursor || comments.some((c) => c.at < seenUpTo);
-    after = `&after=${encodeURIComponent(cursor)}`;
+    if (complete || page === MAX_PAGES) break;
+    res = await graph(env, `${media.id}/comments?fields=${COMMENT_FIELDS}&limit=50&after=${encodeURIComponent(cursor)}`);
   }
   if (!complete) console.warn(`more than ${MAX_PAGES} pages of new comments on ${media.id}`);
   else if (newest) {
@@ -71,7 +84,7 @@ async function scanPost(env, media, rule, now) {
 }
 
 export async function scan(env, now) {
-  const posts = await graph(env, `${env.IG_USER_ID}/media?fields=id,caption,username&limit=10`);
+  const posts = await graph(env, `${env.IG_USER_ID}/media?fields=id,caption,username,comments.limit(50){${COMMENT_FIELDS}}&limit=10`);
   for (const media of posts.data || []) {
     const rule = RULES.find((r) => mentions(media.caption, r.keyword));
     if (rule) await scanPost(env, media, rule, now);
@@ -97,7 +110,7 @@ async function sendLink(env, commentId, rule) {
       },
     });
   } catch (e) {
-    if (!(e instanceof GraphError) || e.temporary) throw e;
+    if (!(e instanceof GraphError) || e.temporary || e.noDm) throw e;
     await post({ text: `${rule.dm}\n\n${rule.link}` });
     return `sent as plain link, button refused: ${e.message}`;
   }
@@ -147,7 +160,7 @@ export async function send(env, now) {
                   ORDER BY attempts, created LIMIT ${PER_RUN})
      RETURNING id, rule, status, attempts`,
   ).bind(now).all();
-  let stop = null;
+  let stop = null; // a limit or access problem affects everyone; anything else only this comment
   for (const row of results) {
     if (stop) {
       // Not tried, so hand it back.
@@ -159,20 +172,29 @@ export async function send(env, now) {
     } catch (e) {
       await env.DB.prepare("UPDATE comments SET last_error = ? WHERE id = ?").bind(e.message, row.id).run();
       console.error(`comment ${row.id}: ${e.message}`);
-      if (!(e instanceof GraphError) || e.temporary) stop = e;
+      if (e.stop) stop = e;
     }
   }
+  return stop;
 }
 
 export default {
   async scheduled(event, env) {
     if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
     const now = Date.now();
+    const paused = await env.DB.prepare("SELECT value FROM state WHERE key = 'paused_until'").first();
+    if (paused?.value > now) return;
+    let limited = false;
     try {
       await scan(env, now);
     } catch (e) {
       console.error(`scan: ${e.message}`); // comments already collected can still be answered
+      limited = e.limit;
     }
-    if (env.LIVE === "true") await send(env, now);
+    if (env.LIVE === "true" && !limited) limited = (await send(env, now))?.limit;
+    if (limited) {
+      await env.DB.prepare("INSERT INTO state VALUES ('paused_until', ?1) ON CONFLICT (key) DO UPDATE SET value = ?1")
+        .bind(now + PAUSE).run();
+    }
   },
 };

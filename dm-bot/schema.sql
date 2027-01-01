@@ -15,3 +15,7 @@ CREATE TABLE IF NOT EXISTS scans (
   media_id TEXT PRIMARY KEY,
   newest INTEGER NOT NULL            -- ms, newest comment covered by the last complete scan
 );
+CREATE TABLE IF NOT EXISTS state (
+  key TEXT PRIMARY KEY,              -- paused_until: ms, no requests before then
+  value INTEGER NOT NULL
+);

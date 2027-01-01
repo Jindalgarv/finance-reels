@@ -1,11 +1,12 @@
 # Comment to DM bot
 
 When someone comments on a post whose caption contains a keyword (for example "holdpad"), this
-Cloudflare Worker sends them the link by DM and replies to the comment. It checks once a minute and
+Cloudflare Worker sends them the link by DM and replies to the comment. It checks every 5 minutes,
+answers up to 36 people an hour so the other accounts keep their share of the request limit, and
 fits Cloudflare's free plan. With `everyone: false` a rule answers only
 comments that contain the keyword. Keywords and messages: `src/rules.js`. Switches: `wrangler.toml`.
 
-It checks every minute instead of using Meta's comment notifications because those need Advanced Access.
+It checks on a timer instead of using Meta's comment notifications because those need Advanced Access.
 
 Repository secrets:
 - `TECH_IG_ACCESS_TOKEN`: token with `instagram_basic`, `instagram_manage_comments`, `instagram_manage_messages`

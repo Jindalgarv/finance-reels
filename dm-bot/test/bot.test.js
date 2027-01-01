@@ -7,7 +7,7 @@ import { RULES, mentions } from "../src/rules.js";
 
 const MIN = 60_000;
 const NOW = Date.now();
-let env, db, comments, calls, fail, morePosts;
+let env, db, comments, calls, fail, morePosts, reads;
 
 function d1(sqlite) {
   const prepare = (sql) => {
@@ -38,7 +38,16 @@ beforeEach(() => {
   morePosts = [];
   calls = [];
   fail = () => null;
+  reads = 0;
+  const page = (start) => ({
+    data: comments.slice(start, start + 50),
+    paging: {
+      cursors: { after: String(start + 50) },
+      ...(start + 50 < comments.length && { next: "https://x" }),
+    },
+  });
   globalThis.fetch = async (url, init) => {
+    if (init.method !== "POST") reads++;
     const u = new URL(url);
     const path = u.pathname.slice(1);
     const reply = (status, body) => new Response(JSON.stringify(body), { status });
@@ -51,21 +60,14 @@ beforeEach(() => {
     }
     if (path === "1784/media") {
       return reply(200, { data: [
-        { id: "reel", caption: "Comment karo HOLDPAD", username: "tech" },
+        { id: "reel", caption: "Comment karo HOLDPAD", username: "tech", comments: page(0) },
         { id: "other", caption: "Something else", username: "tech" },
-        ...morePosts,
+        ...morePosts.map((p) => ({ ...p, comments: { data: p.comments } })),
       ] });
     }
-    const extra = morePosts.find((p) => path === `${p.id}/comments`);
-    if (extra) return reply(200, { data: extra.comments });
-    assert.equal(path, "reel/comments"); // posts without the keyword are never read
-    const start = Number(u.searchParams.get("after") || 0);
-    const next = start + 50 < comments.length;
-    calls.push({ path, page: start });
-    return reply(200, {
-      data: comments.slice(start, start + 50),
-      paging: { cursors: { after: String(start + 50) }, ...(next && { next: "https://x" }) },
-    });
+    assert.equal(path, "reel/comments"); // posts without the keyword are never read further
+    const start = Number(u.searchParams.get("after"));
+    return reply(200, page(start));
   };
 });
 
@@ -89,6 +91,7 @@ test("DMs the link, then replies, once per person", async () => {
 
 test("answers every commenter, whatever they wrote", async () => {
   comments = [comment(1, "🙌"), comment(2, ""), comment(3, undefined), comment(4, "nice video"), comment(5, "बढ़िया"), comment(6, "holdpad")];
+  await bot.scheduled({}, env);
   await bot.scheduled({}, env);
   assert.equal(rows().length, 6);
   assert.equal(sent("/messages").length, 6);
@@ -201,15 +204,44 @@ test("a comment deleted before the DM: the new comment gets both", async () => {
   assert.equal(sent("2/replies").length, 1);
 });
 
-test("a rush of comments is fully collected and sent under the hourly limit", async () => {
+test("a rush of comments is fully collected and answered a few at a time", async () => {
   comments = Array.from({ length: 130 }, (_, i) => comment(1000 - i, "holdpad", `u${i}`, NOW - i * 1000));
   await scan(env, NOW);
   assert.equal(rows().length, 130);
-  for (let i = 0; i < 11; i++) await send(env, NOW + i * MIN);
+  assert.equal(reads, 3);
+  await send(env, NOW);
+  assert.equal(calls.length, 6); // 3 people, 2 requests each
+  for (let i = 1; i < 44; i++) await send(env, NOW + i * 5 * MIN);
   assert.equal(sent("/messages").length, 130);
-  calls = [];
+  reads = 0;
   await scan(env, NOW + 60 * MIN);
-  assert.ok(sent("/comments").length <= 3);
+  assert.ok(reads <= 3);
+});
+
+test("a quiet check costs one request", async () => {
+  await bot.scheduled({}, env);
+  assert.equal(reads, 1);
+});
+
+test("goes silent for an hour when the request limit is reached", async () => {
+  comments = [comment(1, "holdpad"), comment(2, "holdpad")];
+  fail = () => ({ code: 4, message: "Application request limit reached" });
+  await bot.scheduled({}, env);
+  reads = 0;
+  fail = () => null;
+  await bot.scheduled({}, env);
+  assert.equal(reads, 0);
+  assert.equal(calls.length, 0);
+  db.exec("UPDATE state SET value = 1; UPDATE comments SET next_try = 0");
+  await bot.scheduled({}, env);
+  assert.equal(sent("/messages").length, 2);
+});
+
+test("a passing server error on one comment does not hold up the others", async () => {
+  comments = [comment(1, "holdpad"), comment(2, "holdpad")];
+  fail = (path, body) => body.recipient?.comment_id === "1" && { code: 2, message: "unavailable" };
+  await bot.scheduled({}, env);
+  assert.deepEqual(rows().map((r) => r.status), ["new", "done"]);
 });
 
 test("Business Suite mode only writes the public reply", async () => {
