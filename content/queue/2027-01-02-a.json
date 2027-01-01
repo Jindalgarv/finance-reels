@@ -1,0 +1,112 @@
+{
+  "id": "2027-01-02-a",
+  "topic": "Forgotten free trial and UPI autopay: ₹299 a month adds up, and how to cancel",
+  "category": "saving",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "Bhoola hua free trial aur autopay",
+  "scenes": [
+    {
+      "voiceover": "Karan ne ek app ka free trial liya, aur bhool gaya. Teen saal mein, das hazaar rupaye se zyada kat gaye. Kaise?",
+      "voiceover_deva": "करण ने एक ऐप का फ़्री ट्रायल लिया, और भूल गया. तीन साल में, दस हज़ार रुपये से ज़्यादा कट गए. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "Free trial bhoola, ₹10,000 gaye?"
+      }
+    },
+    {
+      "voiceover": "Trial lete waqt usne autopay on kiya tha. Trial khatam hua, aur har mahine do sau ninyanve rupaye katne lage. Amount chhota tha, toh dhyaan hi nahi gaya.",
+      "voiceover_deva": "ट्रायल लेते वक़्त उसने ऑटोपे ऑन किया था. ट्रायल ख़त्म हुआ, और हर महीने दो सौ निन्यानवे रुपये कटने लगे. अमाउंट छोटा था, तो ध्यान ही नहीं गया.",
+      "onscreen": "₹299 har mahine, chupchaap",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian man relaxing on a sofa with a phone in hand, coffee on the table, cozy evening living room"
+      }
+    },
+    {
+      "voiceover": "Hisaab dekho. Ek saal mein lagbhag teen hazaar chhe sau. Do saal mein lagbhag saat hazaar do sau. Aur teen saal mein, das hazaar saat sau se zyada.",
+      "voiceover_deva": "हिसाब देखो. एक साल में लगभग तीन हज़ार छह सौ. दो साल में लगभग सात हज़ार दो सौ. और तीन साल में, दस हज़ार सात सौ से ज़्यादा.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹299 mahina, kul kitna kata",
+          "labels": [
+            "1 saal",
+            "2 saal",
+            "3 saal"
+          ],
+          "values": [
+            3588,
+            7176,
+            10764
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "RBI ka rule hai, aisa autopay katne se kam se kam chaubees ghante pehle, aapko notification aana chahiye. Usmein company ka naam aur amount hota hai. Use ignore mat karo.",
+      "voiceover_deva": "आर बी आई का रूल है, ऐसा ऑटोपे कटने से कम से कम चौबीस घंटे पहले, आपको नोटिफ़िकेशन आना चाहिए. उसमें कंपनी का नाम और अमाउंट होता है. उसे इग्नोर मत करो.",
+      "onscreen": "Katne se 24 ghante pehle alert",
+      "visual": {
+        "type": "image",
+        "prompt": "close-up of an Indian man's hand holding a phone with a glowing bell icon above it, blurred home background"
+      }
+    },
+    {
+      "voiceover": "Apna UPI app kholo. Profile ya settings mein, autopay ya mandates dhoondho. Jo use nahi karte, use cancel karo. Kata hua paisa cancel karne se wapas nahi aata, par aage ka bach jaata hai.",
+      "voiceover_deva": "अपना यू पी आई ऐप खोलो. प्रोफ़ाइल या सेटिंग्स में, ऑटोपे या मैंडेट्स ढूँढो. जो यूज़ नहीं करते, उसे कैंसल करो. कटा हुआ पैसा कैंसल करने से वापस नहीं आता, पर आगे का बच जाता है.",
+      "onscreen": "UPI app > Autopay > Cancel",
+      "visual": {
+        "type": "image",
+        "prompt": "relieved young Indian man at a desk tapping his phone, notebook and a small clay piggy bank beside him, daylight"
+      }
+    },
+    {
+      "voiceover": "Chhota kharcha bhi har mahine kate, toh bada ban jaata hai. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "छोटा ख़र्चा भी हर महीने कटे, तो बड़ा बन जाता है. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Aaj hi autopay list dekho",
+      "visual": {
+        "type": "image",
+        "prompt": "smiling young Indian man dropping a coin into a clay piggy bank on a sunny balcony with plants"
+      }
+    }
+  ],
+  "caption": "₹299 ek example hai, aapka amount alag ho sakta hai. Loan EMI ka autopay is tarah band mat karna, uske liye lender se baat karo. Save karo aur batao, aapke phone mein kitne autopay chal rahe hain?",
+  "hashtags": [
+    "#upi",
+    "#autopay",
+    "#subscriptions",
+    "#savingtips",
+    "#moneytips",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "RBI e-mandate directions, 21 April 2026 (cards, PPI, UPI): customer must get a pre-transaction notification at least 24 hours before the debit (FASTag and NCMC auto top-ups are exempt), showing merchant name and amount",
+      "source": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13374",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "claim": "The customer can opt out of a transaction or withdraw the e-mandate at any time; recurring debits up to ₹15,000 need no extra authentication each time",
+      "source": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13374",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "claim": "UPI autopay is cancelled from the UPI app used to create it: Profile or Settings, then AutoPay, Mandates or Subscriptions; cancelling stops future debits only and does not refund past ones; loan repayment mandates cannot be cancelled there",
+      "source": "https://www.hdfc.bank.in/payments/services/cancel-upi-autopay-mandate",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "claim": "Illustrative arithmetic: ₹299 x 12 = ₹3,588; x 24 = ₹7,176; x 36 = ₹10,764",
+      "source": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13374",
+      "checked_on": "2027-01-01"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2027-01-01"
+}
