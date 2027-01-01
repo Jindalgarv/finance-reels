@@ -21,6 +21,7 @@ export const RULES = [
   {
     keyword: "mactap",
     everyone: true,
+    until: "2027-01-01T12:20:30Z", // ReplyKaro answers newer comments, with a follow check
     dm: "Hey! Please follow @techin60sec.in first 🙌\n\nHere's the MacTap link 👇\nhttps://mactap.vercel.app/\n\nYou need an M2 or newer MacBook, or an M1 Pro/Max (macOS 14.6+). The install steps are on that page.",
     replies: ["Link sent ✅ Check your DMs", "Just sent you the link ✅ Check your DMs", "Check your DMs, link sent 📩", "Sent ✅ Check your DMs"],
     suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
