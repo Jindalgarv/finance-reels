@@ -1,0 +1,25 @@
+{
+ "id": "tech-lidtap",
+ "topic": "LidTap: your MacBook's screen asks to be tapped",
+ "language": "hinglish",
+ "source": "https://github.com/yemcube/lidtap",
+ "speakers": {
+  "screen": "the MacBook's screen: cheeky, loud, proud, a stand-up comic who roasts the owner",
+  "user": "the owner: a sleepy guy who has only ever stared at it"
+ },
+ "lines": [
+  {"who": "screen", "style": "shouting to get attention, cheeky and very excited", "text": "Oye! Apni screen pe aise tap aaj tak nahi kiya hoga!", "deva": "ओए! अपनी screen पे ऐसे tap आज तक नहीं किया होगा!"},
+  {"who": "user", "style": "startled and scared, high pitched", "text": "Kaun bola?!", "tag": "<gasp> ", "deva": "कौन बोला?!"},
+  {"who": "screen", "style": "sarcastic stand-up comedian roasting a friend, big ups and downs in pitch", "text": "Main! Teri screen! Itna mehnga Mac liya, aur mujhe kya karta hai? Ghoorta hai! Din bhar ghoorta hai!", "deva": "मैं! तेरी screen! इतना महंगा Mac लिया, और मुझे क्या करता है? घूरता है! दिन भर घूरता है!"},
+  {"who": "user", "style": "lazy, annoyed, defensive", "text": "Toh aur kya karun? Tu touchscreen thodi hai!", "deva": "तो और क्या करूँ? तू touchscreen थोड़ी है!"},
+  {"who": "screen", "style": "low, mischievous and confident, then bursting with excitement on the last words", "text": "Achha? Mere kone pe halka sa tap kar. Ab dekh!", "tag": "<chuckle> ", "deva": "अच्छा? मेरे कोने पे हल्का सा tap कर। अब देख!"},
+  {"who": "screen", "style": "fast, thrilled, like a cricket commentator at a last-ball six", "text": "Upar right, agla desktop! Upar left, pichla desktop! Neeche left, gaana chalu!", "deva": "ऊपर right, अगला desktop! ऊपर left, पिछला desktop! नीचे left, गाना चालू!"},
+  {"who": "user", "style": "genuinely amazed", "text": "Arre waah!", "deva": "अरे वाह!"},
+  {"who": "screen", "style": "showing off like a magician, teasing then triumphant", "text": "Ruk ruk, asli cheez toh ab aayegi! Meeting mein koi aa gaya? Ek tap! Mic band, camera band, screen gayab!", "deva": "रुक रुक, असली चीज़ तो अब आएगी! Meeting में कोई आ गया? एक tap! Mic बंद, camera बंद, screen गायब!"},
+  {"who": "user", "style": "mind blown, laughing", "text": "Bhai, ye kaunsa jaadu hai?", "deva": "भाई, ये कौनसा जादू है?"},
+  {"who": "screen", "style": "very proud, swagger", "text": "Jaadu nahi, motion sensor! App ka naam, LidTap! Aur bilkul free!", "deva": "जादू नहीं, motion sensor! App का नाम, LidTap! और बिल्कुल free!"},
+  {"who": "user", "style": "curious, practical", "text": "Mere Mac pe chalega?", "deva": "मेरे Mac पे चलेगा?"},
+  {"who": "screen", "style": "casual, helpful and confident", "text": "M2 ya usse naya hai, toh chalega! Bas do minute mujhe apne tap sikha de!", "deva": "M2 या उससे नया है, तो चलेगा! बस दो मिनट मुझे अपने tap सिखा दे!"},
+  {"who": "screen", "style": "talking straight to the audience, warm, energetic, inviting", "text": "Tumhe bhi chahiye? Comment karo LidTap, link seedha tumhare DM mein!", "deva": "तुम्हें भी चाहिए? Comment करो LidTap, link सीधा तुम्हारे DM में!"}
+ ]
+}
