@@ -31,6 +31,7 @@ const rows = () => db.prepare("SELECT id, status, attempts FROM comments ORDER B
 const sent = (kind) => calls.filter((c) => c.path.endsWith(kind));
 
 beforeEach(() => {
+  for (const rule of RULES) delete rule.until; // live settings; its own test sets one
   db = new DatabaseSync(":memory:");
   db.exec(readFileSync(new URL("../schema.sql", import.meta.url), "utf8"));
   env = { DB: d1(db), IG_USER_ID: "1784", IG_ACCESS_TOKEN: "t", LIVE: "true", DM_VIA: "api" };
@@ -112,9 +113,8 @@ test("a rule can be limited to the keyword", async (t) => {
   assert.deepEqual(rows().map((r) => r.id), ["2"]);
 });
 
-test("leaves comments to another tool from the rule's until time on", async (t) => {
+test("leaves comments to another tool from the rule's until time on", async () => {
   const rule = RULES.find((r) => r.keyword === "holdpad");
-  t.after(() => delete rule.until);
   comments = [comment(3, "holdpad", "late"), comment(1, "holdpad", "early", NOW - 60 * MIN)];
   await scan(env, NOW); // both collected before the switch
   rule.until = new Date(NOW - 30 * MIN).toISOString();
