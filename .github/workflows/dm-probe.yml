@@ -29,29 +29,14 @@ jobs:
           const pages = await get("me/accounts?fields=id,name,access_token,instagram_business_account,connected_instagram_account");
           console.log("pages", e(pages) || JSON.stringify(pages.data.map((p) => ({ tech: /tech/i.test(p.name), finance: /money/i.test(p.name), token: !!p.access_token, linkedToTech: p.instagram_business_account?.id === ID, linkedToOther: !!p.instagram_business_account && p.instagram_business_account.id !== ID }))));
           const page = pages.data?.find((p) => p.instagram_business_account?.id === ID) || pages.data?.[0];
-          const m = await get(`${ID}/media?fields=comments.limit(50){from}&limit=10`);
-          const ids = [...new Set((m.data || []).flatMap((x) => x.comments?.data || []).map((c) => c.from?.id).filter((x) => x && x !== ID))].slice(-8);
-          const tally = async (name, list, t) => {
-            const n = {};
-            await Promise.all(list.map(async (id) => { const d = await get(`${id}?fields=is_user_follow_business`, t); const k = e(d) || `follows=${d.is_user_follow_business}`; n[k] = (n[k] || 0) + 1; }));
-            console.log(name, JSON.stringify(n));
-          };
-          await tally("commenters, system token", ids, T);
-          const q = "conversations?platform=instagram&fields=id,updated_time,messages.limit(5){from,created_time}&limit=10";
-          const c0 = await get(`${ID}/${q}`);
-          console.log("conversations via account", e(c0) || c0.data.length);
-          if (page) {
-            const pt = page.access_token;
-            await tally("commenters, page token", ids, pt);
-            const c = await get(`${page.id}/${q}`, pt);
-            console.log("conversations via page", e(c) || c.data.length);
-            const senders = [...new Set((c.data || []).flatMap((x) => (x.messages?.data || []).map((y) => y.from?.id)).filter((x) => x && x !== ID))];
-            console.log("people who wrote to us", senders.length);
-            await tally("people who wrote, page token", senders, pt);
-            await tally("people who wrote, system token", senders, T);
-            console.log("same id space", senders.filter((s) => ids.includes(s)).length);
-            const s = await get(`${page.id}/subscribed_apps`, pt);
-            console.log("subscribed", e(s) || s.data.length);
-          }
+          const pt = page.access_token;
+          const show = async (name, path, t) => { const t0 = Date.now(); const d = await get(path, t); console.log(name, e(d) || `${d.data?.length ?? "object"} items`, `${Date.now() - t0} ms`); return d; };
+          await Promise.all([
+            show("page conv plain", `${page.id}/conversations?platform=instagram&fields=id&limit=3`, pt),
+            show("page conv v25", `v25.0/${page.id}/conversations?platform=instagram&limit=1`, pt),
+            show("account conv page token", `${ID}/conversations?platform=instagram&fields=id&limit=3`, pt),
+            show("account conv system token", `${ID}/conversations?platform=instagram&fields=id&limit=3`, T),
+            show("messenger conv", `${page.id}/conversations?limit=3`, pt),
+          ]);
           J
           node /tmp/p.mjs
