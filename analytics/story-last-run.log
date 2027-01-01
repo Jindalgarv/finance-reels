@@ -1,5 +1,5 @@
-gemini gemini-3.1-flash-tts-preview: 1640 tokens
-gemini gemini-3.1-flash-tts-preview: 422 tokens
+gemini gemini-3.1-flash-tts-preview: 2021 tokens
+gemini gemini-3.1-flash-tts-preview: 420 tokens
 voice engine: gemini
-public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep28.mp4
-posted {'story': 'dobara', 'episode': 28, 'title': 'Papa ki awaaz', 'voice': 'gemini', 'duration': 60.5, 'posted_at_ist': '2027-01-01T15:17+05:30', 'media_id': '18117123869219097', 'permalink': 'https://www.instagram.com/reel/Dhpgy4rBzHh/', 'timestamp': '2027-01-01T09:47:03+0000'}
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep29.mp4
+posted {'story': 'dobara', 'episode': 29, 'title': 'Pehredaar', 'voice': 'gemini', 'duration': 72.4, 'posted_at_ist': '2027-01-01T21:15+05:30', 'media_id': '18019617573004736', 'permalink': 'https://www.instagram.com/reel/DhqJ1NoNIoM/', 'timestamp': '2027-01-01T15:45:44+0000'}
