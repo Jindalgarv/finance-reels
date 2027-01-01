@@ -4,7 +4,7 @@
 export default {
   keyword: "lidtap",
   everyone: true,
-  dm: "Hey! Here's the LidTap link 👇\nhttps://yemcube.tech/lidtap\n\nYou need a MacBook with M2 or newer, or M1 Pro/Max (macOS 14+). The setup steps are on that page.",
+  dm: "Hey! Please follow @techin60sec.in first 🙌\n\nHere's the LidTap link 👇\nhttps://yemcube.tech/lidtap\n\nYou need a MacBook with M2 or newer, or M1 Pro/Max (macOS 14+). The setup steps are on that page.",
   replies: ["Link sent ✅ Check your DMs", "Just sent you the link ✅ Check your DMs", "Check your DMs, link sent 📩", "Sent ✅ It's in your DMs"],
   suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
   failedReplies: [
