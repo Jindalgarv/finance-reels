@@ -112,6 +112,19 @@ test("a rule can be limited to the keyword", async (t) => {
   assert.deepEqual(rows().map((r) => r.id), ["2"]);
 });
 
+test("leaves comments to another tool from the rule's until time on", async (t) => {
+  const rule = RULES.find((r) => r.keyword === "holdpad");
+  t.after(() => delete rule.until);
+  comments = [comment(3, "holdpad", "late"), comment(1, "holdpad", "early", NOW - 60 * MIN)];
+  await scan(env, NOW); // both collected before the switch
+  rule.until = new Date(NOW - 30 * MIN).toISOString();
+  comments.unshift(comment(4, "holdpad", "later"));
+  await scan(env, NOW);
+  await send(env, NOW);
+  assert.deepEqual(rows().map((r) => r.status), ["done", "skipped"]);
+  assert.deepEqual(sent("/messages").map((c) => c.body.recipient.comment_id), ["1"]);
+});
+
 test("ignores the account's own comments and comments past the window", async () => {
   comments = [comment(1, "comment holdpad", "tech"), comment(2, "holdpad", "old", NOW - 8 * 24 * 60 * MIN)];
   await scan(env, NOW);

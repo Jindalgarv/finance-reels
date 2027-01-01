@@ -97,6 +97,7 @@ async function scanPost(env, media, rule, now) {
     const comments = (res.data || []).map((c) => ({ ...c, at: Date.parse(c.timestamp) }));
     const inserts = comments
       .filter((c) => (rule.everyone || mentions(c.text, rule.keyword)) && now - c.at < REPLY_WINDOW)
+      .filter((c) => !rule.until || c.at < Date.parse(rule.until))
       .filter((c) => (c.username || c.from?.username) !== media.username)
       .map((c) => env.DB
         .prepare(ADD_COMMENT)
@@ -166,6 +167,11 @@ async function handle(env, row) {
 export async function send(env, now) {
   await env.DB.prepare("UPDATE comments SET status = 'expired' WHERE status = 'new' AND created < ?")
     .bind(now - REPLY_WINDOW).run();
+  // Comments from after another tool took over, collected before this rule got its "until".
+  for (const rule of RULES.filter((r) => r.until)) {
+    await env.DB.prepare("UPDATE comments SET status = 'skipped' WHERE status = 'new' AND rule = ? AND created >= ?")
+      .bind(rule.keyword, Date.parse(rule.until)).run();
+  }
   // Claiming moves next_try ahead (2, 4, 8... up to 64 minutes), so overlapping runs never take
   // the same comment and a failing one cannot block the others.
   const { results } = await env.DB.prepare(

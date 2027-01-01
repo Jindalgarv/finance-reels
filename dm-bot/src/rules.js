@@ -1,5 +1,6 @@
 // A rule is active on every recent post whose caption contains its keyword, so a new reel only
 // needs the keyword in its caption. Add another object here for another product.
+// until: "2027-01-01T12:00:00Z" leaves comments from that time on to another tool, such as ReplyKaro.
 export const RULES = [
   {
     keyword: "holdpad",
