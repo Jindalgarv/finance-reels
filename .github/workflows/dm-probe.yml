@@ -1,0 +1,57 @@
+name: Check the follow lookup (temporary)
+on:
+  push:
+    branches: [claude/project-thread-77z4w7]
+    paths: [".github/workflows/dm-probe.yml"]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          T: ${{ secrets.TECH_DM_ACCESS_TOKEN }}
+        run: |
+          # Public log: only counts, flags and error text. Long digits are masked.
+          cat > /tmp/p.mjs <<'J'
+          const ID = "17841470557476620", H = "https://graph.facebook.com/", T = process.env.T;
+          const clean = (s) => String(s).replace(/\d{6,}/g, "#");
+          const get = async (p, t = T) => {
+            try {
+              const r = await fetch(H + p, { headers: { Authorization: `Bearer ${t}` }, signal: AbortSignal.timeout(20000) });
+              return await r.json();
+            } catch (e) { return { error: { code: "net", message: e.name } }; }
+          };
+          const e = (d) => d.error && clean(`${d.error.code}/${d.error.error_subcode} ${d.error.message}`);
+          const dbg = await get(`debug_token?input_token=${encodeURIComponent(T)}`);
+          console.log("scopes", JSON.stringify(dbg.data?.scopes), "expires", dbg.data?.expires_at);
+          const pages = await get("me/accounts?fields=id,name,access_token,instagram_business_account,connected_instagram_account");
+          console.log("pages", e(pages) || JSON.stringify(pages.data.map((p) => ({ tech: /tech/i.test(p.name), finance: /money/i.test(p.name), token: !!p.access_token, linkedToTech: p.instagram_business_account?.id === ID, linkedToOther: !!p.instagram_business_account && p.instagram_business_account.id !== ID }))));
+          const page = pages.data?.find((p) => p.instagram_business_account?.id === ID) || pages.data?.[0];
+          const m = await get(`${ID}/media?fields=comments.limit(50){from}&limit=10`);
+          const ids = [...new Set((m.data || []).flatMap((x) => x.comments?.data || []).map((c) => c.from?.id).filter((x) => x && x !== ID))].slice(-8);
+          const tally = async (name, list, t) => {
+            const n = {};
+            await Promise.all(list.map(async (id) => { const d = await get(`${id}?fields=is_user_follow_business`, t); const k = e(d) || `follows=${d.is_user_follow_business}`; n[k] = (n[k] || 0) + 1; }));
+            console.log(name, JSON.stringify(n));
+          };
+          await tally("commenters, system token", ids, T);
+          const q = "conversations?platform=instagram&fields=id,updated_time,messages.limit(5){from,created_time}&limit=10";
+          const c0 = await get(`${ID}/${q}`);
+          console.log("conversations via account", e(c0) || c0.data.length);
+          if (page) {
+            const pt = page.access_token;
+            await tally("commenters, page token", ids, pt);
+            const c = await get(`${page.id}/${q}`, pt);
+            console.log("conversations via page", e(c) || c.data.length);
+            const senders = [...new Set((c.data || []).flatMap((x) => (x.messages?.data || []).map((y) => y.from?.id)).filter((x) => x && x !== ID))];
+            console.log("people who wrote to us", senders.length);
+            await tally("people who wrote, page token", senders, pt);
+            await tally("people who wrote, system token", senders, T);
+            console.log("same id space", senders.filter((s) => ids.includes(s)).length);
+            const s = await get(`${page.id}/subscribed_apps`, pt);
+            console.log("subscribed", e(s) || s.data.length);
+          }
+          J
+          node /tmp/p.mjs
