@@ -7,16 +7,4 @@ image report:
   scene 4: ok (377307 bytes)
   scene 5: ok (429257 bytes)
 public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media/2026-12-31-b.mp4
-Traceback (most recent call last):
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 164, in <module>
-    sys.exit(main())
-             ^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/run_slot.py", line 150, in main
-    result = publish_reel(mp4, make_caption(data, cfg), video_url=host_publicly(mp4))
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 70, in publish_reel
-    s = _check(requests.get(
-        ^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/finance-reels/finance-reels/pipeline/instagram.py", line 36, in _check
-    raise RuntimeError(f"Instagram API error {r.status_code}: {data}")
-RuntimeError: Instagram API error 403: {'error': {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'A51ENbmiJdAhG50eQJjMLeP'}}
+posted {'media_id': '18153478999577700', 'permalink': 'https://www.instagram.com/reel/DhpQCnpht6R/', 'timestamp': '2027-01-01T07:20:46+0000'}

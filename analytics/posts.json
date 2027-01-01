@@ -357,5 +357,24 @@
     "media_id": "18103259495133775",
     "permalink": "https://www.instagram.com/reel/DhmrV0KsDZy/",
     "timestamp": "2026-12-31T07:21:00+0000"
+  },
+  {
+    "id": "2026-12-31-b",
+    "topic": "No-cost EMI on credit cards: GST on interest and processing fee",
+    "category": "credit",
+    "hook_style": "shock",
+    "visual_mix": [
+      "title",
+      "image",
+      "image",
+      "chart",
+      "image",
+      "image"
+    ],
+    "posted_at_ist": "2027-01-01T12:50+05:30",
+    "from": "queue",
+    "media_id": "18153478999577700",
+    "permalink": "https://www.instagram.com/reel/DhpQCnpht6R/",
+    "timestamp": "2027-01-01T07:20:46+0000"
   }
 ]
