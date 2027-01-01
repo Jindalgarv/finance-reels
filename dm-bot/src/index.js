@@ -45,7 +45,8 @@ class GraphError extends Error {
 }
 
 /**
- * Highest share of any request limit used, in percent. Instagram reports it in one of two headers:
+ * Share of each request limit used, in percent, such as {"instagram call_count": 28}.
+ * Instagram reports it in one of two headers:
  * x-app-usage: {"call_count": 28, "total_time": 25, "total_cputime": 25}
  * x-business-use-case-usage: {"<account id>": [{"type": "instagram", "call_count": 28, ...}]}
  */
@@ -53,8 +54,15 @@ export function usedPercent(headers) {
   const read = (name) => {
     try { return JSON.parse(headers.get(name) || "{}"); } catch { return {}; }
   };
-  const limits = [read("x-app-usage"), ...Object.values(read("x-business-use-case-usage")).flat()];
-  return Math.max(0, ...limits.flatMap((l) => [l?.call_count, l?.total_time, l?.total_cputime]).filter(Number.isFinite));
+  const used = {};
+  const limits = [{ ...read("x-app-usage"), type: "app" }, ...Object.values(read("x-business-use-case-usage")).flat()];
+  for (const limit of limits) {
+    for (const part of ["call_count", "total_time", "total_cputime"]) {
+      const name = `${limit?.type} ${part}`;
+      if (Number.isFinite(limit?.[part])) used[name] = Math.max(used[name] || 0, limit[part]);
+    }
+  }
+  return used;
 }
 
 async function graph(env, path, body) {
@@ -64,7 +72,9 @@ async function graph(env, path, body) {
     body: body && JSON.stringify(body),
     signal: AbortSignal.timeout(10_000),
   });
-  env.usage = Math.max(env.usage || 0, usedPercent(res.headers));
+  for (const [name, percent] of Object.entries(usedPercent(res.headers))) {
+    (env.used ??= {})[name] = Math.max(env.used[name] || 0, percent);
+  }
   const data = await res.json().catch(() => ({}));
   if (!res.ok || data.error) throw new GraphError(res.status, data.error);
   return data;
@@ -183,7 +193,7 @@ const remember = (env, key, value) =>
 
 export default {
   async scheduled(event, bindings) {
-    const env = { ...bindings, usage: 0 };
+    const env = { ...bindings, used: {} };
     if (!env.IG_USER_ID || !env.IG_ACCESS_TOKEN) return console.log("not set up yet");
     const now = event.scheduledTime ?? Date.now();
     const paused = await env.DB.prepare("SELECT value FROM state WHERE key = 'paused_until'").first();
@@ -196,8 +206,10 @@ export default {
       limited = e.limit;
     }
     if (env.LIVE === "true" && !limited) limited = (await send(env, now))?.limit;
-    await remember(env, "usage", env.usage);
-    if (limited || env.usage > MAX_USAGE) {
+    const highest = Math.max(0, ...Object.values(env.used));
+    await remember(env, "usage", highest);
+    for (const [name, percent] of Object.entries(env.used)) await remember(env, `usage ${name}`, percent);
+    if (limited || highest > MAX_USAGE) {
       await remember(env, "paused_until", now + PAUSE);
     }
   },

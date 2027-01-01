@@ -235,7 +235,7 @@ test("goes silent for an hour when the request limit is reached", async () => {
 });
 
 test("reads the used share of the limit from either header", () => {
-  const used = (h) => usedPercent(new Headers(h));
+  const used = (h) => Math.max(0, ...Object.values(usedPercent(new Headers(h))));
   assert.equal(used({}), 0);
   assert.equal(used({ "x-app-usage": '{"call_count":28,"total_time":31,"total_cputime":25}' }), 31);
   assert.equal(used({ "x-business-use-case-usage":
