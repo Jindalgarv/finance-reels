@@ -83,9 +83,7 @@ test("DMs the link, then replies, once per person", async () => {
   const posts = calls.filter((c) => c.body);
   assert.deepEqual(posts.map((c) => c.path), ["1784/messages", "3/replies"]);
   assert.deepEqual(posts[0].body.recipient, { comment_id: "3" });
-  const card = posts[0].body.message.attachment.payload;
-  assert.equal(card.buttons[0].url, "https://github.com/Jindalgarv/holdpad");
-  assert.ok(card.text.length <= 640);
+  assert.match(posts[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad/);
   assert.match(posts[1].body.message, /DM/);
 });
 
@@ -102,7 +100,7 @@ test("each post sends its own product's link, also to the same person", async ()
   morePosts = [{ id: "reel2", caption: "Comment karo MACTAP 👇", username: "tech", comments: [comment(2, "wow", "asha")] }];
   await bot.scheduled({}, env);
   const links = Object.fromEntries(sent("/messages")
-    .map((c) => [c.body.recipient.comment_id, c.body.message.attachment.payload.buttons[0].url]));
+    .map((c) => [c.body.recipient.comment_id, c.body.message.text.match(/https:\S+/)[0]]));
   assert.deepEqual(links, { 1: "https://github.com/Jindalgarv/holdpad", 2: "https://mactap.vercel.app/" });
 });
 
@@ -152,13 +150,12 @@ test("a DM refused for one person ends with the link in the public reply", async
   assert.equal(sent("2/replies").length, 1);
 });
 
-test("falls back to a plain link when Instagram refuses the button", async () => {
+test("a refused DM is not retried: the link goes in the public reply at once", async () => {
   comments = [comment(1, "holdpad")];
-  fail = (path, body) => body.message?.attachment && { code: 100, message: "unsupported" };
+  fail = (path, body) => body.recipient && { code: 2, error_subcode: 1545133, message: "Service temporarily unavailable" };
   await bot.scheduled({}, env);
-  assert.match(sent("/messages")[0].body.message.text, /https:\/\/github\.com\/Jindalgarv\/holdpad$/);
+  assert.match(sent("1/replies")[0].body.message, /github\.com/);
   assert.equal(rows()[0].status, "done");
-  assert.match(db.prepare("SELECT last_error FROM comments").get().last_error, /plain link/);
 });
 
 test("a failed public reply never sends the DM twice", async () => {

@@ -17,8 +17,9 @@ const MAX_REFUSALS = 3;
 // Token, permission, rate-limit and server trouble: not this person's fault, so stop and retry.
 const LIMIT = new Set([4, 17, 32, 368, 613, 80002, 80006]);
 const ACCESS = new Set([3, 10, 102, 190, 200]);
-// This comment or person cannot get a private reply, in any format.
-const NO_DM = new Set([2534014, 2534023, 2534025]);
+// This comment cannot get a private reply, and trying again never helps: refused (1545133), person
+// not found, or the reply was already used, too late or its comment deleted.
+const NO_DM = new Set([1545133, 2534014, 2534023, 2534025]);
 
 // One row per person and rule. If their comment was deleted before it was answered, a newer comment
 // takes its place; the DM is not repeated if it had already gone out.
@@ -36,7 +37,7 @@ class GraphError extends Error {
     this.noDm = NO_DM.has(error.error_subcode);
     this.limit = status === 429 || LIMIT.has(error.code);
     this.stop = this.limit || ACCESS.has(error.code);
-    this.temporary = this.stop || status >= 500 || error.code === 1 || error.code === 2 || error.code === undefined;
+    this.temporary = !this.noDm && (this.stop || status >= 500 || error.code === 1 || error.code === 2 || error.code === undefined);
   }
 }
 
@@ -95,49 +96,31 @@ const setStatus = (env, id, status, error = null) =>
   env.DB.prepare("UPDATE comments SET status = ?, last_error = coalesce(?, last_error) WHERE id = ?")
     .bind(status, error, id).run();
 
-async function sendLink(env, commentId, rule) {
-  const post = (message) =>
-    graph(env, `${env.IG_USER_ID}/messages`, { recipient: { comment_id: commentId }, message });
-  try {
-    await post({
-      attachment: {
-        type: "template",
-        payload: {
-          template_type: "button",
-          text: rule.dm,
-          buttons: [{ type: "web_url", url: rule.link, title: rule.button }],
-        },
-      },
-    });
-  } catch (e) {
-    if (!(e instanceof GraphError) || e.temporary || e.noDm) throw e;
-    await post({ text: `${rule.dm}\n\n${rule.link}` });
-    return `sent as plain link, button refused: ${e.message}`;
-  }
-}
-
 async function handle(env, row) {
   const rule = RULES.find((r) => r.keyword === row.rule);
   if (!rule) return setStatus(env, row.id, "done", "rule removed");
 
   let status = row.status;
-  let note;
   if (status === "new" && env.DM_VIA !== "suite") {
     try {
-      note = await sendLink(env, row.id, rule);
+      await graph(env, `${env.IG_USER_ID}/messages`, {
+        recipient: { comment_id: row.id },
+        message: { text: rule.dm },
+      });
       status = "dm_ok";
     } catch (e) {
-      if (!(e instanceof GraphError) || e.temporary || row.attempts < MAX_REFUSALS) throw e;
+      if (!(e instanceof GraphError) || e.temporary || (!e.noDm && row.attempts < MAX_REFUSALS)) throw e;
       status = "dm_failed";
       await setStatus(env, row.id, status, e.message);
     }
-    if (status === "dm_ok") await setStatus(env, row.id, status, note ?? null);
+    if (status === "dm_ok") await setStatus(env, row.id, status);
   }
 
+  const pick = (list) => list[Number(row.id.slice(-4)) % list.length || 0];
   const message =
-    status === "dm_failed" ? rule.failedReply
+    status === "dm_failed" ? pick(rule.failedReplies)
     : status === "new" ? rule.suiteReply
-    : rule.replies[Number(row.id.slice(-4)) % rule.replies.length || 0];
+    : pick(rule.replies);
   try {
     await graph(env, `${row.id}/replies`, { message });
   } catch (e) {

@@ -4,11 +4,9 @@ export const RULES = [
   {
     keyword: "holdpad",
     everyone: true, // answer every commenter; false = only comments with the keyword
-    // Sent as a card with a link button, which is always tappable. If Instagram refuses the card,
-    // the same text goes out with the plain link.
-    dm: "Hey! Ye raha HoldPad ka link 👇\n\nSetup ke steps usi page par hain.",
-    button: "HoldPad kholo",
-    link: "https://github.com/Jindalgarv/holdpad",
+    // Plain text on purpose: Instagram refuses a first DM with a button to people who do not follow
+    // the account ("code 2 sub 1545133"), and that uses up the comment's only private reply.
+    dm: "Hey! Ye raha HoldPad ka link 👇\nhttps://github.com/Jindalgarv/holdpad\n\nSetup ke steps usi page par hain.",
     replies: [
       "Setup sent ✅ DM check karo",
       "Setup bhej diya ✅ DM check karo",
@@ -18,17 +16,23 @@ export const RULES = [
     // Used when Meta Business Suite sends the DM, which can take a while.
     suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
     // Used when Instagram refuses the DM for this person.
-    failedReply: "DM nahi ja paya 😅 Link yahan hai: github.com/Jindalgarv/holdpad",
+    failedReplies: [
+      "DM nahi ja paya 😅 Link yahan hai: github.com/Jindalgarv/holdpad",
+      "Instagram ne DM rok diya 😅 Link: github.com/Jindalgarv/holdpad",
+      "DM nahi gaya, toh link yahin le lo 👇 github.com/Jindalgarv/holdpad",
+    ],
   },
   {
     keyword: "mactap",
     everyone: true,
-    dm: "Hey! Ye raha MacTap ka link 👇\n\nM2 ya naya MacBook chahiye, ya M1 Pro/Max (macOS 14.6+). Install ke steps usi page par hain.",
-    button: "MacTap kholo",
-    link: "https://mactap.vercel.app/",
+    dm: "Hey! Ye raha MacTap ka link 👇\nhttps://mactap.vercel.app/\n\nM2 ya naya MacBook chahiye, ya M1 Pro/Max (macOS 14.6+). Install ke steps usi page par hain.",
     replies: ["Link sent ✅ DM check karo", "Link bhej diya ✅ DM check karo", "DM check karo, link sent 📩", "Sent ✅ Apna DM check karo"],
     suiteReply: "Link DM mein aa raha hai 📩 Thoda time lag sakta hai. Message Requests bhi check karna.",
-    failedReply: "DM nahi ja paya 😅 Link yahan hai: mactap.vercel.app",
+    failedReplies: [
+      "DM nahi ja paya 😅 Link yahan hai: mactap.vercel.app",
+      "Instagram ne DM rok diya 😅 Link: mactap.vercel.app",
+      "DM nahi gaya, toh link yahin le lo 👇 mactap.vercel.app",
+    ],
   },
 ];
 
