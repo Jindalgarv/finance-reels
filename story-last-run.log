@@ -1,0 +1,5 @@
+gemini gemini-3.1-flash-tts-preview: 2023 tokens
+gemini gemini-3.1-flash-tts-preview: 443 tokens
+voice engine: gemini
+public video url: https://raw.githubusercontent.com/Jindalgarv/finance-reels/media-story/dobara-ep32.mp4
+posted {'story': 'dobara', 'episode': 32, 'title': 'Board meeting', 'voice': 'gemini', 'duration': 72.9, 'posted_at_ist': '2027-01-02T15:16+05:30', 'media_id': '18119918837209953', 'permalink': 'https://www.instagram.com/reel/DhsFd9JTlXM/', 'timestamp': '2027-01-02T09:46:06+0000'}
