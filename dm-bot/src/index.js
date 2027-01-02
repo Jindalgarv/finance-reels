@@ -26,6 +26,9 @@ const ACCESS = new Set([3, 10, 102, 190, 200]);
 // This comment cannot get a private reply, and trying again never helps: refused (1545133), person
 // not found, or the reply was already used, too late or its comment deleted.
 const NO_DM = new Set([1545133, 2534014, 2534023, 2534025]);
+// Worded as a token problem (code 200), but came back 17 times for one person while DMs to others went
+// out. So it does not stop the run, and that person is given up on after a few tries.
+const ONE_PERSON = 2534066;
 
 // One row per person and rule. If their comment was deleted before it was answered, or got no_dm,
 // a newer comment takes its place; the DM is not repeated if it had already gone out.
@@ -42,7 +45,7 @@ class GraphError extends Error {
     this.gone = error.code === 100 && error.error_subcode === 33; // the comment was deleted
     this.noDm = NO_DM.has(error.error_subcode);
     this.limit = status === 429 || LIMIT.has(error.code);
-    this.stop = this.limit || ACCESS.has(error.code);
+    this.stop = this.limit || (ACCESS.has(error.code) && error.error_subcode !== ONE_PERSON);
     this.temporary = !this.noDm && (this.stop || status >= 500 || error.code === 1 || error.code === 2 || error.code === undefined);
   }
 }

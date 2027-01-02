@@ -162,6 +162,15 @@ test("a person whose DM keeps being refused gets no public reply", async () => {
   assert.equal(sent("2/replies").length, 1);
 });
 
+test("an access error about one person does not stop the others", async () => {
+  comments = [comment(1, "holdpad"), comment(2, "holdpad")];
+  await scan(env, NOW);
+  fail = (path, body) => body.recipient?.comment_id === "1" && { code: 200, error_subcode: 2534066, message: "check token" };
+  for (let i = 0; i < 4; i++) await send(env, NOW + i * 70 * MIN);
+  assert.deepEqual(rows().map((r) => r.status), ["no_dm", "done"]);
+  assert.equal(sent("1/replies").length, 0);
+});
+
 test("a refused DM leaves no public reply, and a newer comment is tried again", async () => {
   const post = (...list) => [{ id: "mac", caption: "Comment MACTAP", username: "tech", comments: list }];
   morePosts = post(comment(1, "mactap", "asha", NOW - 2 * MIN));
