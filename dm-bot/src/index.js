@@ -136,7 +136,6 @@ async function handle(env, row) {
   if (!rule) return setStatus(env, row.id, "done", "rule removed");
 
   let status = row.status;
-  if (status === "dm_failed" && !rule.failedReplies) return setStatus(env, row.id, "no_dm");
   if (status === "new" && env.DM_VIA !== "suite") {
     try {
       await graph(env, `${env.IG_USER_ID}/messages`, {
@@ -146,19 +145,14 @@ async function handle(env, row) {
       status = "dm_ok";
     } catch (e) {
       if (!(e instanceof GraphError) || e.temporary || (!e.noDm && row.attempts < MAX_REFUSALS)) throw e;
-      // Without failedReplies (Garv's choice for MacTap) nothing is posted in the comments.
-      if (!rule.failedReplies) return setStatus(env, row.id, "no_dm", e.message);
-      status = "dm_failed";
-      await setStatus(env, row.id, status, e.message);
+      // Nothing is posted in the comments: Garv does not want the link there (2027-01-02).
+      return setStatus(env, row.id, "no_dm", e.message);
     }
-    if (status === "dm_ok") await setStatus(env, row.id, status);
+    await setStatus(env, row.id, status);
   }
 
   const pick = (list) => list[Number(row.id.slice(-4)) % list.length || 0];
-  const message =
-    status === "dm_failed" ? pick(rule.failedReplies)
-    : status === "new" ? rule.suiteReply
-    : pick(rule.replies);
+  const message = status === "new" ? rule.suiteReply : pick(rule.replies);
   try {
     await graph(env, `${row.id}/replies`, { message });
   } catch (e) {
@@ -183,7 +177,7 @@ export async function send(env, now) {
   // possible for 7 days.
   const { results } = await env.DB.prepare(
     `UPDATE comments SET attempts = attempts + 1, next_try = ?1 + 60000 * (2 << min(attempts, 5))
-     WHERE id IN (SELECT id FROM comments WHERE status IN ('new', 'dm_ok', 'dm_failed') AND next_try <= ?1
+     WHERE id IN (SELECT id FROM comments WHERE status IN ('new', 'dm_ok') AND next_try <= ?1
                   ORDER BY created LIMIT ${PER_RUN})
      RETURNING id, rule, status, attempts`,
   ).bind(now).all();

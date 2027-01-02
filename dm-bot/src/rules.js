@@ -11,12 +11,6 @@ export const RULES = [
     replies: ["Setup sent ✅ Check your DMs", "Just sent you the setup ✅ Check your DMs", "Check your DMs, setup sent 📩", "Sent ✅ Check your DMs"],
     // Used when Meta Business Suite sends the DM, which can take a while.
     suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
-    // Used when Instagram refuses the DM for this person.
-    failedReplies: [
-      "The DM didn't go through 😅 Here's the link: github.com/Jindalgarv/holdpad",
-      "Instagram blocked the DM 😅 Link: github.com/Jindalgarv/holdpad",
-      "Couldn't DM you, so here's the link 👇 github.com/Jindalgarv/holdpad",
-    ],
   },
   {
     keyword: "mactap",
@@ -25,7 +19,6 @@ export const RULES = [
     dm: "Hey! Please follow @techin60sec.in first 🙌\n\nHere's the MacTap link 👇\nhttps://mactap.vercel.app/\n\nYou need an M2 or newer MacBook, or an M1 Pro/Max (macOS 14.6+). The install steps are on that page.",
     replies: ["Link sent ✅ Check your DMs", "Just sent you the link ✅ Check your DMs", "Check your DMs, link sent 📩", "Sent ✅ Check your DMs"],
     suiteReply: "The link is on its way to your DMs 📩 It can take a little while. Check your Message Requests too.",
-    // No failedReplies: if the DM is refused, nothing is posted in the comments (Garv, 2027-01-02).
   },
 ];
 

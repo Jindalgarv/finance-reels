@@ -3,7 +3,7 @@ CREATE TABLE IF NOT EXISTS comments (
   rule TEXT NOT NULL,
   person TEXT NOT NULL,              -- commenter's id, so one person gets one DM per rule
   created INTEGER NOT NULL,          -- ms
-  status TEXT NOT NULL DEFAULT 'new',-- new, dm_ok, dm_failed, done, expired,
+  status TEXT NOT NULL DEFAULT 'new',-- new, dm_ok, done, expired,
                                      -- gone, gone_dm_ok (comment deleted before/after the DM),
                                      -- skipped (left to another tool),
                                      -- no_dm (DM refused, nothing posted)

@@ -152,26 +152,17 @@ test("a permission or rate problem stops the run and retries later", async () =>
   assert.ok(rows().every((r) => r.status === "done"));
 });
 
-test("a DM refused for one person ends with the link in the public reply", async () => {
+test("a person whose DM keeps being refused gets no public reply", async () => {
   comments = [comment(1, "holdpad"), comment(2, "holdpad")];
   await scan(env, NOW);
   fail = (path, body) => body.recipient?.comment_id === "1" && { code: 100, message: "cannot message" };
   for (let i = 0; i < 4; i++) await send(env, NOW + i * 70 * MIN);
-  const reply = sent("1/replies");
-  assert.equal(reply.length, 1);
-  assert.match(reply[0].body.message, /github\.com/);
+  assert.equal(sent("1/replies").length, 0);
+  assert.equal(rows()[0].status, "no_dm");
   assert.equal(sent("2/replies").length, 1);
 });
 
-test("a refused DM is not retried: the link goes in the public reply at once", async () => {
-  comments = [comment(1, "holdpad")];
-  fail = (path, body) => body.recipient && { code: 2, error_subcode: 1545133, message: "Service temporarily unavailable" };
-  await bot.scheduled({ scheduledTime: NOW }, env);
-  assert.match(sent("1/replies")[0].body.message, /github\.com/);
-  assert.equal(rows()[0].status, "done");
-});
-
-test("on MacTap a refused DM leaves no public reply, and a newer comment is tried again", async () => {
+test("a refused DM leaves no public reply, and a newer comment is tried again", async () => {
   const post = (...list) => [{ id: "mac", caption: "Comment MACTAP", username: "tech", comments: list }];
   morePosts = post(comment(1, "mactap", "asha", NOW - 2 * MIN));
   fail = (path, body) => body.recipient?.comment_id === "1" && { code: 2, error_subcode: 1545133, message: "Service temporarily unavailable" };
@@ -217,9 +208,9 @@ test("a comment deleted before the DM: the new comment gets both", async () => {
   await scan(env, NOW);
   fail = (path, body) => (path === "1/replies" || body.recipient?.comment_id === "1") && deleted;
   for (let i = 0; i < 3; i++) await send(env, NOW + i * 70 * MIN);
-  assert.equal(rows()[0].status, "gone");
+  assert.equal(rows()[0].status, "no_dm");
   await scan(env, NOW); // the same or an older comment never revives it
-  assert.equal(rows()[0].status, "gone");
+  assert.equal(rows()[0].status, "no_dm");
   comments = [comment(2, "mac", "asha", NOW - MIN)];
   await scan(env, NOW);
   await send(env, NOW);
