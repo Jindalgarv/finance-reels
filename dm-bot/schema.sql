@@ -5,7 +5,8 @@ CREATE TABLE IF NOT EXISTS comments (
   created INTEGER NOT NULL,          -- ms
   status TEXT NOT NULL DEFAULT 'new',-- new, dm_ok, dm_failed, done, expired,
                                      -- gone, gone_dm_ok (comment deleted before/after the DM),
-                                     -- skipped (left to another tool)
+                                     -- skipped (left to another tool),
+                                     -- no_dm (DM refused, nothing posted)
   attempts INTEGER NOT NULL DEFAULT 0,
   next_try INTEGER NOT NULL DEFAULT 0,
   last_error TEXT,

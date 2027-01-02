@@ -171,6 +171,19 @@ test("a refused DM is not retried: the link goes in the public reply at once", a
   assert.equal(rows()[0].status, "done");
 });
 
+test("on MacTap a refused DM leaves no public reply, and a newer comment is tried again", async () => {
+  const post = (...list) => [{ id: "mac", caption: "Comment MACTAP", username: "tech", comments: list }];
+  morePosts = post(comment(1, "mactap", "asha", NOW - 2 * MIN));
+  fail = (path, body) => body.recipient?.comment_id === "1" && { code: 2, error_subcode: 1545133, message: "Service temporarily unavailable" };
+  await bot.scheduled({ scheduledTime: NOW }, env);
+  await bot.scheduled({ scheduledTime: NOW + 70 * MIN }, env);
+  assert.equal(calls.length, 0);
+  assert.equal(rows()[0].status, "no_dm");
+  morePosts = post(comment(2, "mactap", "asha", NOW - MIN));
+  await bot.scheduled({ scheduledTime: NOW + 75 * MIN }, env);
+  assert.deepEqual(calls.map((c) => c.path), ["1784/messages", "2/replies"]);
+});
+
 test("a failed public reply never sends the DM twice", async () => {
   comments = [comment(1, "holdpad")];
   await scan(env, NOW);

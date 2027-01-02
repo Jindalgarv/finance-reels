@@ -27,14 +27,14 @@ const ACCESS = new Set([3, 10, 102, 190, 200]);
 // not found, or the reply was already used, too late or its comment deleted.
 const NO_DM = new Set([1545133, 2534014, 2534023, 2534025]);
 
-// One row per person and rule. If their comment was deleted before it was answered, a newer comment
-// takes its place; the DM is not repeated if it had already gone out.
+// One row per person and rule. If their comment was deleted before it was answered, or got no_dm,
+// a newer comment takes its place; the DM is not repeated if it had already gone out.
 const ADD_COMMENT = `INSERT INTO comments (id, rule, person, created) VALUES (?, ?, ?, ?)
   ON CONFLICT (id) DO NOTHING
   ON CONFLICT (rule, person) DO UPDATE SET
     id = excluded.id, created = excluded.created, attempts = 0, next_try = 0,
-    status = CASE status WHEN 'gone' THEN 'new' ELSE 'dm_ok' END
-  WHERE status IN ('gone', 'gone_dm_ok') AND excluded.created > created`;
+    status = CASE status WHEN 'gone_dm_ok' THEN 'dm_ok' ELSE 'new' END
+  WHERE status IN ('gone', 'gone_dm_ok', 'no_dm') AND excluded.created > created`;
 
 class GraphError extends Error {
   constructor(status, error = {}) {
@@ -136,6 +136,7 @@ async function handle(env, row) {
   if (!rule) return setStatus(env, row.id, "done", "rule removed");
 
   let status = row.status;
+  if (status === "dm_failed" && !rule.failedReplies) return setStatus(env, row.id, "no_dm");
   if (status === "new" && env.DM_VIA !== "suite") {
     try {
       await graph(env, `${env.IG_USER_ID}/messages`, {
@@ -145,6 +146,8 @@ async function handle(env, row) {
       status = "dm_ok";
     } catch (e) {
       if (!(e instanceof GraphError) || e.temporary || (!e.noDm && row.attempts < MAX_REFUSALS)) throw e;
+      // Without failedReplies (Garv's choice for MacTap) nothing is posted in the comments.
+      if (!rule.failedReplies) return setStatus(env, row.id, "no_dm", e.message);
       status = "dm_failed";
       await setStatus(env, row.id, status, e.message);
     }
