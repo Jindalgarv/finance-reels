@@ -1,0 +1,113 @@
+{
+  "id": "2027-01-03-b",
+  "topic": "ATM free transaction limit: balance checks can count too, up to ₹23 a transaction after that",
+  "category": "banking",
+  "hook_style": "mistake",
+  "language": "hinglish",
+  "title": "Balance check se free limit khatam?",
+  "scenes": [
+    {
+      "voiceover": "ATM par sirf balance check kiya, paise nahi nikaale. Phir bhi aapka ek free transaction khatam ho sakta hai. Yeh galti mehngi padti hai.",
+      "voiceover_deva": "ए टी एम पर सिर्फ़ बैलेंस चेक किया, पैसे नहीं निकाले. फिर भी आपका एक फ़्री ट्रांज़ैक्शन ख़त्म हो सकता है. यह ग़लती महँगी पड़ती है.",
+      "visual": {
+        "type": "title",
+        "text": "Balance check se free limit khatam?"
+      }
+    },
+    {
+      "voiceover": "Pooja Delhi mein rehti hai, aur doosre bank ka ATM use karti hai. Bade metro shehron mein, wahan mahine mein aam taur par sirf teen transaction free hain.",
+      "voiceover_deva": "पूजा दिल्ली में रहती है, और दूसरे बैंक का ए टी एम यूज़ करती है. बड़े मेट्रो शहरों में, वहाँ महीने में आम तौर पर सिर्फ़ तीन ट्रांज़ैक्शन फ़्री हैं.",
+      "onscreen": "Metro, doosra bank: 3 free",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian woman standing at an ATM inside a small glass booth on a busy city street, evening light"
+      }
+    },
+    {
+      "voiceover": "Uske bank mein, balance check bhi ginte hain. Teen baar balance dekha, teeno free khatam. Phir chaar baar cash nikaala. Har baar, teis rupaye tak charge, aur upar se tax.",
+      "voiceover_deva": "उसके बैंक में, बैलेंस चेक भी गिनते हैं. तीन बार बैलेंस देखा, तीनों फ़्री ख़त्म. फिर चार बार कैश निकाला. हर बार, तेईस रुपये तक चार्ज, और ऊपर से टैक्स.",
+      "onscreen": "Free ke baad: ₹23 tak + tax",
+      "visual": {
+        "type": "image",
+        "prompt": "close view of an Indian woman's hand holding a few rupee notes near an ATM cash slot, worried mood, soft light"
+      }
+    },
+    {
+      "voiceover": "Yaani ek mahine mein baanve rupaye tak. Aisa har mahine hua, toh saal mein gyarah sau rupaye se zyada. Apna hi paisa nikaalne ke liye!",
+      "voiceover_deva": "यानी एक महीने में बानवे रुपये तक. ऐसा हर महीने हुआ, तो साल में ग्यारह सौ रुपये से ज़्यादा. अपना ही पैसा निकालने के लिए!",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "4 extra transaction har mahine (tax alag)",
+          "labels": [
+            "1 mahina",
+            "6 mahine",
+            "12 mahine"
+          ],
+          "values": [
+            92,
+            552,
+            1104
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 2
+        }
+      }
+    },
+    {
+      "voiceover": "Bachna aasaan hai. Balance apne bank ke app mein dekho. Cash apne bank ke ATM se nikaalo, wahan paanch transaction free hain. Aur chaar baar ki jagah, ek baar mein nikaalo.",
+      "voiceover_deva": "बचना आसान है. बैलेंस अपने बैंक के ऐप में देखो. कैश अपने बैंक के ए टी एम से निकालो, वहाँ पाँच ट्रांज़ैक्शन फ़्री हैं. और चार बार की जगह, एक बार में निकालो.",
+      "onscreen": "Apne bank ka ATM: 5 free",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian woman relaxing on a sofa checking her phone with a smile, purse on the table, bright living room"
+      }
+    },
+    {
+      "voiceover": "Aur agar machine ki kharaabi se transaction fail ho, toh woh ginti mein nahi aata. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "और अगर मशीन की ख़राबी से ट्रांज़ैक्शन फ़ेल हो, तो वह गिनती में नहीं आता. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Fail hua transaction nahi gina jaata",
+      "visual": {
+        "type": "image",
+        "prompt": "friendly Indian bank branch entrance with an ATM booth beside it, morning sunlight, people walking past"
+      }
+    }
+  ],
+  "caption": "RBI ke minimum free transactions: apne bank ke ATM par 5, doosre bank ke ATM par metro mein 3 aur non-metro mein 5. Kuch bank zyada bhi dete hain, aur kai bank balance check bhi ginte hain. Aap mahine mein kitni baar ATM jaate ho?",
+  "hashtags": [
+    "#atm",
+    "#bankcharges",
+    "#rbi",
+    "#banking",
+    "#moneytips",
+    "#personalfinance",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "RBI Directions of 27 November 2026: 5 free transactions a month at own-bank ATMs (financial and non-financial both counted); at other banks' ATMs 3 in metro centres (Mumbai, New Delhi, Chennai, Kolkata, Bengaluru, Hyderabad) and 5 in non-metro centres; banks may offer more",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "claim": "At other banks' ATMs the 2026 Directions do not say whether balance checks count, but banks do count them: ICICI Bank counts both financial and non-financial transactions in the 3 free (six metros) and charges ₹23 per financial transaction after that, before GST",
+      "source": "https://www.icici.bank.in/personal-banking/ways-to-bank/find-atm-branch/insta-banking/atm-banking/atm-banking-faqs",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "claim": "After the free limit a bank may charge at most ₹23 per transaction plus applicable taxes; transactions that fail for technical or bank-side reasons are not counted or charged",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "claim": "Computed in Python, at the maximum charge before tax: 3 balance checks use the 3 free transactions, then 4 withdrawals x ₹23 = ₹92 a month, ₹552 in 6 months, ₹1,104 in 12 months",
+      "source": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13761",
+      "checked_on": "2027-01-02"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2027-01-02"
+}

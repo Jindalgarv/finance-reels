@@ -1,0 +1,110 @@
+{
+  "id": "2027-01-03-a",
+  "topic": "Withdrawing PF when changing jobs vs transferring it (₹1.5 lakh at 8.25% for 25 years)",
+  "category": "investing-basics",
+  "hook_style": "story",
+  "language": "hinglish",
+  "title": "PF ke ₹1.5 lakh nikaale, ₹10.9 lakh chhoote",
+  "scenes": [
+    {
+      "voiceover": "Rohit ne job badli, aur PF se dedh lakh nikaal liye. Wahi paisa retirement tak, lagbhag gyarah lakh ban sakta tha. Kaise?",
+      "voiceover_deva": "रोहित ने जॉब बदली, और पी एफ़ से डेढ़ लाख निकाल लिए. वही पैसा रिटायरमेंट तक, लगभग ग्यारह लाख बन सकता था. कैसे?",
+      "visual": {
+        "type": "title",
+        "text": "₹1.5 lakh nikaale, ₹10.9 lakh chhoote?"
+      }
+    },
+    {
+      "voiceover": "Uske PF mein do lakh rupaye the. Rule ke hisaab se, pichhattar percent tak nikaal sakte hain. Usne socha, chhota amount hai, naya phone aur ek trip ho jayegi.",
+      "voiceover_deva": "उसके पी एफ़ में दो लाख रुपये थे. रूल के हिसाब से, पिचहत्तर परसेंट तक निकाल सकते हैं. उसने सोचा, छोटा अमाउंट है, नया फ़ोन और एक ट्रिप हो जाएगी.",
+      "onscreen": "PF se nikaale: ₹1.5 lakh",
+      "visual": {
+        "type": "image",
+        "prompt": "young Indian man at an office desk with a packed cardboard box, smiling at his phone, last day at work, warm daylight"
+      }
+    },
+    {
+      "voiceover": "Ab hisaab dekho. PF par abhi sawa aath percent byaaj hai. Maan lo yahi rate chalta rahe. Toh dedh lakh, pachees saal mein, lagbhag das lakh atthaasi hazaar ban jaate.",
+      "voiceover_deva": "अब हिसाब देखो. पी एफ़ पर अभी सवा आठ परसेंट ब्याज है. मान लो यही रेट चलता रहे. तो डेढ़ लाख, पच्चीस साल में, लगभग दस लाख अट्ठासी हज़ार बन जाते.",
+      "visual": {
+        "type": "chart",
+        "chart": {
+          "kind": "bar",
+          "title": "₹1.5 lakh PF mein rehta (agar 8.25%)",
+          "labels": [
+            "Aaj",
+            "10 saal",
+            "20 saal",
+            "25 saal"
+          ],
+          "values": [
+            150000,
+            331414,
+            732233,
+            1088401
+          ],
+          "unit": "₹",
+          "unitPosition": "prefix",
+          "highlightIndex": 3
+        }
+      }
+    },
+    {
+      "voiceover": "Dhyaan do, usne ek rupaya bhi extra nahi daalna tha. Bas paisa wahin chhodna tha. Byaaj par byaaj, baaki kaam khud kar deta.",
+      "voiceover_deva": "ध्यान दो, उसने एक रुपया भी एक्स्ट्रा नहीं डालना था. बस पैसा वहीं छोड़ना था. ब्याज पर ब्याज, बाक़ी काम ख़ुद कर देता.",
+      "onscreen": "Byaaj par byaaj",
+      "visual": {
+        "type": "image",
+        "prompt": "a large banyan tree growing from a small clay pot of coins in a sunny Indian courtyard, a man resting in its shade"
+      }
+    },
+    {
+      "voiceover": "Toh job badlo, toh PF transfer karo. Aapka UAN number wahi rehta hai. KYC poora ho, toh transfer apne aap bhi ho sakta hai. Bas passbook mein check kar lena.",
+      "voiceover_deva": "तो जॉब बदलो, तो पी एफ़ ट्रांसफ़र करो. आपका यू ए एन नंबर वही रहता है. के वाई सी पूरा हो, तो ट्रांसफ़र अपने आप भी हो सकता है. बस पासबुक में चेक कर लेना.",
+      "onscreen": "Nikaalo nahi, transfer karo",
+      "visual": {
+        "type": "image",
+        "prompt": "Indian man at a new office desk checking his laptop calmly, a cup of chai beside him, bright morning light"
+      }
+    },
+    {
+      "voiceover": "Sach mein emergency ho, toh paisa aapka hi hai. Par sirf job badalne par, use mat todo. Aise hi ek simple money idea roz ke liye, follow karo!",
+      "voiceover_deva": "सच में इमरजेंसी हो, तो पैसा आपका ही है. पर सिर्फ़ जॉब बदलने पर, उसे मत तोड़ो. ऐसे ही एक सिंपल मनी आइडिया रोज़ के लिए, फ़ॉलो करो!",
+      "onscreen": "Job badli? PF mat todo",
+      "visual": {
+        "type": "image",
+        "prompt": "happy older Indian couple walking in a green park at sunrise, relaxed retirement mood"
+      }
+    }
+  ],
+  "caption": "Job badalne par PF nikaalne se pehle yeh hisaab dekh lo: ₹1.5 lakh, agar 8.25% saalana milta rahe, 25 saal mein lagbhag ₹10.9 lakh. PF ka rate har saal badal sakta hai. Save kar lo, agli job change par kaam aayega.",
+  "hashtags": [
+    "#epf",
+    "#pf",
+    "#jobchange",
+    "#compounding",
+    "#moneytips",
+    "#personalfinance",
+    "#financeindia",
+    "#hinglish"
+  ],
+  "facts": [
+    {
+      "claim": "EPF interest rate for FY 2025-26 is 8.25% a year; EPF Scheme 2026 (notified 29 June 2026) allows withdrawal of up to 75% of the eligible balance after 12 months of membership, with 25% kept; transfer claims no longer need employer approval",
+      "source": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357709&reg=48&lang=2",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "claim": "On a job change the member should get the PF account transferred; the UAN stays valid for life; if the UAN is fully KYC-compliant the transfer is triggered automatically after the first contribution from the new job",
+      "source": "https://www.epfindia.gov.in/site_en/FAQ.php",
+      "checked_on": "2027-01-02"
+    },
+    {
+      "claim": "Hypothetical, computed in Python: 75% of ₹2,00,000 is ₹1,50,000. At 8.25% compounded yearly it becomes ₹3,31,414 in 10 years, ₹7,32,233 in 20 and ₹10,88,401 in 25. The rate is set each year and can change",
+      "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2234502",
+      "checked_on": "2027-01-02"
+    }
+  ],
+  "created_by": "claude",
+  "created_on": "2027-01-02"
+}
